@@ -3,8 +3,15 @@ name: Automatizar datapolitica.com
 
 on:
   # La orden de actualizar llega desde cron-job.org (7, 11, 15 y 20 hs de Argentina).
-  # Tambien se puede lanzar a mano con "Run workflow".
+  # AHORRO DE CREDITO (1/12/2026, pedido de Jorge): solo se publica a las 11 y a las 20 hs.
+  # Las ordenes de las 7 y las 15 terminan enseguida sin usar la API de Claude.
+  # Para publicar fuera de horario: "Run workflow" y marcar "forzar".
   workflow_dispatch:
+    inputs:
+      forzar:
+        description: 'Publicar aunque no sea horario (11 o 20 hs)'
+        type: boolean
+        default: false
 
 
 concurrency:
@@ -13,7 +20,25 @@ concurrency:
 
 
 jobs:
+  control_gasto:
+    runs-on: ubuntu-latest
+    outputs:
+      correr: ${{ steps.hora.outputs.correr }}
+    steps:
+      - name: Ver si toca publicar (ahorro de credito)
+        id: hora
+        run: |
+          H=$(TZ=America/Argentina/Buenos_Aires date +%-H)
+          echo "Hora Argentina: $H"
+          if [ "${{ inputs.forzar }}" = "true" ] || [ "$H" = "11" ] || [ "$H" = "12" ] || [ "$H" = "20" ] || [ "$H" = "21" ]; then
+            echo "correr=true" >> "$GITHUB_OUTPUT"; echo "Toca publicar"
+          else
+            echo "correr=false" >> "$GITHUB_OUTPUT"; echo "No toca publicar (solo 11 y 20 hs): no se usa la API"
+          fi
+
   publicar:
+    needs: control_gasto
+    if: needs.control_gasto.outputs.correr == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     permissions:
