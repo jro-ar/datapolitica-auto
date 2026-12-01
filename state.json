@@ -57,26 +57,6 @@
   "x_last_tweet_url": "https://datapolitica.com/4651~el-gobierno-y-el-pj-pelean-por-la-magistratura",
   "run_log": [
     {
-      "fecha": "2026-11-13 14:15",
-      "publicadas": 5,
-      "cinta": true,
-      "estado": "OK",
-      "detalle": [
-        "Repetida: Molin\u00e9 O'Connor: la Corte Interamericana conden\u00f3 a Argentina",
-        "Titulo malo: Axel Kicillof reorganiza su agenda pol\u00edtica de cara a 2027",
-        "Titulo malo: Mart\u00edn Krause: las reformas de Milei necesitan un cambio cul",
-        "Mismo tema que otra nota: Bullrich apura en el Senado la ley de Discapacidad y Pa"
-      ],
-      "titulos": [
-        "C\u00f3mo y cu\u00e1ndo la Corte Interamericana condena a Argentina",
-        "Milei apuesta a la agenda legislativa tras una semana de tropiezos",
-        "La CGT amenaza con m\u00e1s medidas de fuerza y pide di\u00e1logo al Gobierno",
-        "Bullrich anticipa aprobaci\u00f3n holgada del proyecto de discapacidad",
-        "Patricia Bullrich pierde peso dentro del Gobierno de Milei",
-        "Milei mejor\u00f3 su imagen pero sigue relegado en ranking regional"
-      ]
-    },
-    {
       "fecha": "2026-11-13 18:11",
       "publicadas": 5,
       "cinta": true,
@@ -1411,6 +1391,21 @@
         "Weretilneck pide que el sacrificio de tres a\u00f1os no caiga en saco roto",
         "El Gobierno autoriz\u00f3 enviar 35 militares a Brasil para ejercicios"
       ]
+    },
+    {
+      "fecha": "2026-12-01 23:01",
+      "publicadas": 0,
+      "cinta": false,
+      "estado": "PROBLEMA",
+      "detalle": [
+        "Error armando una nota: Expecting value: line 1 column 1 (char 0)",
+        "El panel no acepto la nota: China extiende sin visa el ingreso para argentinos hasta 202",
+        "El panel no acepto la nota: El gobernador de Santa Fe desdobla las elecciones de 2027",
+        "El panel no acepto la nota: El Gobierno negocia con gobernadores para las extraordinaria",
+        "El panel no acepto la cinta: Manes: Milei es parte de la involuci\u00f3n argentina",
+        "Titulo malo: Senadores opositores ampl\u00edan la denuncia por el traslado del"
+      ],
+      "titulos": []
     }
   ],
   "borradas_a_mano": [
@@ -1421,56 +1416,62 @@
     "home_charset_en_cabecera": false,
     "ftp": "no (error_perm)"
   },
-  "orden1_ids": [
-    5465,
-    5466,
-    5467,
-    5468,
-    5469
-  ],
-  "cinta_id": 5470,
+  "orden1_ids": [],
   "published_links": [
     "https://www.ambito.com/politica/cristina-kirchner-pidio-flexibilizar-su-prision-domiciliaria-pero-la-justicia-mantuvo-las-restricciones-n6350787",
-    "https://www.perfil.com/politica/el-ministro-bonaerense-carlos-bianco-planteo-dos-opciones-para-definir-la-candidatura-presidencial-del-peronismo-y-crece-la-interna-por-kicillof-amwMs1H9l35B",
-    "https://tn.com.ar/politica/2026/11/29/en-medio-de-las-internas-massa-kicillof-y-el-pj-federal-buscan-acordar-un-mecanismo-para-elegir-a-su-candidato-presidencial/",
-    "https://www.ambito.com/politica/presupuesto-2027-javier-milei-y-diego-santilli-definen-estrategia-el-senado-n6350508",
-    "https://tn.com.ar/politica/2026/11/29/javier-milei-cerrara-el-2026-con-dos-viajes-clave-la-cumbre-del-mercosur-en-uruguay-y-el-g20-en-miami/",
     "https://www.clarin.com/politica/diego-santilli-acuso-axel-kicillof-preocupado-indultar-cristina-kirchner-gobernar-provincia-buenos-aires_0_D3w6ajbH3v.html",
+    "https://www.perfil.com/politica/el-ministro-bonaerense-carlos-bianco-planteo-dos-opciones-para-definir-la-candidatura-presidencial-del-peronismo-y-crece-la-interna-por-kicillof-amwMs1H9l35B",
     "https://tn.com.ar/politica/2026/12/01/caso-libra-la-justicia-rechazo-que-una-fiscalia-anticorrupcion-reemplace-a-taiano-y-que-se-reabra-la-investigacion/",
-    "https://www.infobae.com/politica/2026/12/01/la-foto-de-unidad-que-vaticina-el-gobierno-el-acercamiento-entre-los-macri-y-la-nueva-etapa-para-los-acuerdos/",
-    "https://www.ambito.com/politica/diego-kravetz-deja-la-side-ir-lanus-y-la-libertad-avanza-empieza-ordenar-sus-candidaturas-la-provincia-n6351112",
+    "https://tn.com.ar/politica/2026/11/29/en-medio-de-las-internas-massa-kicillof-y-el-pj-federal-buscan-acordar-un-mecanismo-para-elegir-a-su-candidato-presidencial/",
+    "https://tn.com.ar/politica/2026/11/29/javier-milei-cerrara-el-2026-con-dos-viajes-clave-la-cumbre-del-mercosur-en-uruguay-y-el-g20-en-miami/",
+    "https://www.ambito.com/politica/presupuesto-2027-javier-milei-y-diego-santilli-definen-estrategia-el-senado-n6350508",
     "https://www.lanacion.com.ar/politica/la-definicion-de-la-corte-suprema-sobre-otra-reeleccion-de-gildo-insfran-podria-impactar-en-las-nid01122026/",
-    "https://www.infobae.com/politica/2026/11/30/alberto-weretilneck-gobernador-de-rio-negro-no-quiero-que-este-sacrificio-de-estos-tres-anos-caiga-en-saco-roto/",
-    "https://www.infobae.com/politica/2026/11/30/el-gobierno-autorizo-el-despliegue-de-las-fuerzas-armadas-en-brasil-para-ejercicios-militares/"
+    "https://tn.com.ar/politica/2026/12/01/china-extendio-la-exencion-de-visado-para-la-argentina-y-otros-48-paises-hasta-fines-de-2028/",
+    "https://www.perfil.com/politica/santa-fe-desdobla-sus-elecciones-pullaro-fijo-las-paso-para-el-18-de-abril-y-las-generales-para-el-13-de-junio-de-2027-alz608X88d0f",
+    "https://www.lanacion.com.ar/politica/sin-acuerdos-electorales-avanzados-siguen-las-negociaciones-con-los-gobernadores-para-las-nid01122026/",
+    "https://www.perfil.com/modo-fontevecchia/facundo-manes-milei-es-una-parte-mas-de-la-involucion-argentina-pero-interesan-mas-los-complices-awpuB5l4O1Eh"
   ],
   "used_img_hashes": [
-    "10621414c7d6bb60958d03cb1a24fc21",
-    "375e8e6d55568d6c316b890eddec1cfe",
+    "11ee09cc0576574b2ca8d7e06f7397df",
+    "a4bae77fc21ba6fd4c339716e183f989",
+    "a799ce5c739845fe0f9dfa687e595153",
+    "51796fa5aa414cb3447180effe688185",
     "2809ee934c9111c3262d40013f2a8f56",
     "6cbb04caa35b51d6d210b24a1fa69ab9",
-    "4a2274260da0cb691e6eca6da6fc90ac",
+    "dafa3b1efecf922194ae85b6e6a8e223",
+    "b2361018116cc598df266426b58faf5d",
+    "f626d5287dfbf8dd760b6f047d063d2c",
+    "1f3e3ff05f0d2bd1adda99158c3425b1",
+    "736207f0400d2c4f575bce7e0cef65d3",
     "e2bf5263f5b584b3675e10f7e897115e",
+    "dd464b6807d8e02ef738ff16e8faff03",
     "163e044a99fd4833e79a0de5fcaa6897",
-    "dc06ac36466508f24fa647edacb9d614",
-    "b3dc9dc860282d6a0bd6ff09c49ad69c",
+    "828ac72a0d63268f2f99ba1d4f862b40",
+    "5243fbdc7dd5a1c1901eb5c8cb861e58",
     "aa420cd53e1d7c1f665f2f9c1c3cb200",
-    "b8b8fe33d4ea68751a28d9ffa3e93a27",
-    "7d52e11eccbd298bad4f78997ce85cd1",
-    "cf3b15e26c29f9665fda8f3cfaf97451",
-    "5243fbdc7dd5a1c1901eb5c8cb861e58",
-    "b9c6a37b61dd518bc6d846e1b5246556",
-    "4a2274260da0cb691e6eca6da6fc90ac",
-    "5243fbdc7dd5a1c1901eb5c8cb861e58",
-    "b9c6a37b61dd518bc6d846e1b5246556",
-    "2809ee934c9111c3262d40013f2a8f56",
-    "97394578c1d1277216ded8a3e88310dd",
-    "60100c3f333d032f8ff17e2f492003c0",
-    "a4bae77fc21ba6fd4c339716e183f989",
     "10621414c7d6bb60958d03cb1a24fc21",
+    "d524aa15e0c71a1033256a0219de4853",
     "7d52e11eccbd298bad4f78997ce85cd1",
-    "163e044a99fd4833e79a0de5fcaa6897",
-    "b3dc9dc860282d6a0bd6ff09c49ad69c",
-    "828ac72a0d63268f2f99ba1d4f862b40"
+    "dc06ac36466508f24fa647edacb9d614",
+    "648728e15e742019d83217c619062a8c",
+    "b9c6a37b61dd518bc6d846e1b5246556",
+    "b8b8fe33d4ea68751a28d9ffa3e93a27",
+    "cf3b15e26c29f9665fda8f3cfaf97451",
+    "c6b674e8854efbef46636809eed6cbe4",
+    "92688ede3635dff9b13df9fc48911530",
+    "c1665f961ccd245fc7fb576c30087049",
+    "bb57b662f0ccd14e68e554802ff6cbb4",
+    "1f3e3ff05f0d2bd1adda99158c3425b1",
+    "8f8d64d3701612f4637b2bb971f17a54",
+    "dafa3b1efecf922194ae85b6e6a8e223",
+    "dd464b6807d8e02ef738ff16e8faff03",
+    "736207f0400d2c4f575bce7e0cef65d3",
+    "51796fa5aa414cb3447180effe688185",
+    "cb78a2c410f072bf5a2890d8150be490",
+    "2d9e820241ad90a620cc6e1df8b234b8",
+    "b2361018116cc598df266426b58faf5d",
+    "32fbc35be4e3923ec4d2297fab2b4b33",
+    "648728e15e742019d83217c619062a8c"
   ],
   "published_titles": [
     "PAMI le debe $28.038 millones a hospitales p\u00fablicos del pa\u00eds",
