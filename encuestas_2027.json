@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T21:57Z",
+ "actualizado": "2026-12-02T12:41Z",
  "procesadas": [
   "https://www.clarin.com/politica/acabo-sueno-outsider-2027-ultimas-encuestas-dan-mal-famosos_0_oq8JyTt8SL.html",
   "https://www.clarin.com/politica/alerta-gobierno-hicieron-encuesta-votantes-libertarios-milei-quedo-cuarto_0_KKgOtDH0tA.html",
@@ -20,10 +20,12 @@
   "https://www.clarin.com/politica/nueva-encuesta-javier-milei-repunto-sigue-relegado-ranking-presidentes_0_i3SN3KuvO2.html",
   "https://www.clarin.com/politica/nueva-encuesta-mandaron-javier-milei-mejoras-leves_0_yh19FPO4cF.html",
   "https://www.clarin.com/politica/nueva-encuesta-metio-fondo-patricia-bullrich-votos-representa-gobierno-milei_0_wneoSybPD1.html",
+  "https://www.clarin.com/politica/nueva-encuesta-midieron-candidatos-outsiders-delincuente-famoso_0_8rTSbXfVXz.html",
   "https://www.clarin.com/politica/nueva-encuesta-midio-10-politicos-top-inesperada-grieta-mujeres_0_A3brYIICOK.html",
   "https://www.clarin.com/politica/nueva-encuesta-midio-afectan-milei-candidaturas-bullrich-villarruel-macri_0_YqOS4YhKSb.html",
   "https://www.clarin.com/politica/nueva-encuesta-midio-balotajes-2027-dejo-sorpresas-milei-bullrich-vs-kicillof-massa_0_rD6rtCvD6x.html",
   "https://www.clarin.com/politica/nueva-encuesta-pregunto-elecciones-2027-aparecio-grieta-exacta-46-46_0_lFp9lV9HTG.html",
+  "https://www.clarin.com/politica/nueva-encuesta-provincia-datos-clave-mujeres-bastante-bien-mal_0_fHyf6YiKaM.html",
   "https://www.clarin.com/politica/nueva-encuesta-sorpresa-datos-cristina-kirchner-mauricio-macri-victoria-villarruel_0_mShPWoaJKk.html",
   "https://www.clarin.com/politica/nuevas-encuestas-crecen-criticas-economia-salarios-empleo-convirtieron-principal-preocupacion_0_T73546RJWN.html",
   "https://www.clarin.com/politica/nuevas-encuestas-electorales-caba-santa-fe-mendoza-viene-pelea-2027_0_4yQvZBU9zZ.html",
@@ -32,6 +34,104 @@
   "https://www.clarin.com/politica/votaria-nueva-encuesta-midio-15-posibles-candidatos-reprobaron_0_EZRECyVMY6.html"
  ],
  "encuestas": [
+  {
+   "consultora": "Management & Fit",
+   "alcance": "provincia de Buenos Aires",
+   "fecha_campo": "",
+   "casos": "2.200",
+   "metodologia": "+/- 2,1% de margen de error",
+   "preguntas": [
+    {
+     "pregunta": "Imagen de dirigentes (diferencial: positiva - negativa)",
+     "opciones": [
+      {
+       "nombre": "Myriam Bregman",
+       "valor": "- 7,1 puntos"
+      },
+      {
+       "nombre": "Axel Kicillof",
+       "valor": "- 13,3 puntos"
+      },
+      {
+       "nombre": "Cristina Kirchner",
+       "valor": "- 13,9 puntos"
+      },
+      {
+       "nombre": "Diego Santilli",
+       "valor": "- 18,5 puntos"
+      }
+     ]
+    }
+   ],
+   "publicada": "2026-12-02",
+   "fuente": "Clarín (Eduardo Paladini)",
+   "url": "https://www.clarin.com/politica/nueva-encuesta-provincia-datos-clave-mujeres-bastante-bien-mal_0_fHyf6YiKaM.html",
+   "titulo_fuente": ""
+  },
+  {
+   "consultora": "DC Consultores",
+   "alcance": "Ciudad de Buenos Aires",
+   "fecha_campo": "18 al 22 de noviembre",
+   "casos": "1.293",
+   "metodologia": "+/- 2,7% de margen de error",
+   "preguntas": [
+    {
+     "pregunta": "Intención de voto para candidatos a legisladores nacionales - Mario Pergolini",
+     "opciones": [
+      {
+       "nombre": "Lo voto",
+       "valor": "18,5%"
+      },
+      {
+       "nombre": "Podría votarlo",
+       "valor": "26,7%"
+      },
+      {
+       "nombre": "Nunca lo votaría",
+       "valor": "54,8%"
+      }
+     ]
+    },
+    {
+     "pregunta": "Intención de voto para candidatos a legisladores nacionales - Daniel Hadad",
+     "opciones": [
+      {
+       "nombre": "Lo voto",
+       "valor": "15,6%"
+      },
+      {
+       "nombre": "Podría votarlo",
+       "valor": "29,3%"
+      },
+      {
+       "nombre": "Nunca lo votaría",
+       "valor": "55,1%"
+      }
+     ]
+    },
+    {
+     "pregunta": "Intención de voto para candidatos a legisladores nacionales - Alejandro Fantino",
+     "opciones": [
+      {
+       "nombre": "Lo voto",
+       "valor": "13,7%"
+      },
+      {
+       "nombre": "Podría votarlo",
+       "valor": "18,9%"
+      },
+      {
+       "nombre": "Nunca lo votaría",
+       "valor": "67,4%"
+      }
+     ]
+    }
+   ],
+   "publicada": "2026-12-01",
+   "fuente": "Clarín (Eduardo Paladini)",
+   "url": "https://www.clarin.com/politica/nueva-encuesta-midieron-candidatos-outsiders-delincuente-famoso_0_8rTSbXfVXz.html",
+   "titulo_fuente": ""
+  },
   {
    "consultora": "Management & Fit",
    "alcance": "Nacional",
