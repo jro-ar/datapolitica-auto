@@ -57,27 +57,6 @@
   "x_last_tweet_url": "https://datapolitica.com/4651~el-gobierno-y-el-pj-pelean-por-la-magistratura",
   "run_log": [
     {
-      "fecha": "2026-11-13 23:01",
-      "publicadas": 5,
-      "cinta": true,
-      "estado": "OK",
-      "detalle": [
-        "Titulo malo: LLA rechaza cambios reales en la ley Malvinas y arriesga per",
-        "Titulo distinto de la noticia original: Malcorra junt\u00f3 firmas de ex ministros contra la candida",
-        "Titulo malo: Alejandra Garc\u00eda busca un lugar clave para elegir jueces en ",
-        "Candado (tema sensible ('fallec') que no salio en otros 2 diarios (confirmaron: lanacion.com.ar)): Argentina condenada por destituir al juez Molin\u00e9 O",
-        "Sin foto de Axel Kicillof: Axel Kicillof reorganiza su agenda pol\u00edtica de car"
-      ],
-      "titulos": [
-        "Diego Valenzuela niega interna entre Milei y Bullrich",
-        "El Gobierno re\u00fane su mesa pol\u00edtica para debatir PASO y Presupuesto",
-        "M\u00e1ximo y Florencia Kirchner pierden en Casaci\u00f3n: avanzan los decomisos",
-        "Condenan a dirigente de Camioneros pese a absoluci\u00f3n previa",
-        "Le\u00f3n XIV mencion\u00f3 a Francisco 27 veces en diez discursos",
-        "Krause: c\u00f3mo sostener las reformas si Milei deja el poder"
-      ]
-    },
-    {
       "fecha": "2026-11-14 10:01",
       "publicadas": 5,
       "cinta": true,
@@ -1410,6 +1389,26 @@
         "Karina Milei y el PRO se cruzan por la Ciudad de Buenos Aires",
         "El Gobierno anunci\u00f3 inversi\u00f3n de US$51.000 millones con dudas"
       ]
+    },
+    {
+      "fecha": "2026-12-02 23:01",
+      "publicadas": 3,
+      "cinta": true,
+      "estado": "PROBLEMA",
+      "detalle": [
+        "Control (copia una frase de la nota original ('a sesion el 16 de diciembre en e): Avanz\u00f3 en Diputados el nuevo r\u00e9gimen de cabot",
+        "Titulo malo: Pichetto y el bloque K exigen que los diputados cobren como ",
+        "Titulo malo: Entre R\u00edos sancion\u00f3 su ley de ficha limpia: Frigerio lo llam",
+        "Titulo malo: Lemoine pide que Adorni vuelva al Gobierno en medio del acer",
+        "Titulo distinto de la noticia original: Un sindicato bloquea una pyme qu\u00edmica de Pilar hace m\u00e1s",
+        "Titulo malo: Denuncian un pacto entre el oficialismo, el PRO y Provincias"
+      ],
+      "titulos": [
+        "Kicillof y La C\u00e1mpora pelean por la ley de apuestas online",
+        "Bregman choc\u00f3 con diputados libertarios en el debate electoral",
+        "El Gobierno habilit\u00f3 al CONICET a cubrir 330 cargos vacantes",
+        "China extendi\u00f3 exenci\u00f3n de visado para Argentina hasta 2028"
+      ]
     }
   ],
   "borradas_a_mano": [
@@ -1421,70 +1420,68 @@
     "ftp": "no (error_perm)"
   },
   "orden1_ids": [
-    5471,
-    5472,
-    5473,
-    5474
+    5476,
+    5477,
+    5478
   ],
-  "cinta_id": 5475,
+  "cinta_id": 5479,
   "published_links": [
     "https://www.lanacion.com.ar/politica/sin-acuerdos-electorales-avanzados-siguen-las-negociaciones-con-los-gobernadores-para-las-nid01122026/",
-    "https://tn.com.ar/politica/2026/11/29/javier-milei-cerrara-el-2026-con-dos-viajes-clave-la-cumbre-del-mercosur-en-uruguay-y-el-g20-en-miami/",
     "https://www.perfil.com/politica/santa-fe-desdobla-sus-elecciones-pullaro-fijo-las-paso-para-el-18-de-abril-y-las-generales-para-el-13-de-junio-de-2027-alz608X88d0f",
-    "https://www.perfil.com/modo-fontevecchia/facundo-manes-milei-es-una-parte-mas-de-la-involucion-argentina-pero-interesan-mas-los-complices-awpuB5l4O1Eh",
-    "https://tn.com.ar/politica/2026/11/29/en-medio-de-las-internas-massa-kicillof-y-el-pj-federal-buscan-acordar-un-mecanismo-para-elegir-a-su-candidato-presidencial/",
     "https://www.perfil.com/politica/el-ministro-bonaerense-carlos-bianco-planteo-dos-opciones-para-definir-la-candidatura-presidencial-del-peronismo-y-crece-la-interna-por-kicillof-amwMs1H9l35B",
-    "https://www.ambito.com/politica/presupuesto-2027-javier-milei-y-diego-santilli-definen-estrategia-el-senado-n6350508",
-    "https://www.infobae.com/politica/2026/12/02/parada-clave-de-kicillof-en-su-camino-hacia-2027-llega-a-santa-fe-para-hacer-pie-en-la-region-centro/",
-    "https://www.lanacion.com.ar/politica/un-informe-revela-que-la-empresa-de-la-vecina-de-cristina-kirchner-hubiera-cobrado-un-63-mas-caro-nid02122026/",
-    "https://www.perfil.com/columnistas/el-verdadero-mejor-ministro-a6cVL2u4Tab3",
+    "https://tn.com.ar/politica/2026/12/01/el-gobierno-anuncio-una-inversion-historica-de-us51000-millones-pero-enfrenta-el-desafio-de-llegar-a-2030/",
     "https://www.infobae.com/politica/2026/12/01/el-pro-y-la-libertad-avanza-tensionan-el-armado-en-la-ciudad-de-buenos-aires-con-sugestivos-mensajes/",
-    "https://tn.com.ar/politica/2026/12/01/el-gobierno-anuncio-una-inversion-historica-de-us51000-millones-pero-enfrenta-el-desafio-de-llegar-a-2030/"
+    "https://www.ambito.com/politica/presupuesto-2027-javier-milei-y-diego-santilli-definen-estrategia-el-senado-n6350508",
+    "https://www.perfil.com/columnistas/el-verdadero-mejor-ministro-a6cVL2u4Tab3",
+    "https://www.infobae.com/politica/2026/12/02/parada-clave-de-kicillof-en-su-camino-hacia-2027-llega-a-santa-fe-para-hacer-pie-en-la-region-centro/",
+    "https://www.infobae.com/politica/2026/12/02/la-ley-de-ludopatia-en-la-provincia-de-buenos-aires-abre-otra-disputa-entre-kicillof-y-la-campora/",
+    "https://www.lanacion.com.ar/politica/el-enojo-de-myriam-bregman-durante-la-discusion-de-la-reforma-electoral-nid02122026/",
+    "https://tn.com.ar/politica/2026/12/02/el-gobierno-habilito-al-conicet-a-cubrir-330-cargos-vacantes-de-investigadores-y-personal-de-apoyo/",
+    "https://tn.com.ar/politica/2026/12/01/china-extendio-la-exencion-de-visado-para-la-argentina-y-otros-48-paises-hasta-fines-de-2028/"
   ],
   "used_img_hashes": [
-    "a893e07e3234c7075bc4cb4bdba93263",
-    "127be5cfc2a21ee28aa16c2eb360df67",
-    "e2ef4dca8329764674b354dd820210e6",
-    "b881f43faf5046117fbe3ce1e5622bcf",
-    "fb8014a2bf21b8f1a5eea8884d22e7cd",
-    "b4fb29a947fe434aefec76df0820c458",
-    "a61ff3f6629c9f3433755af10e21b487",
-    "2dc5c98c13b936fb57000ea265c9d2a0",
-    "11ee09cc0576574b2ca8d7e06f7397df",
-    "37e69244866ed574aa733055f87e72d9",
-    "51796fa5aa414cb3447180effe688185",
+    "214f24651ff58cadc4c95c484cd3d4d5",
     "cb78a2c410f072bf5a2890d8150be490",
     "275889d6458329dae27ab49cd9ea23da",
-    "bb57b662f0ccd14e68e554802ff6cbb4",
+    "f361f5f7f7c7446444a84be7d5962b0c",
+    "1616a19ab78d6ad4dadf3b848368d765",
+    "142eb5f22021f589f9123dd6c2f7d0fc",
+    "00eab640e1c4d85ef736ff3e7988a965",
+    "c6fcdb970b5d72d2875a5d2334d8405a",
+    "37e69244866ed574aa733055f87e72d9",
+    "51796fa5aa414cb3447180effe688185",
+    "86f0905db49e83f31cc619a70e69f5ff",
     "92688ede3635dff9b13df9fc48911530",
-    "ea64cc01c6884320ae439225fc3316e0",
+    "11ee09cc0576574b2ca8d7e06f7397df",
+    "093417ea6c2fe88c2ed69e9a5254c403",
+    "a4449323e15ae1f5e99c021805f1563f",
     "4f489e21e53de93b01f96aefe32e2fea",
     "3738f50f9680425b498ac241a324c96b",
-    "a893e07e3234c7075bc4cb4bdba93263",
-    "fb8014a2bf21b8f1a5eea8884d22e7cd",
-    "b881f43faf5046117fbe3ce1e5622bcf",
-    "cb78a2c410f072bf5a2890d8150be490",
-    "127be5cfc2a21ee28aa16c2eb360df67",
-    "37e69244866ed574aa733055f87e72d9",
-    "3738f50f9680425b498ac241a324c96b",
+    "736207f0400d2c4f575bce7e0cef65d3",
     "ea64cc01c6884320ae439225fc3316e0",
-    "6bea542f77ecf96f5c2668bb0c6253b6",
-    "275889d6458329dae27ab49cd9ea23da",
     "e2ef4dca8329764674b354dd820210e6",
+    "fb8014a2bf21b8f1a5eea8884d22e7cd",
+    "127be5cfc2a21ee28aa16c2eb360df67",
     "a61ff3f6629c9f3433755af10e21b487",
-    "4f489e21e53de93b01f96aefe32e2fea",
-    "51796fa5aa414cb3447180effe688185",
-    "3e72dcd6f94c9efa1a8eb1a0ef3a1907"
+    "3e72dcd6f94c9efa1a8eb1a0ef3a1907",
+    "0a9ca0e37cc83f5706ec884fd096285d",
+    "b4fb29a947fe434aefec76df0820c458",
+    "774154a195ee3545e3417cff54c0eac2",
+    "1616a19ab78d6ad4dadf3b848368d765",
+    "bdccd85d5d2c769491bc048adabc41ea",
+    "093417ea6c2fe88c2ed69e9a5254c403",
+    "142eb5f22021f589f9123dd6c2f7d0fc",
+    "2d1d84af1c9fa5de7a82478db7c1c8d6",
+    "0a9ca0e37cc83f5706ec884fd096285d",
+    "0fd5f0b8c45310f67f5ff883027cf38c",
+    "f361f5f7f7c7446444a84be7d5962b0c",
+    "af9ee4a16fd94bce6a28718f50100dad",
+    "ebcd4c86ea37cf09c010dfa76d0aa9c1",
+    "810281ecc575c1986d3f07738e26f231",
+    "b5ff8c82eaa29e6c7fb54d069038e7e7",
+    "86f0905db49e83f31cc619a70e69f5ff"
   ],
   "published_titles": [
-    "Docentes y estudiantes marchan al Congreso por salarios",
-    "Marcha universitaria: docentes y estudiantes se movilizan al Congreso para reclamar mejoras salariales y m\u00e1s recursos",
-    "Diputados sancion\u00f3 la reforma del Banco Central y Milei celebr\u00f3",
-    "Milei celebr\u00f3 la reforma de la Carta Org\u00e1nica del Banco Central: \"Se termin\u00f3 con m\u00e1s de 90 a\u00f1os de estafa\"",
-    "ONG exigen que el debate presidencial siga siendo obligatorio",
-    "Organizaciones civiles reclamaron mantener los debates presidenciales obligatorios y pidieron reglas electorales transparentes",
-    "Santilli ratific\u00f3 la postura del Gobierno en Malvinas y pidi\u00f3 una ley",
-    "Santilli ratific\u00f3 la pol\u00edtica del Gobierno sobre Malvinas y pidi\u00f3 que se apruebe la Ley de Defensa de la Soberan\u00eda Nacional",
     "Milei se reuni\u00f3 con Pedro Alliana, nuevo presidente paraguayo",
     "Tras el esc\u00e1ndalo de Ueno Bank, Javier Milei se reuni\u00f3 con Pedro Alliana, nuevo presidente de Paraguay",
     "Brasil estudia reemplazar a Milei en la asunci\u00f3n de Lula",
@@ -1676,6 +1673,14 @@
     "Karina Milei y el PRO se cruzan por la Ciudad de Buenos Aires",
     "El PRO y La Libertad Avanza tensionan el armado en la Ciudad de Buenos Aires con sugestivos mensajes",
     "El Gobierno anunci\u00f3 inversi\u00f3n de US$51.000 millones con dudas",
-    "El Gobierno anunci\u00f3 una inversi\u00f3n hist\u00f3rica de US$51.000 millones, pero enfrenta el desaf\u00edo de llegar a 2030"
+    "El Gobierno anunci\u00f3 una inversi\u00f3n hist\u00f3rica de US$51.000 millones, pero enfrenta el desaf\u00edo de llegar a 2030",
+    "Kicillof y La C\u00e1mpora pelean por la ley de apuestas online",
+    "La ley de ludopat\u00eda en la provincia de Buenos Aires abre otra disputa entre Kicillof y La C\u00e1mpora",
+    "Bregman choc\u00f3 con diputados libertarios en el debate electoral",
+    "El enojo de Myriam Bregman durante la discusi\u00f3n de la reforma electoral: \u201cCacat\u00faas, callens\u00e9\u201d",
+    "El Gobierno habilit\u00f3 al CONICET a cubrir 330 cargos vacantes",
+    "El Gobierno habilit\u00f3 al CONICET a cubrir 330 cargos vacantes de investigadores y personal de apoyo",
+    "China extendi\u00f3 exenci\u00f3n de visado para Argentina hasta 2028",
+    "China extendi\u00f3 la exenci\u00f3n de visado para la Argentina y otros 48 pa\u00edses hasta fines de 2028"
   ]
 }
