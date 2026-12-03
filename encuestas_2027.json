@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T12:41Z",
+ "actualizado": "2026-12-03T16:54Z",
  "procesadas": [
   "https://www.clarin.com/politica/acabo-sueno-outsider-2027-ultimas-encuestas-dan-mal-famosos_0_oq8JyTt8SL.html",
   "https://www.clarin.com/politica/alerta-gobierno-hicieron-encuesta-votantes-libertarios-milei-quedo-cuarto_0_KKgOtDH0tA.html",
@@ -9,6 +9,7 @@
   "https://www.clarin.com/politica/nueva-encuesta-consultor-anti-k-inesperado-empate-punta_0_heYF0KbS67.html",
   "https://www.clarin.com/politica/nueva-encuesta-consultora-mejor-anticipo-fenomeno-milei-alerta-caidas_0_eTvbVOnCc3.html",
   "https://www.clarin.com/politica/nueva-encuesta-consultores-preferidos-pj-anticipa-definiran-eleccion-2027_0_Bv6CDWJc3M.html",
+  "https://www.clarin.com/politica/nueva-encuesta-despues-meses-javier-milei-supera-40-medicion-clave_0_fxGMcpUh3P.html",
   "https://www.clarin.com/politica/nueva-encuesta-dio-mal-milei-dato-clave-oposicion_0_MgquvC2QEa.html",
   "https://www.clarin.com/politica/nueva-encuesta-electoral-dato-clave-milei-kicillof-ganaron-bullrich-massa_0_qpYfi0kcE2.html",
   "https://www.clarin.com/politica/nueva-encuesta-electoral-midio-formulas-2027-milei-bullrich-vs-kicillof-massa_0_zf92ve9O2q.html",
@@ -24,6 +25,7 @@
   "https://www.clarin.com/politica/nueva-encuesta-midio-10-politicos-top-inesperada-grieta-mujeres_0_A3brYIICOK.html",
   "https://www.clarin.com/politica/nueva-encuesta-midio-afectan-milei-candidaturas-bullrich-villarruel-macri_0_YqOS4YhKSb.html",
   "https://www.clarin.com/politica/nueva-encuesta-midio-balotajes-2027-dejo-sorpresas-milei-bullrich-vs-kicillof-massa_0_rD6rtCvD6x.html",
+  "https://www.clarin.com/politica/nueva-encuesta-midio-gabinete-milei-mahiques-quedo-ministro-peor-imagen_0_QG02V6ZT7s.html",
   "https://www.clarin.com/politica/nueva-encuesta-pregunto-elecciones-2027-aparecio-grieta-exacta-46-46_0_lFp9lV9HTG.html",
   "https://www.clarin.com/politica/nueva-encuesta-provincia-datos-clave-mujeres-bastante-bien-mal_0_fHyf6YiKaM.html",
   "https://www.clarin.com/politica/nueva-encuesta-sorpresa-datos-cristina-kirchner-mauricio-macri-victoria-villarruel_0_mShPWoaJKk.html",
@@ -34,6 +36,113 @@
   "https://www.clarin.com/politica/votaria-nueva-encuesta-midio-15-posibles-candidatos-reprobaron_0_EZRECyVMY6.html"
  ],
  "encuestas": [
+  {
+   "consultora": "Atlas Intel",
+   "alcance": "Nacional",
+   "fecha_campo": "23 al 27 de noviembre",
+   "casos": "4.063",
+   "metodologia": "+/- 1,1% de margen de error",
+   "preguntas": [
+    {
+     "pregunta": "Aprobación de gestión del Presidente",
+     "opciones": [
+      {
+       "nombre": "Aprobación",
+       "valor": "40,4%"
+      },
+      {
+       "nombre": "Desaprobación",
+       "valor": "57,2%"
+      },
+      {
+       "nombre": "No sé",
+       "valor": "2,4%"
+      }
+     ]
+    },
+    {
+     "pregunta": "Imagen personal del Presidente",
+     "opciones": [
+      {
+       "nombre": "Valoración positiva",
+       "valor": "37%"
+      },
+      {
+       "nombre": "Valoración negativa",
+       "valor": "61%"
+      }
+     ]
+    },
+    {
+     "pregunta": "¿Cómo evaluás la situación de la economía en este momento?",
+     "opciones": [
+      {
+       "nombre": "Buena",
+       "valor": "18%"
+      },
+      {
+       "nombre": "Normal",
+       "valor": "15%"
+      },
+      {
+       "nombre": "Mala",
+       "valor": "67%"
+      }
+     ]
+    }
+   ],
+   "publicada": "2026-12-03",
+   "fuente": "Clarín (Eduardo Paladini)",
+   "url": "https://www.clarin.com/politica/nueva-encuesta-despues-meses-javier-milei-supera-40-medicion-clave_0_fxGMcpUh3P.html",
+   "titulo_fuente": ""
+  },
+  {
+   "consultora": "Atlas Intel",
+   "alcance": "Nacional",
+   "fecha_campo": "23 al 27 de noviembre",
+   "casos": "4.063",
+   "metodologia": "+/- 1% de margen de error",
+   "preguntas": [
+    {
+     "pregunta": "Imagen de ministros del Gabinete",
+     "opciones": [
+      {
+       "nombre": "Sandra Pettovello (Capital Humano)",
+       "valor": "35%"
+      },
+      {
+       "nombre": "Luis Caputo (Economía)",
+       "valor": "35%"
+      },
+      {
+       "nombre": "Diego Santilli (Jefe de Gabinete)",
+       "valor": "34%"
+      }
+     ]
+    },
+    {
+     "pregunta": "Imagen de dirigentes políticos generales",
+     "opciones": [
+      {
+       "nombre": "Cristina Kirchner",
+       "valor": "39%"
+      },
+      {
+       "nombre": "Axel Kicillof",
+       "valor": "39%"
+      },
+      {
+       "nombre": "Patricia Bullrich",
+       "valor": "39%"
+      }
+     ]
+    }
+   ],
+   "publicada": "2026-12-03",
+   "fuente": "Clarín (Eduardo Paladini)",
+   "url": "https://www.clarin.com/politica/nueva-encuesta-midio-gabinete-milei-mahiques-quedo-ministro-peor-imagen_0_QG02V6ZT7s.html",
+   "titulo_fuente": ""
+  },
   {
    "consultora": "Management & Fit",
    "alcance": "provincia de Buenos Aires",
