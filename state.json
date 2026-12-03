@@ -1,22 +1,22 @@
 {
   "x_tweeted_titles": [
-    "Bullrich dijo que está preparada para ser presidenta en 2027",
+    "Bullrich dijo que est\u00e1 preparada para ser presidenta en 2027",
     "Consultor: Bullrich no tiene base para ser candidata en 2027",
     "La UOM negocia su convenio pese al veto del Gobierno",
-    "Milei fue sobreseído en el caso de la criptomoneda Libra",
-    "Milei habló de golpe pero el Congreso y los precios lo frenan",
-    "El Peronismo Federal presentó un plan energético en Comodoro Rivadavia",
-    "Lorenzetti advirtió sobre el agotamiento del agua y la tierra",
-    "Las universidades argentinas llevaron su reclamo al papa León XIV",
-    "Kicillof y Grabois mostraron acercamiento político en la UBA",
-    "La ruta Chile-Malvinas divide a la política argentina",
-    "El PJ celebró el triunfo de Lula como señal para el peronismo",
-    "El Gobierno sumó una funcionaria a Capital Humano",
-    "Kicillof: la reelección de Lula frena el avance ultraderechista",
-    "El Papa León XIV visitará la Argentina del 8 al 11 de noviembre",
+    "Milei fue sobrese\u00eddo en el caso de la criptomoneda Libra",
+    "Milei habl\u00f3 de golpe pero el Congreso y los precios lo frenan",
+    "El Peronismo Federal present\u00f3 un plan energ\u00e9tico en Comodoro Rivadavia",
+    "Lorenzetti advirti\u00f3 sobre el agotamiento del agua y la tierra",
+    "Las universidades argentinas llevaron su reclamo al papa Le\u00f3n XIV",
+    "Kicillof y Grabois mostraron acercamiento pol\u00edtico en la UBA",
+    "La ruta Chile-Malvinas divide a la pol\u00edtica argentina",
+    "El PJ celebr\u00f3 el triunfo de Lula como se\u00f1al para el peronismo",
+    "El Gobierno sum\u00f3 una funcionaria a Capital Humano",
+    "Kicillof: la reelecci\u00f3n de Lula frena el avance ultraderechista",
+    "El Papa Le\u00f3n XIV visitar\u00e1 la Argentina del 8 al 11 de noviembre",
     "La confianza en el Gobierno rebota pero sigue en baja anual",
-    "Juez acusado de acoso nombró a la hija del juez que lo investiga",
-    "Macri felicitó a Lula y el PRO tomó distancia de Milei",
+    "Juez acusado de acoso nombr\u00f3 a la hija del juez que lo investiga",
+    "Macri felicit\u00f3 a Lula y el PRO tom\u00f3 distancia de Milei",
     "El PJ busca recuperarse imitando el triunfo de Lula",
     "Milei usa la crisis fiscal europea para defender su ajuste",
     "El Gobierno y el PJ pelean por la Magistratura"
@@ -57,28 +57,13 @@
   "x_last_tweet_url": "https://datapolitica.com/4651~el-gobierno-y-el-pj-pelean-por-la-magistratura",
   "run_log": [
     {
-      "fecha": "2026-11-14 14:01",
-      "publicadas": 0,
-      "cinta": true,
-      "estado": "PROBLEMA",
-      "detalle": [
-        "Error armando una nota: Expecting value: line 1 column 1 (char 0)",
-        "Titulo malo: Encuesta 2027: el país aparece dividido al 46% a 46%",
-        "Titulo malo: La visita de León XIV marcó una tregua en el Gobierno y el P",
-        "Titulo malo: La visita de León XIV marcó dos caminos distintos dentro del"
-      ],
-      "titulos": [
-        "Nación y la Ciudad firmaron un acuerdo de cooperación judicial"
-      ]
-    },
-    {
       "fecha": "2026-11-14 18:01",
       "publicadas": 2,
       "cinta": false,
       "estado": "SIN NOVEDADES",
       "detalle": [
-        "Titulo distinto de la noticia original: Carrió dijo que Bullrich busca el poder dentro del ofic",
-        "Titulo malo: Tensión en Devoto: proponen un sitio de Memoria donde el gob",
+        "Titulo distinto de la noticia original: Carri\u00f3 dijo que Bullrich busca el poder dentro del ofic",
+        "Titulo malo: Tensi\u00f3n en Devoto: proponen un sitio de Memoria donde el gob",
         "Cinta: Candado: dice 'nacimiento' y la noticia original no."
       ],
       "titulos": [
@@ -94,15 +79,15 @@
       "detalle": [
         "Titulo malo: El Congreso debate presupuesto, reforma electoral y discapac",
         "Titulo malo: LLA rechaza cambios en la ley Malvinas y arriesga perder vot",
-        "Titulo malo: Delfina Velázquez pide un sitio de Memoria en Devoto donde e"
+        "Titulo malo: Delfina Vel\u00e1zquez pide un sitio de Memoria en Devoto donde e"
       ],
       "titulos": [
-        "Javier Milei confirma que buscará la reelección en 2027",
-        "El jefe de LLA en Misiones irá por la gobernación en 2027",
+        "Javier Milei confirma que buscar\u00e1 la reelecci\u00f3n en 2027",
+        "El jefe de LLA en Misiones ir\u00e1 por la gobernaci\u00f3n en 2027",
         "Sandra Pettovello lleva el conflicto gremial a la Corte Suprema",
         "El Gobierno avanza para cubrir juzgados federales clave antes de 2027",
-        "La Justicia ordenó a la AFA acreditar a TN para cubrir a la Selección",
-        "Abogados de CABA eligen su representación en la Magistratura porteña"
+        "La Justicia orden\u00f3 a la AFA acreditar a TN para cubrir a la Selecci\u00f3n",
+        "Abogados de CABA eligen su representaci\u00f3n en la Magistratura porte\u00f1a"
       ]
     },
     {
@@ -112,12 +97,12 @@
       "estado": "OK",
       "detalle": [],
       "titulos": [
-        "El Senado, botín de guerra entre internas y la presión por las PASO",
+        "El Senado, bot\u00edn de guerra entre internas y la presi\u00f3n por las PASO",
         "Milei ordena a su gabinete y frena candidaturas provinciales fuertes",
-        "El Gobierno eliminó el bono del 30% al GNC en colectivos",
-        "El Gobierno omitió la cárcel y el Cottolengo del resumen de la visita",
-        "La UCR porteña busca candidato propio a jefe de gobierno en 2027",
-        "La negociación por las PASO expuso grietas en el oficialismo"
+        "El Gobierno elimin\u00f3 el bono del 30% al GNC en colectivos",
+        "El Gobierno omiti\u00f3 la c\u00e1rcel y el Cottolengo del resumen de la visita",
+        "La UCR porte\u00f1a busca candidato propio a jefe de gobierno en 2027",
+        "La negociaci\u00f3n por las PASO expuso grietas en el oficialismo"
       ]
     },
     {
@@ -128,14 +113,14 @@
       "detalle": [
         "Error armando una nota: Expecting value: line 1 column 1 (char 0)",
         "Candado (dice 'accidente' y la noticia original no): PASO: semana clave en el Senado con Bullrich margi",
-        "Candado (dice 'entierro' y la noticia original no): Milei define qué leyes impulsa y cuáles quedan fue",
+        "Candado (dice 'entierro' y la noticia original no): Milei define qu\u00e9 leyes impulsa y cu\u00e1les quedan fue",
         "Titulo malo: Milei arriesga su futuro con la reforma electoral",
-        "Titulo malo: El Gobierno define en privado qué sesiones convoca para fin "
+        "Titulo malo: El Gobierno define en privado qu\u00e9 sesiones convoca para fin "
       ],
       "titulos": [
         "Diputados y Senado buscan sesionar esta semana",
-        "El padrón provisorio para votar en 2027 ya está disponible",
-        "El mensaje del Papa que el PJ decodificó como señal política para 2027",
+        "El padr\u00f3n provisorio para votar en 2027 ya est\u00e1 disponible",
+        "El mensaje del Papa que el PJ decodific\u00f3 como se\u00f1al pol\u00edtica para 2027",
         "Francos no descarta ser vice de Milei en las elecciones"
       ]
     },
@@ -146,13 +131,13 @@
       "estado": "PROBLEMA",
       "detalle": [
         "Titulo malo: Argentina espera un fallo clave sobre Malvinas con tres plan",
-        "Titulo malo: Marcelo Colombo pide a Milei enfocarse en la situación socia",
-        "Titulo malo: Elisa Carrió advierte: Bullrich busca el poder para sí misma",
-        "Titulo malo: PRO no avalará cambios de último momento en la reforma elect"
+        "Titulo malo: Marcelo Colombo pide a Milei enfocarse en la situaci\u00f3n socia",
+        "Titulo malo: Elisa Carri\u00f3 advierte: Bullrich busca el poder para s\u00ed misma",
+        "Titulo malo: PRO no avalar\u00e1 cambios de \u00faltimo momento en la reforma elect"
       ],
       "titulos": [
-        "Elisa Carrió dice que Patricia Bullrich busca el poder",
-        "Cómo varió la cantidad de católicos en las últimas dos décadas"
+        "Elisa Carri\u00f3 dice que Patricia Bullrich busca el poder",
+        "C\u00f3mo vari\u00f3 la cantidad de cat\u00f3licos en las \u00faltimas dos d\u00e9cadas"
       ]
     },
     {
@@ -162,16 +147,16 @@
       "estado": "OK",
       "detalle": [
         "Titulo malo: Gobernadores radicales buscan hacer valer su peso en la nego",
-        "Mismo tema que otra nota: El Gobierno evalúa sumar el acuerdo con EE.UU. a sesion",
-        "Candado (tema sensible ('masacre') que no salio en otros 2 diarios (confirmaron: ninguno)): El PJ choca con el Gobierno porteño por un sitio d"
+        "Mismo tema que otra nota: El Gobierno eval\u00faa sumar el acuerdo con EE.UU. a sesion",
+        "Candado (tema sensible ('masacre') que no salio en otros 2 diarios (confirmaron: ninguno)): El PJ choca con el Gobierno porte\u00f1o por un sitio d"
       ],
       "titulos": [
-        "La juventud de La Libertad Avanza hará un congreso nacional en Rosario",
-        "El Gobierno elige qué leyes trata en las sesiones extraordinarias",
-        "Martínez desafió al Gobierno y dijo que ganarán en primera vuelta",
-        "Lorenzetti critica a la dirigencia por hablar de sí misma",
+        "La juventud de La Libertad Avanza har\u00e1 un congreso nacional en Rosario",
+        "El Gobierno elige qu\u00e9 leyes trata en las sesiones extraordinarias",
+        "Mart\u00ednez desafi\u00f3 al Gobierno y dijo que ganar\u00e1n en primera vuelta",
+        "Lorenzetti critica a la dirigencia por hablar de s\u00ed misma",
         "La Iglesia marca agenda y Milei sostiene el ajuste sin cambios",
-        "Milei juega su futuro político con la reforma electoral"
+        "Milei juega su futuro pol\u00edtico con la reforma electoral"
       ]
     },
     {
@@ -182,16 +167,16 @@
       "detalle": [
         "Titulo malo: El Gobierno busca ordenar su estrategia para una semana clav",
         "Repetida: Patricia Bullrich puede dejar sin votos clave a Milei",
-        "Titulo malo: Sáenz criticó la falta de empatía del Gobierno con los damni",
-        "Candado (dice 'accidente' y la noticia original no): Sáenz denuncia que Nación ignoró la emergencia en ",
-        "Titulo distinto de la noticia original: Melconian explicó por qué será candidato y pidió reform"
+        "Titulo malo: S\u00e1enz critic\u00f3 la falta de empat\u00eda del Gobierno con los damni",
+        "Candado (dice 'accidente' y la noticia original no): S\u00e1enz denuncia que Naci\u00f3n ignor\u00f3 la emergencia en ",
+        "Titulo distinto de la noticia original: Melconian explic\u00f3 por qu\u00e9 ser\u00e1 candidato y pidi\u00f3 reform"
       ],
       "titulos": [
-        "José Ibarra exige que el PJ elija candidatos sin imposiciones",
-        "La Libertad Avanza duda si competir por la gobernación de Neuquén",
-        "Milei termina el año sin fórmula, sin leyes clave y con interna",
-        "El partido neuquino MPN no presentará candidato a gobernador",
-        "Tres crisis simultáneas asedian al Gobierno",
+        "Jos\u00e9 Ibarra exige que el PJ elija candidatos sin imposiciones",
+        "La Libertad Avanza duda si competir por la gobernaci\u00f3n de Neuqu\u00e9n",
+        "Milei termina el a\u00f1o sin f\u00f3rmula, sin leyes clave y con interna",
+        "El partido neuquino MPN no presentar\u00e1 candidato a gobernador",
+        "Tres crisis simult\u00e1neas asedian al Gobierno",
         "Milei recibe empresarios y participa del lanzamiento de Tesla"
       ]
     },
@@ -201,16 +186,16 @@
       "cinta": true,
       "estado": "OK",
       "detalle": [
-        "Sin foto de Gerardo Quirno: Quirno impulsa 21 ascensos diplomáticos y tensiona",
+        "Sin foto de Gerardo Quirno: Quirno impulsa 21 ascensos diplom\u00e1ticos y tensiona",
         "Titulo malo: Milei busca apoyo empresario mientras el PJ lleva sus reclam"
       ],
       "titulos": [
         "Gerardo Milman defiende a Bullrich dentro de La Libertad Avanza",
-        "Gabriel Bornoroni pide sesión por Malvinas y el Banco Central",
-        "Cúneo pedirá internas en el PJ bonaerense en un acto en Gaspar Campos",
+        "Gabriel Bornoroni pide sesi\u00f3n por Malvinas y el Banco Central",
+        "C\u00faneo pedir\u00e1 internas en el PJ bonaerense en un acto en Gaspar Campos",
         "Mauricio Macri toma distancia del Gobierno y relanza el PRO para 2027",
         "Olivos refuerza custodia de Milei con drones y perros de guerra",
-        "Lula contra Milei: el anfitrión vinculado a Lijo y Scioli"
+        "Lula contra Milei: el anfitri\u00f3n vinculado a Lijo y Scioli"
       ]
     },
     {
@@ -222,12 +207,12 @@
         "Sin foto de Federico Beligoy: Denuncian a Federico Beligoy por lavado ante la Ju"
       ],
       "titulos": [
-        "Una diputada libertaria neuquina grabó un videoclip religioso",
-        "Caputo: economía más calma y Milei reelecto en primera vuelta",
+        "Una diputada libertaria neuquina grab\u00f3 un videoclip religioso",
+        "Caputo: econom\u00eda m\u00e1s calma y Milei reelecto en primera vuelta",
         "El oficialismo suspende las PASO en lugar de eliminarlas",
-        "Monteoliva se operará la columna tras los operativos por el Papa",
+        "Monteoliva se operar\u00e1 la columna tras los operativos por el Papa",
         "El gobierno analiza volver a las colectoras para 2027",
-        "Milei se reúne con empresarios, entidades judías y va al polo"
+        "Milei se re\u00fane con empresarios, entidades jud\u00edas y va al polo"
       ]
     },
     {
@@ -237,17 +222,17 @@
       "estado": "OK",
       "detalle": [
         "Titulo malo: Kirchner y Massa llevan a Guillermo Michel al Consejo de la ",
-        "Titulo distinto de la noticia original: Ley de Soberanía llega a Diputados con diferencias en e",
-        "Titulo distinto de la noticia original: Salta desdoblará sus elecciones y votará gobernador el ",
-        "Titulo malo: La Justicia obliga al Ministerio de Salud a actuar en trámit"
+        "Titulo distinto de la noticia original: Ley de Soberan\u00eda llega a Diputados con diferencias en e",
+        "Titulo distinto de la noticia original: Salta desdoblar\u00e1 sus elecciones y votar\u00e1 gobernador el ",
+        "Titulo malo: La Justicia obliga al Ministerio de Salud a actuar en tr\u00e1mit"
       ],
       "titulos": [
-        "Milei asistirá a una cena contra el antisemitismo con 300 personas",
-        "Milei celebra que Lego abrirá su primer local en Argentina",
+        "Milei asistir\u00e1 a una cena contra el antisemitismo con 300 personas",
+        "Milei celebra que Lego abrir\u00e1 su primer local en Argentina",
         "Un diputado de La Libertad Avanza impulsa eliminar Ingresos Brutos",
-        "Pilar Ramírez negociará cambios en el Presupuesto 2027 de CABA",
-        "Adorni: el fiscal avaló su explicación de ganancias con bitcoin",
-        "Llaryora baja 26,3% la alícuota de Ingresos Brutos en Córdoba"
+        "Pilar Ram\u00edrez negociar\u00e1 cambios en el Presupuesto 2027 de CABA",
+        "Adorni: el fiscal aval\u00f3 su explicaci\u00f3n de ganancias con bitcoin",
+        "Llaryora baja 26,3% la al\u00edcuota de Ingresos Brutos en C\u00f3rdoba"
       ]
     },
     {
@@ -259,11 +244,11 @@
         "Error armando una nota: Expecting value: line 1 column 1 (char 0)"
       ],
       "titulos": [
-        "Más de 100 organizaciones piden cambiar cómo se eligen jueces",
-        "León XIV: \"No es necesario odiarnos ni usar lenguaje violento",
-        "León XIV balanceó su viaje y contó qué le pidió a Milei",
-        "Salta desdoblará sus elecciones y votará el 16 de mayo",
-        "El Gobierno descarta terceras vías y va por la polarización en 2027",
+        "M\u00e1s de 100 organizaciones piden cambiar c\u00f3mo se eligen jueces",
+        "Le\u00f3n XIV: \"No es necesario odiarnos ni usar lenguaje violento",
+        "Le\u00f3n XIV balance\u00f3 su viaje y cont\u00f3 qu\u00e9 le pidi\u00f3 a Milei",
+        "Salta desdoblar\u00e1 sus elecciones y votar\u00e1 el 16 de mayo",
+        "El Gobierno descarta terceras v\u00edas y va por la polarizaci\u00f3n en 2027",
         "Cristina Kirchner elige a Guillermo Michel para la Magistratura"
       ]
     },
@@ -275,11 +260,11 @@
       "detalle": [],
       "titulos": [
         "Karina Milei y Bullrich definen la agenda de sesiones extraordinarias",
-        "Macri alineó a Pro detrás de la reforma electoral de Milei",
-        "Médicos residentes paran 48 horas contra el ajuste en salud",
-        "El barco chileno que irá a Malvinas ya está en un astillero",
+        "Macri aline\u00f3 a Pro detr\u00e1s de la reforma electoral de Milei",
+        "M\u00e9dicos residentes paran 48 horas contra el ajuste en salud",
+        "El barco chileno que ir\u00e1 a Malvinas ya est\u00e1 en un astillero",
         "El Frente Renovador convoca al peronismo y excluye al gobernador",
-        "Jurista argentino Santiago Cantón ganó premio internacional"
+        "Jurista argentino Santiago Cant\u00f3n gan\u00f3 premio internacional"
       ]
     },
     {
@@ -291,9 +276,9 @@
       "titulos": [
         "Diputados debate beneficios impositivos para la salud privada",
         "El Senado debate las PASO y la Justicia Electoral observa",
-        "Frigerio enviará a la Legislatura su proyecto para suspender las PASO",
-        "Casa Rosada apoya al papa León XIV contra la politización",
-        "Sáenz presentó un libro sobre federalismo y Güemes",
+        "Frigerio enviar\u00e1 a la Legislatura su proyecto para suspender las PASO",
+        "Casa Rosada apoya al papa Le\u00f3n XIV contra la politizaci\u00f3n",
+        "S\u00e1enz present\u00f3 un libro sobre federalismo y G\u00fcemes",
         "Caso Libra: Novelli pide apartar a la jueza Ledesma por parcialidad"
       ]
     },
@@ -303,14 +288,14 @@
       "cinta": true,
       "estado": "OK",
       "detalle": [
-        "Titulo malo: Franco Flexas caminará 350 km hasta La Plata en su camino a "
+        "Titulo malo: Franco Flexas caminar\u00e1 350 km hasta La Plata en su camino a "
       ],
       "titulos": [
         "El oficialismo apunta al apoyo radical para suspender las PASO",
-        "Ley de Soberanía Nacional llega a Diputados con diferencias",
-        "La CAF cumplió 25 años en Argentina con apoyo político unánime",
+        "Ley de Soberan\u00eda Nacional llega a Diputados con diferencias",
+        "La CAF cumpli\u00f3 25 a\u00f1os en Argentina con apoyo pol\u00edtico un\u00e1nime",
         "La Justicia no le devuelve el celular a Grabois",
-        "El intendente de Fraile Pintado resiste su juicio político",
+        "El intendente de Fraile Pintado resiste su juicio pol\u00edtico",
         "Lacunza defiende las PASO y critica a Pro por las colectoras"
       ]
     },
@@ -320,17 +305,17 @@
       "cinta": true,
       "estado": "OK",
       "detalle": [
-        "Titulo malo: Oficialismo de abogados ganó y retiene el Jurado de Enjuicia",
-        "Titulo malo: Hotesur-Los Sauces: retoma el juicio contra Cristina y Máxim",
-        "Candado (dice 'muert' y la noticia original no): La princesa Ana visitó Malvinas y el Gobierno habl",
+        "Titulo malo: Oficialismo de abogados gan\u00f3 y retiene el Jurado de Enjuicia",
+        "Titulo malo: Hotesur-Los Sauces: retoma el juicio contra Cristina y M\u00e1xim",
+        "Candado (dice 'muert' y la noticia original no): La princesa Ana visit\u00f3 Malvinas y el Gobierno habl",
         "Titulo malo: Premian a dos tribunales federales por su calidad judicial"
       ],
       "titulos": [
-        "Bullrich lidera la negociación por la reforma electoral en el Senado",
+        "Bullrich lidera la negociaci\u00f3n por la reforma electoral en el Senado",
         "La Autoridad Regulatoria Nuclear tiene nuevo vicepresidente",
-        "El intendente de Los Toldos caminará 350 km hasta La Plata",
-        "Imputaron a una concejal de Neuquén que votó un lote y se lo adjudicó",
-        "El Gobierno rechazó la visita de la princesa Ana a Malvinas",
+        "El intendente de Los Toldos caminar\u00e1 350 km hasta La Plata",
+        "Imputaron a una concejal de Neuqu\u00e9n que vot\u00f3 un lote y se lo adjudic\u00f3",
+        "El Gobierno rechaz\u00f3 la visita de la princesa Ana a Malvinas",
         "El Gobierno modifica el dictamen de las PASO sin votos garantizados"
       ]
     },
@@ -340,16 +325,16 @@
       "cinta": true,
       "estado": "OK",
       "detalle": [
-        "Titulo malo: El PJ bonaerense enfrenta un proceso más complejo y costoso ",
-        "Candado (dice 'accidente' y la noticia original no): Rafecas condenó al policía que gaseó a una nena si"
+        "Titulo malo: El PJ bonaerense enfrenta un proceso m\u00e1s complejo y costoso ",
+        "Candado (dice 'accidente' y la noticia original no): Rafecas conden\u00f3 al polic\u00eda que gase\u00f3 a una nena si"
       ],
       "titulos": [
-        "Milei enviará al Congreso el acuerdo comercial con EE.UU.",
-        "Tolosa Paz defendió el acto peronista en San Fernando",
+        "Milei enviar\u00e1 al Congreso el acuerdo comercial con EE.UU.",
+        "Tolosa Paz defendi\u00f3 el acto peronista en San Fernando",
         "Claudio Vidal posterga la fecha electoral 2027 en Santa Cruz",
-        "Secretaria de Energía, denunciada por habilitar firma sancionada",
-        "El oficialismo pidió cuarto intermedio en el Senado sin firmas",
-        "Bullrich volvió a pedir un refuerzo económico para las familias"
+        "Secretaria de Energ\u00eda, denunciada por habilitar firma sancionada",
+        "El oficialismo pidi\u00f3 cuarto intermedio en el Senado sin firmas",
+        "Bullrich volvi\u00f3 a pedir un refuerzo econ\u00f3mico para las familias"
       ]
     },
     {
@@ -359,15 +344,15 @@
       "estado": "OK",
       "detalle": [
         "Candado (dice 'accidente' y la noticia original no): El Gobierno se abstuvo en la ONU en un voto sobre ",
-        "Titulo malo: Rodríguez Larreta: un video de IA para integrar CABA al conu",
-        "Titulo distinto de la noticia original: Milei criticó la justicia social y proclamó una era lib"
+        "Titulo malo: Rodr\u00edguez Larreta: un video de IA para integrar CABA al conu",
+        "Titulo distinto de la noticia original: Milei critic\u00f3 la justicia social y proclam\u00f3 una era lib"
       ],
       "titulos": [
-        "El Gobierno culpa a Córdoba y Santa Fe por una sesión caída",
-        "Máximo Kirchner y Ziliotto se reunieron en La Pampa",
-        "Cristina Kirchner suma $3 millones más por mes a su pensión",
-        "El dueño de Rasti minimizó la apertura de una tienda Lego en Argentina",
-        "Argentina tomará la presidencia del organismo antidrogas de la OEA",
+        "El Gobierno culpa a C\u00f3rdoba y Santa Fe por una sesi\u00f3n ca\u00edda",
+        "M\u00e1ximo Kirchner y Ziliotto se reunieron en La Pampa",
+        "Cristina Kirchner suma $3 millones m\u00e1s por mes a su pensi\u00f3n",
+        "El due\u00f1o de Rasti minimiz\u00f3 la apertura de una tienda Lego en Argentina",
+        "Argentina tomar\u00e1 la presidencia del organismo antidrogas de la OEA",
         "Caputo: combatir el capital es una estupidez"
       ]
     },
@@ -377,18 +362,18 @@
       "cinta": true,
       "estado": "OK",
       "detalle": [
-        "Candado (dice 'muert' y la noticia original no): Un tribunal porteño aplicó la nueva reforma labora",
+        "Candado (dice 'muert' y la noticia original no): Un tribunal porte\u00f1o aplic\u00f3 la nueva reforma labora",
         "Candado (dice 'accidente' y la noticia original no): El Gobierno enfrenta cortocircuitos con sus aliado",
-        "Titulo malo: Rodríguez Larreta usó IA para proponer borrar la General Paz",
-        "Candado (tema sensible ('asesina') que no salio en otros 2 diarios (confirmaron: ninguno)): Quintriqueo, aliado de Baradel, selló una alianza "
+        "Titulo malo: Rodr\u00edguez Larreta us\u00f3 IA para proponer borrar la General Paz",
+        "Candado (tema sensible ('asesina') que no salio en otros 2 diarios (confirmaron: ninguno)): Quintriqueo, aliado de Baradel, sell\u00f3 una alianza "
       ],
       "titulos": [
         "El Senado vota leyes de discapacidad y patentes con Villarruel",
-        "El Colegio de Abogados criticó la abstención argentina en la ONU",
+        "El Colegio de Abogados critic\u00f3 la abstenci\u00f3n argentina en la ONU",
         "Eduardo Riggi, nuevo Fiscal General Adjunto Penal y de Faltas",
-        "El PJ bonaerense: sin PASO, elegir candidato será más costoso",
+        "El PJ bonaerense: sin PASO, elegir candidato ser\u00e1 m\u00e1s costoso",
         "La Libertad Avanza y Patria Grande debatieron sobre empleo juvenil",
-        "Cámara Federal renovada reunió a jueces de Comodoro Py"
+        "C\u00e1mara Federal renovada reuni\u00f3 a jueces de Comodoro Py"
       ]
     },
     {
@@ -398,9 +383,9 @@
       "estado": "OK",
       "detalle": [
         "Titulo malo: Bullrich y Santilli, protagonistas de un dictamen que al Gob",
-        "Titulo malo: Sindicatos piden salario mínimo de $3,2 millones y reclaman ",
-        "Titulo distinto de la noticia original: El Gobierno avaló US$150 millones para agua en Chubut y",
-        "Candado (dice 'muert' y la noticia original no): Un concejal de LLA busca derogar la prohibición de"
+        "Titulo malo: Sindicatos piden salario m\u00ednimo de $3,2 millones y reclaman ",
+        "Titulo distinto de la noticia original: El Gobierno aval\u00f3 US$150 millones para agua en Chubut y",
+        "Candado (dice 'muert' y la noticia original no): Un concejal de LLA busca derogar la prohibici\u00f3n de"
       ],
       "titulos": [
         "Javier Milei usa el furor por GTA 6 para atacar al kirchnerismo",
@@ -408,7 +393,7 @@
         "Jorge Macri excluye a trabajadores de Moyano de indemnizaciones",
         "El peronismo mantiene dos bancas clave en la Magistratura",
         "De Andreis: acordar con Macri es muy importante para el Gobierno",
-        "Furlán niega delito en contrato millonario de la UOM"
+        "Furl\u00e1n niega delito en contrato millonario de la UOM"
       ]
     },
     {
@@ -418,18 +403,18 @@
       "estado": "OK",
       "detalle": [
         "Error armando una nota: Expecting value: line 1 column 1 (char 0)",
-        "Titulo malo: El peronismo sinceró su armado a dos bandas: Kicillof y Mass",
+        "Titulo malo: El peronismo sincer\u00f3 su armado a dos bandas: Kicillof y Mass",
         "Candado (dice 'accidente' y la noticia original no): Ritondo: \"Bullrich nos llamaba tibios; ahora la ti",
-        "Titulo distinto de la noticia original: El discurso del Papa duplicó las críticas al Gobierno e",
+        "Titulo distinto de la noticia original: El discurso del Papa duplic\u00f3 las cr\u00edticas al Gobierno e",
         "Titulo malo: Kicillof visita Santa Fe en diciembre en respuesta al acto d"
       ],
       "titulos": [
-        "Bullrich reclamó cambios impositivos para aliviar a las PyMEs",
-        "San Andrés midió el voto 2027 con brechas de género y edad",
-        "El Senado emitió el dictamen para suspender las primarias",
+        "Bullrich reclam\u00f3 cambios impositivos para aliviar a las PyMEs",
+        "San Andr\u00e9s midi\u00f3 el voto 2027 con brechas de g\u00e9nero y edad",
+        "El Senado emiti\u00f3 el dictamen para suspender las primarias",
         "Fores e IDEA premian a un juzgado y una sala federal",
-        "Milei recibió el Doctor Honoris Causa y elogió a Quirno",
-        "Gianni acusó a una dirigenta de ser usada para fundar cooperativas"
+        "Milei recibi\u00f3 el Doctor Honoris Causa y elogi\u00f3 a Quirno",
+        "Gianni acus\u00f3 a una dirigenta de ser usada para fundar cooperativas"
       ]
     },
     {
@@ -441,12 +426,12 @@
         "Titulo malo: Bullrich propone cambiar las reglas de la veda electoral"
       ],
       "titulos": [
-        "Nadia Márquez se ofrece como vice de Milei en 2027",
+        "Nadia M\u00e1rquez se ofrece como vice de Milei en 2027",
         "Vandalismo Rural avanza en el Senado pero con cambios pendientes",
         "Campero deja La Libertad Avanza por un pacto con el PJ tucumano",
-        "La Corte Suprema apartó a un juez afín a la AFA de una causa clave",
-        "Jorge Macri completó el traslado de presos del penal de Devoto",
-        "El PJ logró incluir la ley contra apuestas online en el Senado"
+        "La Corte Suprema apart\u00f3 a un juez af\u00edn a la AFA de una causa clave",
+        "Jorge Macri complet\u00f3 el traslado de presos del penal de Devoto",
+        "El PJ logr\u00f3 incluir la ley contra apuestas online en el Senado"
       ]
     },
     {
@@ -455,17 +440,17 @@
       "cinta": true,
       "estado": "OK",
       "detalle": [
-        "Titulo malo: Villarruel le da al PJ más poder en el Consejo de la Magistr",
-        "Titulo malo: Sin consenso para un paro, la CGT llamará a un cese de activ",
+        "Titulo malo: Villarruel le da al PJ m\u00e1s poder en el Consejo de la Magistr",
+        "Titulo malo: Sin consenso para un paro, la CGT llamar\u00e1 a un cese de activ",
         "Titulo malo: Bill Gates recorre la Argentina en modo turista: Ushuaia, pe"
       ],
       "titulos": [
-        "Tras reclamos de la Iglesia, el Senado debatirá la ley de ludopatía",
-        "Martín Menem debe resolver la disputa del PRO por una banca",
+        "Tras reclamos de la Iglesia, el Senado debatir\u00e1 la ley de ludopat\u00eda",
+        "Mart\u00edn Menem debe resolver la disputa del PRO por una banca",
         "La Corte Suprema obliga al Estado a publicar datos educativos",
-        "El embajador británico admitió tensiones por el petróleo en Malvinas",
+        "El embajador brit\u00e1nico admiti\u00f3 tensiones por el petr\u00f3leo en Malvinas",
         "La CGT moviliza por la crisis en las obras sociales sindicales",
-        "Tucumán entregó al Gobierno una carta histórica sobre Malvinas"
+        "Tucum\u00e1n entreg\u00f3 al Gobierno una carta hist\u00f3rica sobre Malvinas"
       ]
     },
     {
@@ -474,15 +459,15 @@
       "cinta": true,
       "estado": "OK",
       "detalle": [
-        "Titulo malo: Presti firma con Italia una Carta de Intención para renovar "
+        "Titulo malo: Presti firma con Italia una Carta de Intenci\u00f3n para renovar "
       ],
       "titulos": [
-        "El Senado eligió sus cuatro representantes para la Magistratura",
-        "Uñac, Quintela y Capitanich se reúnen para mostrar unidad peronista",
-        "El Gobierno negoció lugares en listas de 2027 para suspender las PASO",
-        "El Senado aprobó el régimen de cabotaje y marina mercante",
+        "El Senado eligi\u00f3 sus cuatro representantes para la Magistratura",
+        "U\u00f1ac, Quintela y Capitanich se re\u00fanen para mostrar unidad peronista",
+        "El Gobierno negoci\u00f3 lugares en listas de 2027 para suspender las PASO",
+        "El Senado aprob\u00f3 el r\u00e9gimen de cabotaje y marina mercante",
         "Villarruel, tras cierre de planta Arcor: \"Sin industria no hay trabajo",
-        "El Senado aprobó la reforma que restablece la Ley de Tierras"
+        "El Senado aprob\u00f3 la reforma que restablece la Ley de Tierras"
       ]
     },
     {
@@ -491,13 +476,13 @@
       "cinta": true,
       "estado": "OK",
       "detalle": [
-        "Titulo malo: La Corte declaró inconstitucionales los artículos del DNU qu"
+        "Titulo malo: La Corte declar\u00f3 inconstitucionales los art\u00edculos del DNU qu"
       ],
       "titulos": [
-        "El diputado que dejó LLA quiere gobernar Tucumán y apoya a Bullrich",
-        "El Gobierno evalúa retomar la ley Malvinas tras fracaso en Diputados",
+        "El diputado que dej\u00f3 LLA quiere gobernar Tucum\u00e1n y apoya a Bullrich",
+        "El Gobierno eval\u00faa retomar la ley Malvinas tras fracaso en Diputados",
         "El 41% de hogares con chicos no cubre sus gastos corrientes",
-        "Sobrina de Insfrán fue designada en el Superior Tribunal de Formosa",
+        "Sobrina de Insfr\u00e1n fue designada en el Superior Tribunal de Formosa",
         "Milei culpa al exterior por la inestabilidad financiera",
         "Pelea Cornejo-Petri por Mendoza: la Casa Rosada no interviene"
       ]
@@ -509,12 +494,12 @@
       "estado": "OK",
       "detalle": [],
       "titulos": [
-        "La Libertad Avanza de Neuquén reúne su congreso sin candidatos",
-        "Avanza en Diputados la formalización gratuita de clubes de barrio",
-        "Ignacio Torres fijó elecciones en Chubut para marzo de 2027",
-        "Máximo Kirchner: \"Vamos a armar todo el quilombo que haya que armar\"",
+        "La Libertad Avanza de Neuqu\u00e9n re\u00fane su congreso sin candidatos",
+        "Avanza en Diputados la formalizaci\u00f3n gratuita de clubes de barrio",
+        "Ignacio Torres fij\u00f3 elecciones en Chubut para marzo de 2027",
+        "M\u00e1ximo Kirchner: \"Vamos a armar todo el quilombo que haya que armar\"",
         "Cuatro gobernadores debatieron federalismo y las PASO",
-        "La reforma política cambiaría las reglas de la veda electoral"
+        "La reforma pol\u00edtica cambiar\u00eda las reglas de la veda electoral"
       ]
     },
     {
@@ -523,16 +508,16 @@
       "cinta": true,
       "estado": "OK",
       "detalle": [
-        "Candado (dice 'muert' y la noticia original no): Murió Noemí Geminiani, diputada peronista y dirige",
-        "Titulo malo: Carlos Presti firmó una Carta de Intención con Italia para c"
+        "Candado (dice 'muert' y la noticia original no): Muri\u00f3 Noem\u00ed Geminiani, diputada peronista y dirige",
+        "Titulo malo: Carlos Presti firm\u00f3 una Carta de Intenci\u00f3n con Italia para c"
       ],
       "titulos": [
-        "La Cámara le dio la Mención de Honor a la teóloga Emilce Cuda",
-        "San Isidro usó su acento típico para pedir que saquen la basura",
+        "La C\u00e1mara le dio la Menci\u00f3n de Honor a la te\u00f3loga Emilce Cuda",
+        "San Isidro us\u00f3 su acento t\u00edpico para pedir que saquen la basura",
         "Sergio Massa reorganiza el Frente Renovador de cara a 2027",
-        "Asís calificó de vergüenza que el Gobierno cancele las PASO",
-        "El intendente de Berazategui declaró por una oferta para atacarlo",
-        "Posadas derogó la Ley de Lemas gracias a La Libertad Avanza"
+        "As\u00eds calific\u00f3 de verg\u00fcenza que el Gobierno cancele las PASO",
+        "El intendente de Berazategui declar\u00f3 por una oferta para atacarlo",
+        "Posadas derog\u00f3 la Ley de Lemas gracias a La Libertad Avanza"
       ]
     },
     {
@@ -542,14 +527,14 @@
       "estado": "OK",
       "detalle": [
         "Titulo malo: Conflicto de intereses traba dos proyectos clave en Diputado",
-        "Candado (dice 'muert' y la noticia original no): Noemí Geminiani, legisladora peronista porteña, mu"
+        "Candado (dice 'muert' y la noticia original no): Noem\u00ed Geminiani, legisladora peronista porte\u00f1a, mu"
       ],
       "titulos": [
-        "Máximo Kirchner toma el Congreso del PJ sin acto ni militantes",
+        "M\u00e1ximo Kirchner toma el Congreso del PJ sin acto ni militantes",
         "Tesla llega a Argentina con autos desde u$s40.990",
-        "Fracasó el intento de restaurar las listas colectoras",
+        "Fracas\u00f3 el intento de restaurar las listas colectoras",
         "Bullrich choca con Caputo por cambios en la Ley Malvinas",
-        "Eguía lanzó un spot con astronauta para ser diputado en Neuquén",
+        "Egu\u00eda lanz\u00f3 un spot con astronauta para ser diputado en Neuqu\u00e9n",
         "CGT y Gobierno en conflicto por dirigentes con triunfos judicializados"
       ]
     },
@@ -559,16 +544,16 @@
       "cinta": true,
       "estado": "OK",
       "detalle": [
-        "Sin foto de Carlos Luciani: Luciani pide apartar un perito ligado a Lázaro Báe",
-        "Candado (dice 'muert' y la noticia original no): Noemí Geminiani, legisladora peronista porteña, mu"
+        "Sin foto de Carlos Luciani: Luciani pide apartar un perito ligado a L\u00e1zaro B\u00e1e",
+        "Candado (dice 'muert' y la noticia original no): Noem\u00ed Geminiani, legisladora peronista porte\u00f1a, mu"
       ],
       "titulos": [
         "Kicillof usa las PASO bonaerenses como carta frente a Massa y CFK",
-        "La Corte Suprema prohíbe los aumentos libres de las prepagas",
-        "La Corte anuló parte del megadecreto de Milei: qué significa",
+        "La Corte Suprema proh\u00edbe los aumentos libres de las prepagas",
+        "La Corte anul\u00f3 parte del megadecreto de Milei: qu\u00e9 significa",
         "Milei busca evitar una interna con Bullrich en las elecciones",
-        "Macri apoyó al Gobierno, pero la interna del PRO traba el acuerdo",
-        "Milei volvió a la escena pública tras la estadía de León XIV"
+        "Macri apoy\u00f3 al Gobierno, pero la interna del PRO traba el acuerdo",
+        "Milei volvi\u00f3 a la escena p\u00fablica tras la estad\u00eda de Le\u00f3n XIV"
       ]
     },
     {
@@ -580,10 +565,10 @@
         "Titulo malo: Milei modifica las reglas electorales para enfrentar al pero"
       ],
       "titulos": [
-        "El Gobierno logra dictamen del Súper RIGI con concesiones a aliados",
-        "Pilar Ramírez pide suspender las PASO en la Ciudad de Buenos Aires",
-        "Kicillof nombró a Cristina en un acto con intendentes de La Cámpora",
-        "Nadia Márquez quiere gobernar Neuquén pero la ley la frena",
+        "El Gobierno logra dictamen del S\u00faper RIGI con concesiones a aliados",
+        "Pilar Ram\u00edrez pide suspender las PASO en la Ciudad de Buenos Aires",
+        "Kicillof nombr\u00f3 a Cristina en un acto con intendentes de La C\u00e1mpora",
+        "Nadia M\u00e1rquez quiere gobernar Neuqu\u00e9n pero la ley la frena",
         "Cambian ley para facilitar escrituras a miles de familias"
       ]
     },
@@ -593,18 +578,18 @@
       "cinta": true,
       "estado": "OK",
       "detalle": [
-        "Titulo malo: Murió Noemí Geminiani, legisladora porteña del peronismo y s",
-        "Titulo malo: La tensión entre el PRO y Provincias Unidas trabó la sesión ",
+        "Titulo malo: Muri\u00f3 Noem\u00ed Geminiani, legisladora porte\u00f1a del peronismo y s",
+        "Titulo malo: La tensi\u00f3n entre el PRO y Provincias Unidas trab\u00f3 la sesi\u00f3n ",
         "Titulo malo: Massa propone un sistema \"Face ID\" para resolver la interna ",
         "Titulo malo: Milei altera las reglas electorales para aislar al peronismo"
       ],
       "titulos": [
-        "Juez se burló de De Loredo en video y lo mandó al asiento de atrás",
+        "Juez se burl\u00f3 de De Loredo en video y lo mand\u00f3 al asiento de atr\u00e1s",
         "Sergio Massa y Cristina Kirchner presionan juntos a Kicillof",
-        "Karina Milei convoca a la Mesa Política para definir proyectos clave",
-        "Juez y Bornoroni convocan a De Loredo a la unidad en Córdoba",
+        "Karina Milei convoca a la Mesa Pol\u00edtica para definir proyectos clave",
+        "Juez y Bornoroni convocan a De Loredo a la unidad en C\u00f3rdoba",
         "Sergio Massa intenta conducir al peronismo rumbo a 2027",
-        "Chiarella inauguró el Encuentro de Mujeres Radicales en Trelew"
+        "Chiarella inaugur\u00f3 el Encuentro de Mujeres Radicales en Trelew"
       ]
     },
     {
@@ -614,15 +599,15 @@
       "estado": "SIN NOVEDADES",
       "detalle": [
         "Error armando una nota: Expecting value: line 1 column 1 (char 0)",
-        "Titulo distinto de la noticia original: Las PASO cumplen 15 años y ningún gobierno pudo cambiar",
-        "Candado (dice 'incendio' y la noticia original no): Karina Milei negoció para evitar un traspié del of",
+        "Titulo distinto de la noticia original: Las PASO cumplen 15 a\u00f1os y ning\u00fan gobierno pudo cambiar",
+        "Candado (dice 'incendio' y la noticia original no): Karina Milei negoci\u00f3 para evitar un traspi\u00e9 del of",
         "Mismo tema que otra nota: El Gobierno atribuye la turbulencia a dudas sobre reele"
       ],
       "titulos": [
         "Las sesiones terminan con Presupuesto y PASO sin resolver",
-        "Milei pierde el control político mientras la economía no repunta",
-        "El oficialismo articula apoyos con el riesgo país en 1.000 puntos",
-        "Políticos de izquierda y derecha festejaron el título de Boca"
+        "Milei pierde el control pol\u00edtico mientras la econom\u00eda no repunta",
+        "El oficialismo articula apoyos con el riesgo pa\u00eds en 1.000 puntos",
+        "Pol\u00edticos de izquierda y derecha festejaron el t\u00edtulo de Boca"
       ]
     },
     {
@@ -632,13 +617,13 @@
       "estado": "PROBLEMA",
       "detalle": [
         "Error armando una nota: Expecting value: line 1 column 1 (char 0)",
-        "Titulo malo: Se profundiza la interna macrista en CABA: De Andreis desafí",
-        "Titulo malo: El kicillofismo elige evitar la confrontación tras quedar fu"
+        "Titulo malo: Se profundiza la interna macrista en CABA: De Andreis desaf\u00ed",
+        "Titulo malo: El kicillofismo elige evitar la confrontaci\u00f3n tras quedar fu"
       ],
       "titulos": [
         "Salta desdobla las elecciones y vota gobernador en 2027",
-        "El padrón provisorio 2027 ya está disponible para consulta",
-        "El juicio de Núremberg estuvo a punto de no realizarse"
+        "El padr\u00f3n provisorio 2027 ya est\u00e1 disponible para consulta",
+        "El juicio de N\u00faremberg estuvo a punto de no realizarse"
       ]
     },
     {
@@ -647,14 +632,14 @@
       "cinta": true,
       "estado": "SIN NOVEDADES",
       "detalle": [
-        "Candado (dice 'atentado' y la noticia original no): Argentina reclamó a Irán que cese las amenazas con",
-        "Mismo tema que otra nota: Villarruel atacó al canciller Quirno por gastos en Canc"
+        "Candado (dice 'atentado' y la noticia original no): Argentina reclam\u00f3 a Ir\u00e1n que cese las amenazas con",
+        "Mismo tema que otra nota: Villarruel atac\u00f3 al canciller Quirno por gastos en Canc"
       ],
       "titulos": [
         "Javier Milei defiende el manejo del oro del Banco Central",
-        "Villarruel atacó a Quirno por el cierre de 32.000 empresas",
+        "Villarruel atac\u00f3 a Quirno por el cierre de 32.000 empresas",
         "Juan Manuel Urtubey pide renovar al peronismo sin Kirchner",
-        "Crisis política y turbulencia económica sacuden al Gobierno"
+        "Crisis pol\u00edtica y turbulencia econ\u00f3mica sacuden al Gobierno"
       ]
     },
     {
@@ -664,19 +649,19 @@
       "estado": "OK",
       "detalle": [
         "Error armando una nota: Expecting value: line 1 column 1 (char 0)",
-        "Mismo tema que otra nota: Diego Santilli dará su primer informe de gestión en el ",
-        "Candado (dice 'atentado' y la noticia original no): Argentina reclamó a Irán el cese de amenazas contr",
+        "Mismo tema que otra nota: Diego Santilli dar\u00e1 su primer informe de gesti\u00f3n en el ",
+        "Candado (dice 'atentado' y la noticia original no): Argentina reclam\u00f3 a Ir\u00e1n el cese de amenazas contr",
         "Candado (dice 'atentado' y la noticia original no): Causa Vialidad: fiscales pidieron apartar al perit",
-        "Candado (dice 'nacio' y la noticia original no): Milei respaldó a Bullrich y el Gobierno apunta a s",
-        "Candado (dice 'nacio' y la noticia original no): Las PASO: 15 años de intentos fallidos de reforma"
+        "Candado (dice 'nacio' y la noticia original no): Milei respald\u00f3 a Bullrich y el Gobierno apunta a s",
+        "Candado (dice 'nacio' y la noticia original no): Las PASO: 15 a\u00f1os de intentos fallidos de reforma"
       ],
       "titulos": [
         "El jefe de Gabinete debuta ante el Senado para rendir cuentas",
         "El Gobierno cambia de estrategia y ataca al kirchnerismo",
         "Lacunza: \"La paciencia social no le va a alcanzar al Gobierno\"",
-        "Jueces y fiscales esperan una cuarta postergación en Comodoro Py",
-        "Milei llega a 2027 con las PASO suspendidas y el riesgo país en alza",
-        "Karina Milei negoció para evitar un traspié del Gobierno"
+        "Jueces y fiscales esperan una cuarta postergaci\u00f3n en Comodoro Py",
+        "Milei llega a 2027 con las PASO suspendidas y el riesgo pa\u00eds en alza",
+        "Karina Milei negoci\u00f3 para evitar un traspi\u00e9 del Gobierno"
       ]
     },
     {
@@ -686,15 +671,15 @@
       "estado": "OK",
       "detalle": [
         "Titulo malo: Milei y Santilli cierran el congreso de LLA bonaerense con u",
-        "Titulo malo: La Casa Rosada \"vació\" el festejo del cumpleaños del rey Car"
+        "Titulo malo: La Casa Rosada \"vaci\u00f3\" el festejo del cumplea\u00f1os del rey Car"
       ],
       "titulos": [
         "El Gobierno pide a la UBA cancelar un homenaje a Santucho",
-        "El Gobierno recorta obras viales y acelera la concesión de rutas",
-        "Héctor Salomon censura prensa y lo premian con un cargo",
+        "El Gobierno recorta obras viales y acelera la concesi\u00f3n de rutas",
+        "H\u00e9ctor Salomon censura prensa y lo premian con un cargo",
         "El Gobierno busca recomponer lazos con gobernadores y el PRO",
         "Milei demora las propuestas de Lijo, Borinsky y Mahiques",
-        "Argentina condenó las amenazas de Irán contra Grossi"
+        "Argentina conden\u00f3 las amenazas de Ir\u00e1n contra Grossi"
       ]
     },
     {
@@ -703,16 +688,16 @@
       "cinta": false,
       "estado": "OK",
       "detalle": [
-        "Candado (dice 'muri' y la noticia original no): Peronismo, radicalismo, ex PRO y CC debatirán alte",
-        "Sin foto de Axel Kicillof: Kicillof no reacciona ante su exclusión del acto d",
+        "Candado (dice 'muri' y la noticia original no): Peronismo, radicalismo, ex PRO y CC debatir\u00e1n alte",
+        "Sin foto de Axel Kicillof: Kicillof no reacciona ante su exclusi\u00f3n del acto d",
         "Cinta: no hubo noticia nueva para la cinta"
       ],
       "titulos": [
         "Sturzenegger llama 'casta' a los empresarios pesqueros",
-        "Fernández Díaz: el atractivo de Milei se agota antes de las elecciones",
-        "Cornide critica a Bullrich por la ley de ludopatía infantil",
+        "Fern\u00e1ndez D\u00edaz: el atractivo de Milei se agota antes de las elecciones",
+        "Cornide critica a Bullrich por la ley de ludopat\u00eda infantil",
         "Lacunza: el PRO \"desaparece\" si se fusiona con Milei",
-        "La Iglesia pidió que el Senado apruebe la ley contra la ludopatía"
+        "La Iglesia pidi\u00f3 que el Senado apruebe la ley contra la ludopat\u00eda"
       ]
     },
     {
@@ -724,15 +709,15 @@
         "Error armando una nota: Expecting value: line 1 column 1 (char 0)",
         "Error armando una nota: Expecting value: line 1 column 1 (char 0)",
         "Titulo malo: El Vaticano y el Gobierno chocaron por la visita del Papa",
-        "Sin foto de Javier Milei: El índice Di Tella: la confianza en Milei supera a",
+        "Sin foto de Javier Milei: El \u00edndice Di Tella: la confianza en Milei supera a",
         "Cinta: Titulo de cinta sin la calidad necesaria."
       ],
       "titulos": [
         "Bullrich se adjudica frenar las colectoras en el Senado",
         "La confianza en el gobierno sube por segundo mes seguido",
-        "Crece la presión para que Venezuela llame a elecciones",
-        "El Gobierno vació el festejo del rey Carlos en la embajada británica",
-        "El oficialismo busca suspender las PASO con miras a la reelección"
+        "Crece la presi\u00f3n para que Venezuela llame a elecciones",
+        "El Gobierno vaci\u00f3 el festejo del rey Carlos en la embajada brit\u00e1nica",
+        "El oficialismo busca suspender las PASO con miras a la reelecci\u00f3n"
       ]
     },
     {
@@ -741,9 +726,9 @@
       "cinta": false,
       "estado": "PROBLEMA",
       "detalle": [
-        "Titulo malo: Ricardo Quintela llamó a unir al peronismo contra Milei: \"Ha",
-        "Titulo distinto de la noticia original: La Justicia revisará las condenas por el ataque a Crist",
-        "Titulo malo: Quintela, Uñac y Capitanich se reunieron en Chaco, donde el ",
+        "Titulo malo: Ricardo Quintela llam\u00f3 a unir al peronismo contra Milei: \"Ha",
+        "Titulo distinto de la noticia original: La Justicia revisar\u00e1 las condenas por el ataque a Crist",
+        "Titulo malo: Quintela, U\u00f1ac y Capitanich se reunieron en Chaco, donde el ",
         "Cinta: no hubo noticia nueva para la cinta"
       ],
       "titulos": [
@@ -763,7 +748,7 @@
         "Pablo Atchabahian declara ante la Justicia por el caso ANDIS",
         "El Gobierno frena conflictos internos para lograr votos en el Congreso",
         "El Gobierno busca incluir fondos para la Ley de Discapacidad en 2027",
-        "Quintela convocó al peronismo unido contra Milei en Chaco"
+        "Quintela convoc\u00f3 al peronismo unido contra Milei en Chaco"
       ]
     },
     {
@@ -772,19 +757,19 @@
       "cinta": true,
       "estado": "PROBLEMA",
       "detalle": [
-        "Titulo malo: El Senado prevé aprobar 139 ascensos diplomáticos, 16 sin av",
-        "Candado (dice 'accidente' y la noticia original no): Naviera chilena irá a Malvinas sin pedir permiso a",
-        "Titulo malo: El mercado le marca límites a Milei y crecen las dudas sobre",
+        "Titulo malo: El Senado prev\u00e9 aprobar 139 ascensos diplom\u00e1ticos, 16 sin av",
+        "Candado (dice 'accidente' y la noticia original no): Naviera chilena ir\u00e1 a Malvinas sin pedir permiso a",
+        "Titulo malo: El mercado le marca l\u00edmites a Milei y crecen las dudas sobre",
         "Repetida: La Iglesia reclama al Senado que trate el proyecto contra la",
-        "Titulo malo: El Gobierno desplazó a la cúpula del PAMI y designó a sus re",
-        "Candado (dice 'asesina' y la noticia original no): La Justicia revisará hoy los procesamientos por el"
+        "Titulo malo: El Gobierno desplaz\u00f3 a la c\u00fapula del PAMI y design\u00f3 a sus re",
+        "Candado (dice 'asesina' y la noticia original no): La Justicia revisar\u00e1 hoy los procesamientos por el"
       ],
       "titulos": [
         "El Gobierno quiere suspender las PASO antes de 2027",
-        "Verónica Pérez asume como nueva directora ejecutiva del PAMI",
-        "El Gobierno reemplaza a las dos autoridades máximas del PAMI",
-        "Milei enfrenta crisis con Brasil y señales de alarma económica",
-        "El PJ debate cómo repartir candidaturas sin PASO"
+        "Ver\u00f3nica P\u00e9rez asume como nueva directora ejecutiva del PAMI",
+        "El Gobierno reemplaza a las dos autoridades m\u00e1ximas del PAMI",
+        "Milei enfrenta crisis con Brasil y se\u00f1ales de alarma econ\u00f3mica",
+        "El PJ debate c\u00f3mo repartir candidaturas sin PASO"
       ]
     },
     {
@@ -793,16 +778,16 @@
       "cinta": true,
       "estado": "OK",
       "detalle": [
-        "Titulo malo: Polémica en Tucumán por proyecto del peronismo para bajar pu",
-        "Titulo malo: El Gobierno eliminó 46.502 empleos públicos y ahorra US$ 3.4"
+        "Titulo malo: Pol\u00e9mica en Tucum\u00e1n por proyecto del peronismo para bajar pu",
+        "Titulo malo: El Gobierno elimin\u00f3 46.502 empleos p\u00fablicos y ahorra US$ 3.4"
       ],
       "titulos": [
         "Patricia Bullrich rechaza el lugar que le ofrecen los Milei en 2027",
-        "El fiscal denunció a Sociales-UBA por homenaje a Santucho",
-        "Javier Milei recibió al presidente de Polonia en Casa Rosada",
-        "Calle dijo que compró el departamento debajo del de Kirchner",
-        "La Libertad Avanza va camino al récord de menos leyes aprobadas",
-        "Villarruel atacó el homenaje a Santucho en la UBA"
+        "El fiscal denunci\u00f3 a Sociales-UBA por homenaje a Santucho",
+        "Javier Milei recibi\u00f3 al presidente de Polonia en Casa Rosada",
+        "Calle dijo que compr\u00f3 el departamento debajo del de Kirchner",
+        "La Libertad Avanza va camino al r\u00e9cord de menos leyes aprobadas",
+        "Villarruel atac\u00f3 el homenaje a Santucho en la UBA"
       ]
     },
     {
@@ -812,16 +797,16 @@
       "estado": "OK",
       "detalle": [
         "Error armando una nota: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-        "Titulo distinto de la noticia original: La fiscalía dictaminó inconstitucional el decreto de Mi",
-        "Titulo malo: Gobierno amenaza con más sanciones al Garrahan tras protesta"
+        "Titulo distinto de la noticia original: La fiscal\u00eda dictamin\u00f3 inconstitucional el decreto de Mi",
+        "Titulo malo: Gobierno amenaza con m\u00e1s sanciones al Garrahan tras protesta"
       ],
       "titulos": [
-        "El Gobierno convocará sesiones extraordinarias durante diciembre",
-        "Milei viaja a Paraguay a su primer encuentro con el sucesor de Peña",
-        "El Gobierno ratifica su programa y asegura que la actividad crecerá",
-        "El peronismo pide cambios al presupuesto porteño antes de diciembre",
+        "El Gobierno convocar\u00e1 sesiones extraordinarias durante diciembre",
+        "Milei viaja a Paraguay a su primer encuentro con el sucesor de Pe\u00f1a",
+        "El Gobierno ratifica su programa y asegura que la actividad crecer\u00e1",
+        "El peronismo pide cambios al presupuesto porte\u00f1o antes de diciembre",
         "Argentina quiere armar sus F-16 con misiles antibuque",
-        "La oposición criticó al Gobierno por la recesión técnica"
+        "La oposici\u00f3n critic\u00f3 al Gobierno por la recesi\u00f3n t\u00e9cnica"
       ]
     },
     {
@@ -831,16 +816,16 @@
       "estado": "OK",
       "detalle": [
         "Titulo malo: Sea Shipping Line opera la ruta Punta Arenas-Malvinas con ne",
-        "Candado (dice 'muert' y la noticia original no): El sindicato petrolero de Neuquén lanzó su propio ",
-        "Titulo malo: La UBA premió a Borinsky mientras la Corte lo cuestiona y un"
+        "Candado (dice 'muert' y la noticia original no): El sindicato petrolero de Neuqu\u00e9n lanz\u00f3 su propio ",
+        "Titulo malo: La UBA premi\u00f3 a Borinsky mientras la Corte lo cuestiona y un"
       ],
       "titulos": [
-        "La Iglesia se reunió con diputados bonaerenses por la ludopatía",
-        "El Senado prevé aprobar ascensos de 139 diplomáticos",
-        "El PJ no tiene claro cómo elegir a su candidato presidencial",
-        "Jorge Macri eliminó el Ministerio de Espacio Público de CABA",
+        "La Iglesia se reuni\u00f3 con diputados bonaerenses por la ludopat\u00eda",
+        "El Senado prev\u00e9 aprobar ascensos de 139 diplom\u00e1ticos",
+        "El PJ no tiene claro c\u00f3mo elegir a su candidato presidencial",
+        "Jorge Macri elimin\u00f3 el Ministerio de Espacio P\u00fablico de CABA",
         "La Libertad Avanza busca aliados en cuatro provincias para 2027",
-        "Caso fentanilo: juez rechazó nulidad pedida por la defensa"
+        "Caso fentanilo: juez rechaz\u00f3 nulidad pedida por la defensa"
       ]
     },
     {
@@ -851,17 +836,17 @@
       "detalle": [
         "Error armando una nota: HTTPSConnectionPool(host='datapolitica.com', port=443): Read timed out. (read timeout=30)",
         "Titulo malo: Lorena Villaverde dice que la forzaron a renunciar al Senado",
-        "Titulo malo: Vidal habilitó la venta de tierras protegidas frente al Peri",
+        "Titulo malo: Vidal habilit\u00f3 la venta de tierras protegidas frente al Peri",
         "Sin foto de Maurice Passalacqua: Passalacqua recibe dirigentes del PJ tras su ruptu",
-        "Candado (dice 'muert' y la noticia original no): Por qué el papa Francisco no volvió a la Argentina",
-        "Titulo malo: La CGT confirmó un cese de actividades de dos horas antes de"
+        "Candado (dice 'muert' y la noticia original no): Por qu\u00e9 el papa Francisco no volvi\u00f3 a la Argentina",
+        "Titulo malo: La CGT confirm\u00f3 un cese de actividades de dos horas antes de"
       ],
       "titulos": [
-        "El Senado inicia su última semana con foco en suspender las PASO",
-        "La fiscalía dictaminó que el decreto universitario es inconstitucional",
-        "El Gobierno atribuye la suba del riesgo país a factores externos",
-        "Frigerio envió un proyecto para eliminar las PASO en Entre Ríos",
-        "Naviera chilena irá a Malvinas sin pedir permiso a Argentina",
+        "El Senado inicia su \u00faltima semana con foco en suspender las PASO",
+        "La fiscal\u00eda dictamin\u00f3 que el decreto universitario es inconstitucional",
+        "El Gobierno atribuye la suba del riesgo pa\u00eds a factores externos",
+        "Frigerio envi\u00f3 un proyecto para eliminar las PASO en Entre R\u00edos",
+        "Naviera chilena ir\u00e1 a Malvinas sin pedir permiso a Argentina",
         "Santilli defiende en el Senado el ajuste social de Milei"
       ]
     },
@@ -873,17 +858,17 @@
       "detalle": [
         "Titulo malo: Los rectores advirtieron al Congreso sobre el ajuste a las u",
         "Sin foto de Flavio Caputo: Hermanos Caputo: reabre la causa por pagos a Revol",
-        "Candado (tema sensible ('atentado') que no salio en otros 2 diarios (confirmaron: ambito.com)): Cámara Federal revocó sobreseimientos de hermanos ",
-        "Control (copia una frase de la nota original ('de la cumbre del mercosur en mon): Milei viajará en diciembre a Paraguay, Urugua",
-        "Titulo malo: El Senado vota este jueves la suspensión de las PASO y la le",
-        "Candado (dice 'nacio' y la noticia original no): Tensión gremial: líderes de la CGT piden que Traba"
+        "Candado (tema sensible ('atentado') que no salio en otros 2 diarios (confirmaron: ambito.com)): C\u00e1mara Federal revoc\u00f3 sobreseimientos de hermanos ",
+        "Control (copia una frase de la nota original ('de la cumbre del mercosur en mon): Milei viajar\u00e1 en diciembre a Paraguay, Urugua",
+        "Titulo malo: El Senado vota este jueves la suspensi\u00f3n de las PASO y la le",
+        "Candado (dice 'nacio' y la noticia original no): Tensi\u00f3n gremial: l\u00edderes de la CGT piden que Traba"
       ],
       "titulos": [
         "Orrego quiere eliminar la Ley de Lemas y cambiar el sistema electoral",
-        "El Gobierno enfrenta recesión técnica y apuesta al aguante hasta 2027",
-        "El PRO apoyará el Presupuesto 2027 pero negocia cambios",
+        "El Gobierno enfrenta recesi\u00f3n t\u00e9cnica y apuesta al aguante hasta 2027",
+        "El PRO apoyar\u00e1 el Presupuesto 2027 pero negocia cambios",
         "Patricia Bullrich presiona a Milei y se postula para 2027",
-        "AFA: millones que habrían quedado en el exterior y el rol de Toviggino"
+        "AFA: millones que habr\u00edan quedado en el exterior y el rol de Toviggino"
       ]
     },
     {
@@ -892,20 +877,20 @@
       "cinta": true,
       "estado": "OK",
       "detalle": [
-        "Titulo malo: Patricia Bullrich pidió quitar muñecas del Garrahan de las b",
-        "Control (copia una frase de la nota original ('la movilizacion partio desde tri): Ni Una Menos volvió a las calles contra el aj",
-        "Titulo distinto de la noticia original: Rodríguez Larreta y el Turco García se mostraron con mi",
-        "Repetida: Universidades advierten que no funcionarán en 2027 sin finan",
-        "Control (copia una frase de la nota original ('tribunal considero que el mecani): La Justicia rechazó que una pyme pague indemn",
+        "Titulo malo: Patricia Bullrich pidi\u00f3 quitar mu\u00f1ecas del Garrahan de las b",
+        "Control (copia una frase de la nota original ('la movilizacion partio desde tri): Ni Una Menos volvi\u00f3 a las calles contra el aj",
+        "Titulo distinto de la noticia original: Rodr\u00edguez Larreta y el Turco Garc\u00eda se mostraron con mi",
+        "Repetida: Universidades advierten que no funcionar\u00e1n en 2027 sin finan",
+        "Control (copia una frase de la nota original ('tribunal considero que el mecani): La Justicia rechaz\u00f3 que una pyme pague indemn",
         "Control (copia una frase de la nota original ('lleva el membrete de la comision): Malvinas endurece las reglas para visitar el "
       ],
       "titulos": [
-        "Universidades advierten que no podrán funcionar en 2027 sin más fondos",
-        "La Corte Suprema sorteó conjueces por torturas en Malvinas",
+        "Universidades advierten que no podr\u00e1n funcionar en 2027 sin m\u00e1s fondos",
+        "La Corte Suprema sorte\u00f3 conjueces por torturas en Malvinas",
         "Milei deja a Caputo solo en Corrientes y prioriza Paraguay",
-        "La Justicia prorroga la intervención en la UOM hasta mayo de 2027",
+        "La Justicia prorroga la intervenci\u00f3n en la UOM hasta mayo de 2027",
         "La CGT moviliza contra el Gobierno por fondos de salud gremial",
-        "Villaverde demandó al Congreso y quiere ser candidata en 2027"
+        "Villaverde demand\u00f3 al Congreso y quiere ser candidata en 2027"
       ]
     },
     {
@@ -916,15 +901,15 @@
       "detalle": [
         "Titulo malo: El Senado sesiona para aprobar y girar a Diputados la elimin",
         "Titulo malo: El Gobierno se pone a prueba en el Congreso y reniega de la ",
-        "Titulo malo: El Gobierno envió un refuerzo de casi $60 mil millones para ",
+        "Titulo malo: El Gobierno envi\u00f3 un refuerzo de casi $60 mil millones para ",
         "Titulo malo: Flavio y Rosana Caputo enfrentan una causa reabierta por fin",
         "Titulo malo: Grupos provida y aliados del oficialismo auspician la visita",
         "Candado (dice 'muert' y la noticia original no): Diputados bonaerenses postergaron el debate sobre "
       ],
       "titulos": [
         "La CGT marcha por la crisis de las obras sociales y exige respuesta",
-        "Tres listas disputan la conducción de los Metrodelegados",
-        "PAMI le debe $28.038 millones a hospitales públicos del país"
+        "Tres listas disputan la conducci\u00f3n de los Metrodelegados",
+        "PAMI le debe $28.038 millones a hospitales p\u00fablicos del pa\u00eds"
       ]
     },
     {
@@ -933,17 +918,17 @@
       "cinta": true,
       "estado": "PROBLEMA",
       "detalle": [
-        "Titulo malo: La canciller de Finlandia visitó Argentina y pidió avanzar e",
-        "Titulo malo: Caso Chocolate: un fiscal desestimó la denuncia de un juez p",
+        "Titulo malo: La canciller de Finlandia visit\u00f3 Argentina y pidi\u00f3 avanzar e",
+        "Titulo malo: Caso Chocolate: un fiscal desestim\u00f3 la denuncia de un juez p",
         "Control (tiene el numero 2027 que no esta en ninguna fuente): El gobernador bonaerense y la ministra de Seg",
-        "Titulo malo: Atentado contra Cristina: la Justicia revocó sobreseimientos",
+        "Titulo malo: Atentado contra Cristina: la Justicia revoc\u00f3 sobreseimientos",
         "Titulo malo: Pagano impugna ante la Corte a senadora libertaria por una v",
-        "Titulo malo: Tapia consiguió permiso para viajar al exterior, pero el jue"
+        "Titulo malo: Tapia consigui\u00f3 permiso para viajar al exterior, pero el jue"
       ],
       "titulos": [
         "Milei presenta su libro sobre moral a funcionarios y legisladores",
-        "Luis Juez: el Senado suspendería las PASO 2027 con 41 o 42 votos",
-        "El Gobierno activa negociaciones de último momento por el Presupuesto",
+        "Luis Juez: el Senado suspender\u00eda las PASO 2027 con 41 o 42 votos",
+        "El Gobierno activa negociaciones de \u00faltimo momento por el Presupuesto",
         "El Senado debate la reforma electoral de Milei"
       ]
     },
@@ -953,20 +938,20 @@
       "cinta": true,
       "estado": "OK",
       "detalle": [
-        "Titulo malo: Diputados convirtió en ley la reforma del Banco Central y el",
-        "Titulo malo: Polémica en la Legislatura bonaerense al debatir límites al ",
-        "Titulo malo: Un juez federal frenó los despidos en la obra social de las ",
-        "Titulo malo: Menem cerró sistemas de Diputados por riesgo de ciberataques",
+        "Titulo malo: Diputados convirti\u00f3 en ley la reforma del Banco Central y el",
+        "Titulo malo: Pol\u00e9mica en la Legislatura bonaerense al debatir l\u00edmites al ",
+        "Titulo malo: Un juez federal fren\u00f3 los despidos en la obra social de las ",
+        "Titulo malo: Menem cerr\u00f3 sistemas de Diputados por riesgo de ciberataques",
         "Titulo malo: Angelici reaparece mientras el Senado debate limitar las apu",
-        "Repetida: Fiscal desestimó denuncia contra diputados bonaerenses por C"
+        "Repetida: Fiscal desestim\u00f3 denuncia contra diputados bonaerenses por C"
       ],
       "titulos": [
         "Docentes y estudiantes marchan al Congreso por salarios",
-        "Diputados sancionó la reforma del Banco Central y Milei celebró",
+        "Diputados sancion\u00f3 la reforma del Banco Central y Milei celebr\u00f3",
         "ONG exigen que el debate presidencial siga siendo obligatorio",
-        "Santilli ratificó la postura del Gobierno en Malvinas y pidió una ley",
-        "Milei se reunió con Pedro Alliana, nuevo presidente paraguayo",
-        "Brasil estudia reemplazar a Milei en la asunción de Lula"
+        "Santilli ratific\u00f3 la postura del Gobierno en Malvinas y pidi\u00f3 una ley",
+        "Milei se reuni\u00f3 con Pedro Alliana, nuevo presidente paraguayo",
+        "Brasil estudia reemplazar a Milei en la asunci\u00f3n de Lula"
       ]
     },
     {
@@ -975,18 +960,18 @@
       "cinta": true,
       "estado": "PROBLEMA",
       "detalle": [
-        "Candado (dice 'sepult' y la noticia original no): Caso Chocolate: fiscal descartó encubrimiento de d",
-        "Titulo malo: Irónica risa de Bullrich mientras Mayans decía que Milei qui",
-        "Titulo malo: Massa en Córdoba: 'Necesitamos ciencia y pensamiento autónom",
-        "Titulo malo: El oro argentino está en Londres y Argentina ya no tiene cus",
-        "Titulo malo: El Senado dio media sanción a la reforma electoral que suspe",
+        "Candado (dice 'sepult' y la noticia original no): Caso Chocolate: fiscal descart\u00f3 encubrimiento de d",
+        "Titulo malo: Ir\u00f3nica risa de Bullrich mientras Mayans dec\u00eda que Milei qui",
+        "Titulo malo: Massa en C\u00f3rdoba: 'Necesitamos ciencia y pensamiento aut\u00f3nom",
+        "Titulo malo: El oro argentino est\u00e1 en Londres y Argentina ya no tiene cus",
+        "Titulo malo: El Senado dio media sanci\u00f3n a la reforma electoral que suspe",
         "Titulo malo: Guido Giana: allanaron al exfuncionario de Salud por una plu"
       ],
       "titulos": [
         "Los hermanos Passaglia propusieron priorizar argentinos en el empleo",
-        "El Gobierno propone cárcel y multas para las apuestas ilegales",
+        "El Gobierno propone c\u00e1rcel y multas para las apuestas ilegales",
         "Denuncian un acuerdo en el Senado sobre publicidad de apuestas",
-        "Cruces entre LLA y la oposición por un intento de interpelar a Quirno"
+        "Cruces entre LLA y la oposici\u00f3n por un intento de interpelar a Quirno"
       ]
     },
     {
@@ -995,17 +980,17 @@
       "cinta": true,
       "estado": "OK",
       "detalle": [
-        "Titulo distinto de la noticia original: Diputados aprobó el Presupuesto 2027 con menos fondos u",
-        "Titulo malo: El Senado aprobó el Registro de Alimentantes Morosos, cambio",
-        "Control (copia una frase de la nota original ('el proyecto aprobado en el senad): Ficha Limpia: cómo controlará antecedentes de"
+        "Titulo distinto de la noticia original: Diputados aprob\u00f3 el Presupuesto 2027 con menos fondos u",
+        "Titulo malo: El Senado aprob\u00f3 el Registro de Alimentantes Morosos, cambio",
+        "Control (copia una frase de la nota original ('el proyecto aprobado en el senad): Ficha Limpia: c\u00f3mo controlar\u00e1 antecedentes de"
       ],
       "titulos": [
-        "El Tribunal del Mar dictará su fallo sobre el petróleo de Malvinas",
-        "Jorge Macri admitió un error grave en operativo policial en Caballito",
-        "El Senado postergó otra vez el debate sobre falsas denuncias",
-        "Juan Grabois exigió la renuncia de Caputo y lo llamó 'garca fracasado'",
-        "La AGN detectó que el oro argentino en Inglaterra no tiene seguro",
-        "Roy Cortina lanzó un instituto socialdemócrata opositor"
+        "El Tribunal del Mar dictar\u00e1 su fallo sobre el petr\u00f3leo de Malvinas",
+        "Jorge Macri admiti\u00f3 un error grave en operativo policial en Caballito",
+        "El Senado posterg\u00f3 otra vez el debate sobre falsas denuncias",
+        "Juan Grabois exigi\u00f3 la renuncia de Caputo y lo llam\u00f3 'garca fracasado'",
+        "La AGN detect\u00f3 que el oro argentino en Inglaterra no tiene seguro",
+        "Roy Cortina lanz\u00f3 un instituto socialdem\u00f3crata opositor"
       ]
     },
     {
@@ -1014,20 +999,20 @@
       "cinta": true,
       "estado": "OK",
       "detalle": [
-        "Titulo malo: Coto descartó una interna en LLA y negó una disputa por el l",
-        "Control (copia una frase de la nota original ('cambios en materia judicial bene): Diputados avanzó con el traspaso de la Justic",
-        "Titulo distinto de la noticia original: Bullrich bailó y lanzó un beso a cámara tras la sesión ",
-        "Control (copia una frase de la nota original ('organizado por le monde diplomat): Políticos y artistas debaten en la UBA una al",
-        "Control (tiene el numero 58 que no esta en ninguna fuente): El Senado aprobó penas de hasta 8 años de pri",
+        "Titulo malo: Coto descart\u00f3 una interna en LLA y neg\u00f3 una disputa por el l",
+        "Control (copia una frase de la nota original ('cambios en materia judicial bene): Diputados avanz\u00f3 con el traspaso de la Justic",
+        "Titulo distinto de la noticia original: Bullrich bail\u00f3 y lanz\u00f3 un beso a c\u00e1mara tras la sesi\u00f3n ",
+        "Control (copia una frase de la nota original ('organizado por le monde diplomat): Pol\u00edticos y artistas debaten en la UBA una al",
+        "Control (tiene el numero 58 que no esta en ninguna fuente): El Senado aprob\u00f3 penas de hasta 8 a\u00f1os de pri",
         "Control (copia una frase de la nota original ('menem anuncio medidas de segurid): Diputados confirma un incidente de seguridad "
       ],
       "titulos": [
         "Encuesta: la imagen de Cristina, Macri y Villarruel",
-        "Diputados aprobó el Presupuesto 2027: así votó cada legislador",
+        "Diputados aprob\u00f3 el Presupuesto 2027: as\u00ed vot\u00f3 cada legislador",
         "El peronismo bonaerense usa las PASO para evitar dividirse en 2027",
         "El Senado vota 68 a 3 para mantener el estatuto del periodista",
         "Macri critica la falta de previsibilidad en plenas negociaciones",
-        "Casación revisará condena y absoluciones por el caso ARA San Juan"
+        "Casaci\u00f3n revisar\u00e1 condena y absoluciones por el caso ARA San Juan"
       ]
     },
     {
@@ -1036,17 +1021,17 @@
       "cinta": true,
       "estado": "PROBLEMA",
       "detalle": [
-        "Titulo distinto de la noticia original: El Gobierno enviará al Congreso el acuerdo con EE.UU. e",
+        "Titulo distinto de la noticia original: El Gobierno enviar\u00e1 al Congreso el acuerdo con EE.UU. e",
         "Titulo malo: Trebucq advierte al Gobierno: minimizar los problemas de bol",
-        "Candado (tema sensible ('secuestr') que no salio en otros 2 diarios (confirmaron: ninguno)): Un fiscal pide que campos de Lázaro Báez los manej",
+        "Candado (tema sensible ('secuestr') que no salio en otros 2 diarios (confirmaron: ninguno)): Un fiscal pide que campos de L\u00e1zaro B\u00e1ez los manej",
         "Titulo malo: Imputado un dirigente de izquierda por mensajes antisemitas ",
-        "Candado (dice 'derrumbe' y la noticia original no): Hugo Passalacqua se lanza a la reelección y rompe ",
+        "Candado (dice 'derrumbe' y la noticia original no): Hugo Passalacqua se lanza a la reelecci\u00f3n y rompe ",
         "Candado (dice 'muert' y la noticia original no): Argentina busca inversiones y consolida alianzas c"
       ],
       "titulos": [
         "El Banco Central y la AGN se enfrentan por el oro argentino",
-        "La suspensión de las PASO divide a los candidatos alternativos",
-        "Passalacqua rompe con Rovira y va a la reelección con sello propio",
+        "La suspensi\u00f3n de las PASO divide a los candidatos alternativos",
+        "Passalacqua rompe con Rovira y va a la reelecci\u00f3n con sello propio",
         "Fiscal pide investigar giro de $260 millones de AFA a Tapia"
       ]
     },
@@ -1056,20 +1041,20 @@
       "cinta": true,
       "estado": "OK",
       "detalle": [
-        "Titulo malo: AFA: una empresa ligada a Tapia y Toviggino compró una mansi",
-        "Titulo malo: Tata Yofre cuestiona la reivindicación de las organizaciones",
+        "Titulo malo: AFA: una empresa ligada a Tapia y Toviggino compr\u00f3 una mansi",
+        "Titulo malo: Tata Yofre cuestiona la reivindicaci\u00f3n de las organizaciones",
         "Titulo malo: Cooperativas como pymes: el alivio fiscal no alcanza para fr",
-        "Control (tiene el numero 2026 que no esta en ninguna fuente): Insfrán pide a la Corte que rechace la demand",
-        "Control (copia una frase de la nota original ('claudio vazquez establecio un re): Un juez entregó la administración de estancia",
-        "Titulo malo: El Senado convirtió en ley el vandalismo rural y dio media s"
+        "Control (tiene el numero 2026 que no esta en ninguna fuente): Insfr\u00e1n pide a la Corte que rechace la demand",
+        "Control (copia una frase de la nota original ('claudio vazquez establecio un re): Un juez entreg\u00f3 la administraci\u00f3n de estancia",
+        "Titulo malo: El Senado convirti\u00f3 en ley el vandalismo rural y dio media s"
       ],
       "titulos": [
-        "Kicillof envió 110 pliegos judiciales y prepara otros 140",
+        "Kicillof envi\u00f3 110 pliegos judiciales y prepara otros 140",
         "Macri invita a Bullrich a su documental en medio de tensiones",
-        "Santa Cruz aprobó un nuevo Código Electoral para 2027",
-        "El intendente adicto a la cocaína conservó su cargo",
-        "Coalición Cívica alertó que Suizo Argentina ganó más licitaciones",
-        "Piden allanar otra mansión ligada a autoridades de la AFA"
+        "Santa Cruz aprob\u00f3 un nuevo C\u00f3digo Electoral para 2027",
+        "El intendente adicto a la coca\u00edna conserv\u00f3 su cargo",
+        "Coalici\u00f3n C\u00edvica alert\u00f3 que Suizo Argentina gan\u00f3 m\u00e1s licitaciones",
+        "Piden allanar otra mansi\u00f3n ligada a autoridades de la AFA"
       ]
     },
     {
@@ -1078,16 +1063,16 @@
       "cinta": true,
       "estado": "PROBLEMA",
       "detalle": [
-        "Titulo malo: Martín Menem será reelecto como presidente de Diputados hast",
-        "Control (copia una frase de la nota original ('el minuto a minuto de las decisi): Sturzenegger celebró el acuerdo Mercosur-EFTA",
-        "Titulo malo: Jorge Macri desplazó tres funcionarios y rediseña su gobiern",
+        "Titulo malo: Mart\u00edn Menem ser\u00e1 reelecto como presidente de Diputados hast",
+        "Control (copia una frase de la nota original ('el minuto a minuto de las decisi): Sturzenegger celebr\u00f3 el acuerdo Mercosur-EFTA",
+        "Titulo malo: Jorge Macri desplaz\u00f3 tres funcionarios y redise\u00f1a su gobiern",
         "Titulo malo: Argentina y Paraguay vuelven a poner en agenda dos represas ",
-        "Control (copia una frase de la nota original ('la postura del bloque radical en): La UCR se dividió tras votar el presupuesto u",
-        "Titulo malo: Medios públicos: renunció el interventor de Radio y Televisi"
+        "Control (copia una frase de la nota original ('la postura del bloque radical en): La UCR se dividi\u00f3 tras votar el presupuesto u",
+        "Titulo malo: Medios p\u00fablicos: renunci\u00f3 el interventor de Radio y Televisi"
       ],
       "titulos": [
-        "Carlos Curci deja los medios públicos tras 16 meses de gestión",
-        "Oposición se reunió en la UBA para buscar alternativa a Milei en 2027",
+        "Carlos Curci deja los medios p\u00fablicos tras 16 meses de gesti\u00f3n",
+        "Oposici\u00f3n se reuni\u00f3 en la UBA para buscar alternativa a Milei en 2027",
         "Imputaron a un dirigente de izquierda por mensajes antisemitas"
       ]
     },
@@ -1097,16 +1082,16 @@
       "cinta": true,
       "estado": "PROBLEMA",
       "detalle": [
-        "Titulo malo: Postales del Congreso: un triunfo libertario, un éxito oposi",
-        "Titulo malo: La UCR quiere sacarle el nombre al bloque que votó el ajuste",
-        "Titulo malo: Emergencia pyme: advierten que incluir cooperativas en el ré",
-        "Control (copia una frase de la nota original ('el minuto a minuto de las decisi): Sturzenegger celebró la aprobación del acuerd",
-        "Titulo distinto de la noticia original: El juez Gusman ingresó a la Academia Nacional de Derech",
-        "Titulo malo: Milei, Bullrich y Massa reconfiguran la oposición con tres m"
+        "Titulo malo: Postales del Congreso: un triunfo libertario, un \u00e9xito oposi",
+        "Titulo malo: La UCR quiere sacarle el nombre al bloque que vot\u00f3 el ajuste",
+        "Titulo malo: Emergencia pyme: advierten que incluir cooperativas en el r\u00e9",
+        "Control (copia una frase de la nota original ('el minuto a minuto de las decisi): Sturzenegger celebr\u00f3 la aprobaci\u00f3n del acuerd",
+        "Titulo distinto de la noticia original: El juez Gusman ingres\u00f3 a la Academia Nacional de Derech",
+        "Titulo malo: Milei, Bullrich y Massa reconfiguran la oposici\u00f3n con tres m"
       ],
       "titulos": [
         "Argentina busca captar inversiones en Washington y Abu Dhabi",
-        "El Gobierno logró media sanción del Presupuesto y la reforma electoral",
+        "El Gobierno logr\u00f3 media sanci\u00f3n del Presupuesto y la reforma electoral",
         "Encuesta de Opinaia muestra tres leves mejoras para Milei"
       ]
     },
@@ -1116,19 +1101,19 @@
       "cinta": true,
       "estado": "PROBLEMA",
       "detalle": [
-        "Control (tiene el numero 23 que no esta en ninguna fuente): Francos: Milei \"va a ganar\" y minimizó la int",
+        "Control (tiene el numero 23 que no esta en ninguna fuente): Francos: Milei \"va a ganar\" y minimiz\u00f3 la int",
         "Titulo distinto de la noticia original: Kirchner y Massa negocian candidaturas para 2027 sin Ki",
-        "Titulo malo: Jorge Macri desplaza tres funcionarios y rediseña su gobiern",
+        "Titulo malo: Jorge Macri desplaza tres funcionarios y redise\u00f1a su gobiern",
         "Titulo malo: Argentina y Paraguay reactivan dos represas por USD 10.000 m",
         "Titulo malo: La UCR quiere quitarle el sello partidario al bloque de dipu",
-        "Titulo malo: Insfrán rechazó ante la Corte la demanda que busca impedirle"
+        "Titulo malo: Insfr\u00e1n rechaz\u00f3 ante la Corte la demanda que busca impedirle"
       ],
       "titulos": [
-        "LLA selló en La Pampa un frente con la UCR, el MID y partidos locales",
+        "LLA sell\u00f3 en La Pampa un frente con la UCR, el MID y partidos locales",
         "El peronismo de Chubut no logra unificar a sus candidatos a gobernador",
-        "Sturzenegger celebró la aprobación del acuerdo Mercosur-EFTA",
-        "Un politólogo cuestiona el liderazgo real de Milei y la democracia",
-        "El presidente de la Corte alertó sobre los vínculos virtuales en redes"
+        "Sturzenegger celebr\u00f3 la aprobaci\u00f3n del acuerdo Mercosur-EFTA",
+        "Un polit\u00f3logo cuestiona el liderazgo real de Milei y la democracia",
+        "El presidente de la Corte alert\u00f3 sobre los v\u00ednculos virtuales en redes"
       ]
     },
     {
@@ -1138,15 +1123,15 @@
       "estado": "OK",
       "detalle": [
         "Titulo malo: Tras el fallo adverso en el Tribunal del Mar, el oficialismo",
-        "Titulo malo: Malvinas: el peronismo cuestionó la estrategia de LLA tras e",
-        "Repetida: El Gobierno convocó sesiones extraordinarias con las PASO su"
+        "Titulo malo: Malvinas: el peronismo cuestion\u00f3 la estrategia de LLA tras e",
+        "Repetida: El Gobierno convoc\u00f3 sesiones extraordinarias con las PASO su"
       ],
       "titulos": [
-        "Hadad descarta ser presidente en 2027 por la suspensión de las PASO",
-        "Hay más de 65 sancionados por operar ilegalmente en Malvinas",
-        "El concejal K usó una entrega escolar para hacer campaña en Zárate",
-        "El Congreso tuvo victorias oficialistas, opositoras e hipocresía",
-        "Diputados fijó fecha para reelegir a Martín Menem como presidente",
+        "Hadad descarta ser presidente en 2027 por la suspensi\u00f3n de las PASO",
+        "Hay m\u00e1s de 65 sancionados por operar ilegalmente en Malvinas",
+        "El concejal K us\u00f3 una entrega escolar para hacer campa\u00f1a en Z\u00e1rate",
+        "El Congreso tuvo victorias oficialistas, opositoras e hipocres\u00eda",
+        "Diputados fij\u00f3 fecha para reelegir a Mart\u00edn Menem como presidente",
         "La UCR se divide tras el voto por fondos universitarios"
       ]
     },
@@ -1157,17 +1142,17 @@
       "estado": "PROBLEMA",
       "detalle": [
         "Titulo malo: El armado de Kicillof busca acuerdo para su candidatura y el",
-        "Titulo malo: Obras sociales: dirigentes sindicales reclaman mesa de diálo",
-        "Titulo malo: Andrés Basso: el desafío de que las cárceles no profundicen ",
-        "Titulo malo: Las reacciones de los medios británicos al fallo del Tribuna",
-        "Repetida: El Gobierno logró media sanción para suspender las PASO",
+        "Titulo malo: Obras sociales: dirigentes sindicales reclaman mesa de di\u00e1lo",
+        "Titulo malo: Andr\u00e9s Basso: el desaf\u00edo de que las c\u00e1rceles no profundicen ",
+        "Titulo malo: Las reacciones de los medios brit\u00e1nicos al fallo del Tribuna",
+        "Repetida: El Gobierno logr\u00f3 media sanci\u00f3n para suspender las PASO",
         "Titulo malo: Argentina y Paraguay reactivan dos represas por USD 10.000 M"
       ],
       "titulos": [
-        "Milei activa su reelección y crece el enojo con Bullrich",
-        "José Luis Manzano compra el 20% de Infobae en España y Perú",
-        "Bullrich, clave en la interna de LLA por la gobernación de Córdoba",
-        "El Gobierno detalló sus planes de reequipamiento militar",
+        "Milei activa su reelecci\u00f3n y crece el enojo con Bullrich",
+        "Jos\u00e9 Luis Manzano compra el 20% de Infobae en Espa\u00f1a y Per\u00fa",
+        "Bullrich, clave en la interna de LLA por la gobernaci\u00f3n de C\u00f3rdoba",
+        "El Gobierno detall\u00f3 sus planes de reequipamiento militar",
         "Milei busca apoyo de China y el peronismo se reorganiza"
       ]
     },
@@ -1177,17 +1162,17 @@
       "cinta": true,
       "estado": "PROBLEMA",
       "detalle": [
-        "Control (tiene el numero 2023 que no esta en ninguna fuente): El padrón provisorio 2027 ya está disponible ",
-        "Titulo malo: El Gobierno lamenta que siga la explotación petrolera en Mal",
+        "Control (tiene el numero 2023 que no esta en ninguna fuente): El padr\u00f3n provisorio 2027 ya est\u00e1 disponible ",
+        "Titulo malo: El Gobierno lamenta que siga la explotaci\u00f3n petrolera en Mal",
         "Control (tiene el numero 2023 que no esta en ninguna fuente): Cristina y Massa negocian en secreto para no ",
-        "Titulo malo: Kreplak convocó desde Córdoba a un acuerdo federal de salud ",
-        "Titulo malo: Lemoine acusó a O'Donnell de mentir sobre censura en Clarín ",
-        "Titulo malo: Con críticas a Milei, Bianco rechazó el fallo del Tribunal d"
+        "Titulo malo: Kreplak convoc\u00f3 desde C\u00f3rdoba a un acuerdo federal de salud ",
+        "Titulo malo: Lemoine acus\u00f3 a O'Donnell de mentir sobre censura en Clar\u00edn ",
+        "Titulo malo: Con cr\u00edticas a Milei, Bianco rechaz\u00f3 el fallo del Tribunal d"
       ],
       "titulos": [
-        "Management & Fit midió la imagen de Bullrich y la comparó con Milei",
+        "Management & Fit midi\u00f3 la imagen de Bullrich y la compar\u00f3 con Milei",
         "Salta desdobla sus elecciones de los comicios nacionales de 2027",
-        "El oficialismo busca aprobar la Ley Malvinas tras el revés judicial",
+        "El oficialismo busca aprobar la Ley Malvinas tras el rev\u00e9s judicial",
         "Francos respalda a Milei y minimiza la interna con Bullrich",
         "Piden renuncia de Quirno tras fallo del Tribunal del Mar"
       ]
@@ -1198,17 +1183,17 @@
       "cinta": true,
       "estado": "OK",
       "detalle": [
-        "Titulo malo: Argentina refuerza su presencia antártica con satélites y ba",
-        "Titulo malo: Milei sufre un revés en el Tribunal del Mar y sigue de cerca",
+        "Titulo malo: Argentina refuerza su presencia ant\u00e1rtica con sat\u00e9lites y ba",
+        "Titulo malo: Milei sufre un rev\u00e9s en el Tribunal del Mar y sigue de cerca",
         "Titulo malo: Se calienta la pelea en La Matanza: rival cristinista para M"
       ],
       "titulos": [
-        "La esposa de Toviggino cobra el 2% de entradas de la Selección",
-        "La CGT confirmó una protesta con paro y asambleas antes de fin de año",
-        "El presidente de Magistrados: las cárceles agravan la exclusión",
-        "PAMI: nueva conducción enfrenta deudas y tironeos con Economía",
+        "La esposa de Toviggino cobra el 2% de entradas de la Selecci\u00f3n",
+        "La CGT confirm\u00f3 una protesta con paro y asambleas antes de fin de a\u00f1o",
+        "El presidente de Magistrados: las c\u00e1rceles agravan la exclusi\u00f3n",
+        "PAMI: nueva conducci\u00f3n enfrenta deudas y tironeos con Econom\u00eda",
         "Brasil y Chile votaron contra Argentina en el Tribunal del Mar",
-        "Tribunal del Mar rechazó medidas contra Sea Lion"
+        "Tribunal del Mar rechaz\u00f3 medidas contra Sea Lion"
       ]
     },
     {
@@ -1217,18 +1202,18 @@
       "cinta": true,
       "estado": "OK",
       "detalle": [
-        "Control (tiene el numero 543000 que no esta en ninguna fuente): Solo el 5% de los españoles en Argentina votó",
-        "Control (copia una frase de la nota original ('mensajes sobre todo a los ganado): Políticos argentinos felicitaron a los ganado",
-        "Titulo malo: Argentina lanza su campaña antártica con foco en satélites y",
-        "Sin foto de Santiago Caputo: Santiago Caputo presiona a Martín Menem por la ley",
-        "Titulo malo: La Matanza: un cristinista desafía a Magario y el Gobierno b"
+        "Control (tiene el numero 543000 que no esta en ninguna fuente): Solo el 5% de los espa\u00f1oles en Argentina vot\u00f3",
+        "Control (copia una frase de la nota original ('mensajes sobre todo a los ganado): Pol\u00edticos argentinos felicitaron a los ganado",
+        "Titulo malo: Argentina lanza su campa\u00f1a ant\u00e1rtica con foco en sat\u00e9lites y",
+        "Sin foto de Santiago Caputo: Santiago Caputo presiona a Mart\u00edn Menem por la ley",
+        "Titulo malo: La Matanza: un cristinista desaf\u00eda a Magario y el Gobierno b"
       ],
       "titulos": [
-        "Milei llamó a sesiones extraordinarias con 11 puntos para diciembre",
-        "Milei celebró las elecciones en España: \"Ganó la libertad\"",
+        "Milei llam\u00f3 a sesiones extraordinarias con 11 puntos para diciembre",
+        "Milei celebr\u00f3 las elecciones en Espa\u00f1a: \"Gan\u00f3 la libertad\"",
         "Carlos Bianco revela la pelea interna del peronismo por 2027",
         "Obras sociales sindicales, en crisis por falta de fondos",
-        "El padrón provisorio 2027 ya está disponible para consultar",
+        "El padr\u00f3n provisorio 2027 ya est\u00e1 disponible para consultar",
         "El Gobierno busca que Reino Unido no perfore en Malvinas hasta 2027"
       ]
     },
@@ -1238,16 +1223,16 @@
       "cinta": true,
       "estado": "OK",
       "detalle": [
-        "Titulo malo: El Gobierno autorizó el envío de 35 militares argentinos a e",
-        "Control (tiene el numero 2027 que no esta en ninguna fuente): Santilli dice que el PRO está alineado con Mi"
+        "Titulo malo: El Gobierno autoriz\u00f3 el env\u00edo de 35 militares argentinos a e",
+        "Control (tiene el numero 2027 que no esta en ninguna fuente): Santilli dice que el PRO est\u00e1 alineado con Mi"
       ],
       "titulos": [
         "El Gobierno enfoca su semana en inversiones y el Congreso",
         "Karina Milei delinea la estrategia electoral de cara a 2027",
         "Angelici busca convertirse en dirigente for export con acento italiano",
         "Interna peronista: \"el principal problema es de jefatura\"",
-        "Martín Menem apuesta a conseguir apoyos para reelegir en Diputados",
-        "El jefe de Gabinete bonaerense advirtió a Bullrich y habló de las PASO"
+        "Mart\u00edn Menem apuesta a conseguir apoyos para reelegir en Diputados",
+        "El jefe de Gabinete bonaerense advirti\u00f3 a Bullrich y habl\u00f3 de las PASO"
       ]
     },
     {
@@ -1256,16 +1241,16 @@
       "cinta": false,
       "estado": "PROBLEMA",
       "detalle": [
-        "Mismo tema que otra nota: Uñac propone seis domingos para elegir al candidato per",
-        "Titulo malo: El Gobierno autorizó el despliegue de personal de las Fuerza",
+        "Mismo tema que otra nota: U\u00f1ac propone seis domingos para elegir al candidato per",
+        "Titulo malo: El Gobierno autoriz\u00f3 el despliegue de personal de las Fuerza",
         "Control (tiene el numero 12 que no esta en ninguna fuente): Seguridad activa guardias permanentes con las",
         "Titulo malo: El fallo en Hamburgo expone las peleas internas del Gobierno",
-        "Control (tiene el numero 8 que no esta en ninguna fuente): Milei celebró el acuerdo Argentina LNG: \"Gene",
+        "Control (tiene el numero 8 que no esta en ninguna fuente): Milei celebr\u00f3 el acuerdo Argentina LNG: \"Gene",
         "Mismo tema que otra nota: Macri prepara foto con Karina Milei, Bullrich y Santill"
       ],
       "titulos": [
         "El Gobierno proyecta 130 votos para suspender las PASO en Diputados",
-        "Karina Milei y Macri se mostrarán juntos en La Rural",
+        "Karina Milei y Macri se mostrar\u00e1n juntos en La Rural",
         "El peronismo busca un mecanismo para elegir candidato sin las PASO",
         "Con el Gabinete como invitado, Javier Milei presenta su nuevo libro"
       ]
@@ -1278,16 +1263,16 @@
       "detalle": [
         "El panel no acepto la nota: Presupuesto 2027: Milei y Santilli definen estrategia para e",
         "El panel no acepto la cinta: Milei firma el megaproyecto de gas licuado Argentina LNG",
-        "Control (tiene el numero 2027 que no esta en ninguna fuente): El gobernador bonaerense dejará sin cubrir la",
-        "Titulo malo: Ley Malvinas: un grupo de organizaciones advierte sobre artí",
-        "Control (copia una frase de la nota original ('cuestiono la decision del tribun): Rattenbach criticó el fallo del Tribunal del ",
-        "Titulo malo: Por DNU, el Gobierno autoriza el envío de hasta 35 efectivos"
+        "Control (tiene el numero 2027 que no esta en ninguna fuente): El gobernador bonaerense dejar\u00e1 sin cubrir la",
+        "Titulo malo: Ley Malvinas: un grupo de organizaciones advierte sobre art\u00ed",
+        "Control (copia una frase de la nota original ('cuestiono la decision del tribun): Rattenbach critic\u00f3 el fallo del Tribunal del ",
+        "Titulo malo: Por DNU, el Gobierno autoriza el env\u00edo de hasta 35 efectivos"
       ],
       "titulos": [
-        "Milei usó la estabilidad económica como mensaje electoral",
-        "Cristina Kirchner no logró flexibilizar su prisión domiciliaria",
+        "Milei us\u00f3 la estabilidad econ\u00f3mica como mensaje electoral",
+        "Cristina Kirchner no logr\u00f3 flexibilizar su prisi\u00f3n domiciliaria",
         "Santilli: Kicillof prefiere indultar a Cristina antes que gobernar",
-        "Argentina Sub-17 goleó a México y clasificó a octavos del Mundial"
+        "Argentina Sub-17 gole\u00f3 a M\u00e9xico y clasific\u00f3 a octavos del Mundial"
       ]
     },
     {
@@ -1296,17 +1281,17 @@
       "cinta": false,
       "estado": "PROBLEMA",
       "detalle": [
-        "Titulo malo: La Corte Suprema define si Gildo Insfrán puede buscar un nov",
-        "Titulo malo: Malvinas: abogado de la delegación argentina ante el Tribuna",
-        "Control (tiene el numero 2031 que no esta en ninguna fuente): Insfrán usó el argumento de Menem para buscar",
-        "Repetida: El Gobierno denunció una violación del espacio aéreo en Malv",
-        "Titulo malo: El Gobierno avanzará con más pliegos judiciales mientras se ",
-        "Titulo malo: Darío Ávila: condenado por vínculos con ISIS pero queda libr"
+        "Titulo malo: La Corte Suprema define si Gildo Insfr\u00e1n puede buscar un nov",
+        "Titulo malo: Malvinas: abogado de la delegaci\u00f3n argentina ante el Tribuna",
+        "Control (tiene el numero 2031 que no esta en ninguna fuente): Insfr\u00e1n us\u00f3 el argumento de Menem para buscar",
+        "Repetida: El Gobierno denunci\u00f3 una violaci\u00f3n del espacio a\u00e9reo en Malv",
+        "Titulo malo: El Gobierno avanzar\u00e1 con m\u00e1s pliegos judiciales mientras se ",
+        "Titulo malo: Dar\u00edo \u00c1vila: condenado por v\u00ednculos con ISIS pero queda libr"
       ],
       "titulos": [
-        "Kirchnerismo y Nación se cruzan por un acto escolar en Zárate",
-        "El Gobierno denunció un vuelo no autorizado a las Malvinas",
-        "El PJ negocia cómo elegir a su candidato presidencial",
+        "Kirchnerismo y Naci\u00f3n se cruzan por un acto escolar en Z\u00e1rate",
+        "El Gobierno denunci\u00f3 un vuelo no autorizado a las Malvinas",
+        "El PJ negocia c\u00f3mo elegir a su candidato presidencial",
         "Milei tiene confirmados el Mercosur y el G20 para fines de 2026"
       ]
     },
@@ -1316,20 +1301,20 @@
       "cinta": true,
       "estado": "OK",
       "detalle": [
-        "Titulo malo: El oficialismo intentará dictaminar el Presupuesto 2027 el j",
+        "Titulo malo: El oficialismo intentar\u00e1 dictaminar el Presupuesto 2027 el j",
         "Control (tiene el numero 3 que no esta en ninguna fuente): El gobernador bonaerense deja vacantes 4 luga",
-        "Titulo malo: Larreta dijo que se reuniría con Cristina Kirchner: \"No tend",
+        "Titulo malo: Larreta dijo que se reunir\u00eda con Cristina Kirchner: \"No tend",
         "Control (tiene el numero 2025 que no esta en ninguna fuente): Diego Kravetz deja la SIDE para buscar la int",
-        "Mismo tema que otra nota: La Corte decide si Insfrán puede ir por su noveno manda",
+        "Mismo tema que otra nota: La Corte decide si Insfr\u00e1n puede ir por su noveno manda",
         "Titulo malo: El oficialismo negocia cada ley por separado y expone la fal"
       ],
       "titulos": [
-        "Caso Libra: la Justicia rechazó reemplazar a Taiano y reabrir la causa",
-        "El documental de Macri ilusiona al Gobierno con un acuerdo político",
-        "Diego Kravetz deja la SIDE y apunta a competir en Lanús",
+        "Caso Libra: la Justicia rechaz\u00f3 reemplazar a Taiano y reabrir la causa",
+        "El documental de Macri ilusiona al Gobierno con un acuerdo pol\u00edtico",
+        "Diego Kravetz deja la SIDE y apunta a competir en Lan\u00fas",
         "Tres gobernadores del norte esperan fallo de la Corte para reelegirse",
-        "Weretilneck pide que el sacrificio de tres años no caiga en saco roto",
-        "El Gobierno autorizó enviar 35 militares a Brasil para ejercicios"
+        "Weretilneck pide que el sacrificio de tres a\u00f1os no caiga en saco roto",
+        "El Gobierno autoriz\u00f3 enviar 35 militares a Brasil para ejercicios"
       ]
     },
     {
@@ -1342,8 +1327,8 @@
         "El panel no acepto la nota: China extiende sin visa el ingreso para argentinos hasta 202",
         "El panel no acepto la nota: El gobernador de Santa Fe desdobla las elecciones de 2027",
         "El panel no acepto la nota: El Gobierno negocia con gobernadores para las extraordinaria",
-        "El panel no acepto la cinta: Manes: Milei es parte de la involución argentina",
-        "Titulo malo: Senadores opositores amplían la denuncia por el traslado del"
+        "El panel no acepto la cinta: Manes: Milei es parte de la involuci\u00f3n argentina",
+        "Titulo malo: Senadores opositores ampl\u00edan la denuncia por el traslado del"
       ],
       "titulos": []
     },
@@ -1353,19 +1338,19 @@
       "cinta": true,
       "estado": "PROBLEMA",
       "detalle": [
-        "Titulo malo: Roberto Costa declaró en Cuadernos y confirmó que recibió in",
-        "Titulo malo: La fiscalía anticorrupción entra a la causa Adorni y analiza",
-        "Titulo malo: El juez Lijo ordenó investigar el patrimonio de Chiqui Tapia",
-        "Candado (dice 'muert' y la noticia original no): Murió Hugo Curto, exintendente de Tres de Febrero",
-        "Titulo malo: La CGT se reunirá este jueves para definir la fecha y los li",
-        "Titulo distinto de la noticia original: Hotesur-Los Sauces: el juicio se retoma con la acusació"
+        "Titulo malo: Roberto Costa declar\u00f3 en Cuadernos y confirm\u00f3 que recibi\u00f3 in",
+        "Titulo malo: La fiscal\u00eda anticorrupci\u00f3n entra a la causa Adorni y analiza",
+        "Titulo malo: El juez Lijo orden\u00f3 investigar el patrimonio de Chiqui Tapia",
+        "Candado (dice 'muert' y la noticia original no): Muri\u00f3 Hugo Curto, exintendente de Tres de Febrero",
+        "Titulo malo: La CGT se reunir\u00e1 este jueves para definir la fecha y los li",
+        "Titulo distinto de la noticia original: Hotesur-Los Sauces: el juicio se retoma con la acusaci\u00f3"
       ],
       "titulos": [
         "Kicillof visita Santa Fe para construir poder fuera de Buenos Aires",
-        "María Soledad Calle cobró un 63% más que la empresa anterior en la UOM",
-        "Quién es realmente el mejor ministro del gabinete",
+        "Mar\u00eda Soledad Calle cobr\u00f3 un 63% m\u00e1s que la empresa anterior en la UOM",
+        "Qui\u00e9n es realmente el mejor ministro del gabinete",
         "Karina Milei y el PRO se cruzan por la Ciudad de Buenos Aires",
-        "El Gobierno anunció inversión de US$51.000 millones con dudas"
+        "El Gobierno anunci\u00f3 inversi\u00f3n de US$51.000 millones con dudas"
       ]
     },
     {
@@ -1374,18 +1359,18 @@
       "cinta": true,
       "estado": "PROBLEMA",
       "detalle": [
-        "Control (copia una frase de la nota original ('a sesion el 16 de diciembre en e): Avanzó en Diputados el nuevo régimen de cabot",
+        "Control (copia una frase de la nota original ('a sesion el 16 de diciembre en e): Avanz\u00f3 en Diputados el nuevo r\u00e9gimen de cabot",
         "Titulo malo: Pichetto y el bloque K exigen que los diputados cobren como ",
-        "Titulo malo: Entre Ríos sancionó su ley de ficha limpia: Frigerio lo llam",
+        "Titulo malo: Entre R\u00edos sancion\u00f3 su ley de ficha limpia: Frigerio lo llam",
         "Titulo malo: Lemoine pide que Adorni vuelva al Gobierno en medio del acer",
-        "Titulo distinto de la noticia original: Un sindicato bloquea una pyme química de Pilar hace más",
+        "Titulo distinto de la noticia original: Un sindicato bloquea una pyme qu\u00edmica de Pilar hace m\u00e1s",
         "Titulo malo: Denuncian un pacto entre el oficialismo, el PRO y Provincias"
       ],
       "titulos": [
-        "Kicillof y La Cámpora pelean por la ley de apuestas online",
-        "Bregman chocó con diputados libertarios en el debate electoral",
-        "El Gobierno habilitó al CONICET a cubrir 330 cargos vacantes",
-        "China extendió exención de visado para Argentina hasta 2028"
+        "Kicillof y La C\u00e1mpora pelean por la ley de apuestas online",
+        "Bregman choc\u00f3 con diputados libertarios en el debate electoral",
+        "El Gobierno habilit\u00f3 al CONICET a cubrir 330 cargos vacantes",
+        "China extendi\u00f3 exenci\u00f3n de visado para Argentina hasta 2028"
       ]
     },
     {
@@ -1394,18 +1379,37 @@
       "cinta": true,
       "estado": "PROBLEMA",
       "detalle": [
-        "Titulo malo: Martín Menem rechazó el reclamo salarial de los diputados: \"",
+        "Titulo malo: Mart\u00edn Menem rechaz\u00f3 el reclamo salarial de los diputados: \"",
         "Titulo malo: El Senado debate el Presupuesto 2027 y el Gobierno busca rev",
         "Titulo distinto de la noticia original: El Gobierno rechaza el dato de pobreza de la UCA y defi",
-        "Titulo malo: Pettovello cuestionó el dato de pobreza de la UCA y reivindi",
-        "Control (tiene el numero 1983 que no esta en ninguna fuente): Monzó: la boleta única perjudicaría al peroni",
-        "Control (tiene el numero 2027 que no esta en ninguna fuente): El peronismo se reúne en Chascomús por el ani"
+        "Titulo malo: Pettovello cuestion\u00f3 el dato de pobreza de la UCA y reivindi",
+        "Control (tiene el numero 1983 que no esta en ninguna fuente): Monz\u00f3: la boleta \u00fanica perjudicar\u00eda al peroni",
+        "Control (tiene el numero 2027 que no esta en ninguna fuente): El peronismo se re\u00fane en Chascom\u00fas por el ani"
       ],
       "titulos": [
-        "Jorge Macri defendió su gestión y criticó al kirchnerismo",
+        "Jorge Macri defendi\u00f3 su gesti\u00f3n y critic\u00f3 al kirchnerismo",
         "Milei va al Mercosur sin definir si se acerca a Lula",
-        "José Claudio Escribano recibió la máxima distinción del Senado",
-        "Encuesta rankea senadores: Zamora, López y Andrada, arriba"
+        "Jos\u00e9 Claudio Escribano recibi\u00f3 la m\u00e1xima distinci\u00f3n del Senado",
+        "Encuesta rankea senadores: Zamora, L\u00f3pez y Andrada, arriba"
+      ]
+    },
+    {
+      "fecha": "2026-12-03 23:01",
+      "publicadas": 5,
+      "cinta": true,
+      "estado": "OK",
+      "detalle": [
+        "Titulo malo: Menem rechaz\u00f3 subir las dietas en Diputados: \"Pensemos en el",
+        "Titulo malo: Presupuesto 2027: aliados exigen aval de rectores a Bullrich",
+        "Titulo malo: Jorge Macri aprob\u00f3 su Presupuesto 2027 con concesiones a LLA"
+      ],
+      "titulos": [
+        "Caso Grillo: la Justicia apunta a la cadena de mando de Gendarmer\u00eda",
+        "La CGT anunci\u00f3 un paro de cuatro horas sin movilizaci\u00f3n",
+        "El Gobierno cuestion\u00f3 el informe de pobreza de la UCA",
+        "La Corte Suprema recibir\u00e1 los bienes decomisados a L\u00e1zaro B\u00e1ez",
+        "El Senado posterg\u00f3 el dictamen del Presupuesto 2027",
+        "La Procuraci\u00f3n avala la reelecci\u00f3n del gobernador de Tucum\u00e1n"
       ]
     }
   ],
@@ -1418,153 +1422,161 @@
     "ftp": "no (error_perm)"
   },
   "orden1_ids": [
-    5481,
-    5482,
-    5483
+    5485,
+    5486,
+    5487,
+    5488,
+    5489
   ],
-  "cinta_id": 5484,
+  "cinta_id": 5490,
   "published_links": [
-    "https://www.infobae.com/politica/2026/12/01/el-pro-y-la-libertad-avanza-tensionan-el-armado-en-la-ciudad-de-buenos-aires-con-sugestivos-mensajes/",
-    "https://tn.com.ar/politica/2026/12/01/china-extendio-la-exencion-de-visado-para-la-argentina-y-otros-48-paises-hasta-fines-de-2028/",
-    "https://tn.com.ar/politica/2026/12/02/el-gobierno-habilito-al-conicet-a-cubrir-330-cargos-vacantes-de-investigadores-y-personal-de-apoyo/",
-    "https://www.perfil.com/columnistas/el-verdadero-mejor-ministro-a6cVL2u4Tab3",
-    "https://www.lanacion.com.ar/politica/sin-acuerdos-electorales-avanzados-siguen-las-negociaciones-con-los-gobernadores-para-las-nid01122026/",
-    "https://www.lanacion.com.ar/politica/el-enojo-de-myriam-bregman-durante-la-discusion-de-la-reforma-electoral-nid02122026/",
-    "https://tn.com.ar/politica/2026/12/01/el-gobierno-anuncio-una-inversion-historica-de-us51000-millones-pero-enfrenta-el-desafio-de-llegar-a-2030/",
-    "https://www.perfil.com/politica/santa-fe-desdobla-sus-elecciones-pullaro-fijo-las-paso-para-el-18-de-abril-y-las-generales-para-el-13-de-junio-de-2027-alz608X88d0f",
-    "https://tn.com.ar/politica/2026/12/02/jorge-macri-defendio-su-gestion-hablo-de-su-futuro-politico-y-critico-al-kirchnerismo-representa-el-caos-y-el-desorden/",
     "https://www.infobae.com/politica/2026/12/03/marchas-y-contramarchas-del-gobierno-en-la-relacion-con-brasil-de-cara-a-la-cumbre-del-mercosur/",
+    "https://www.infobae.com/politica/2026/12/01/el-pro-y-la-libertad-avanza-tensionan-el-armado-en-la-ciudad-de-buenos-aires-con-sugestivos-mensajes/",
+    "https://www.lanacion.com.ar/politica/el-enojo-de-myriam-bregman-durante-la-discusion-de-la-reforma-electoral-nid02122026/",
+    "https://tn.com.ar/politica/2026/12/02/el-gobierno-habilito-al-conicet-a-cubrir-330-cargos-vacantes-de-investigadores-y-personal-de-apoyo/",
+    "https://tn.com.ar/politica/2026/12/01/el-gobierno-anuncio-una-inversion-historica-de-us51000-millones-pero-enfrenta-el-desafio-de-llegar-a-2030/",
     "https://www.lanacion.com.ar/politica/el-senado-otorgo-su-maxima-distincion-al-periodista-jose-claudio-escribano-nid02122026/",
-    "https://www.perfil.com/politica/una-encuesta-revelo-que-senadores-nacionales-estan-en-el-podio-y-cuales-ocupan-los-ultimos-lugares-del-ranking-de-imagen-a60iO8X3IoTM"
+    "https://www.ambito.com/politica/causa-pablo-grillo-citaron-indagatoria-un-jefe-gendarmeria-que-le-daba-ordenes-al-tirador-n6352308",
+    "https://tn.com.ar/politica/2026/12/03/empezo-la-reunion-de-la-cgt-para-definir-la-fecha-y-la-modalidad-del-paro-contra-el-gobierno-de-javier-milei/",
+    "https://www.lanacion.com.ar/politica/el-gobierno-cuestiono-el-informe-sobre-pobreza-que-hizo-la-uca-el-problema-parte-de-la-base-nid03122026/",
+    "https://tn.com.ar/politica/2026/12/03/ruta-del-dinero-k-la-corte-suprema-de-justicia-se-quedara-con-los-bienes-incautados-de-lazaro-baez/",
+    "https://tn.com.ar/politica/2026/12/03/presupuesto-2027-el-gobierno-postergo-el-dictamen-en-el-senado-en-medio-de-las-diferencias-por-los-fondos-universitarios/",
+    "https://www.clarin.com/politica/gobernador-tucuman-obtuvo-guino-justicia-ir-reeleccion_0_k1iiM2mUKi.html"
   ],
-  "used_img_hashes": [],
+  "used_img_hashes": [
+    "6b678e295aaed449f692143c563ad345",
+    "e1e192714e551573c317e4e5462b22db",
+    "4e91de5c246d5eda9af47a607dc25c7d",
+    "14601f8fdbbd0006f8f2e55cbe157f66",
+    "d87c44782064530f9c357ff9fe7a8825",
+    "b5adbc9aa181d6d340292b646036f789",
+    "1e6e169033e2df98950a35517c7b936f",
+    "ecd8f2c08ec3412b9cc068aa19564313",
+    "88b03edf6f0364e56b01009041e7799d",
+    "ecd8f2c08ec3412b9cc068aa19564313",
+    "88b03edf6f0364e56b01009041e7799d",
+    "e1e192714e551573c317e4e5462b22db",
+    "4e91de5c246d5eda9af47a607dc25c7d",
+    "d87c44782064530f9c357ff9fe7a8825",
+    "1e6e169033e2df98950a35517c7b936f",
+    "6b678e295aaed449f692143c563ad345",
+    "14601f8fdbbd0006f8f2e55cbe157f66"
+  ],
   "published_titles": [
-    "Denuncian un acuerdo en el Senado sobre publicidad de apuestas",
-    "RDI: denuncian un acuerdo en el Senado para modificar la regulación de la publicidad de apuestas deportivas",
-    "Cruces entre LLA y la oposición por un intento de interpelar a Quirno",
-    "Duro cruce entre LLA y la oposición por un intento de interpelación a Quirno: de \"tiene actitudes tilingas\" a \"van a recular en chancletas\"",
-    "El Tribunal del Mar dictará su fallo sobre el petróleo de Malvinas",
-    "Cuenta regresiva para el fallo del Tribunal del Mar sobre el petróleo de Malvinas: tres escenarios y por qué para el Gobierno es un proceso histórico",
-    "Jorge Macri admitió un error grave en operativo policial en Caballito",
-    "Jorge Macri habló sobre el operativo policial que generó polémica en Caballito: “Fue un error grave”",
-    "El Senado postergó otra vez el debate sobre falsas denuncias",
-    "Tras los cuestionamientos de la oposición, el Senado volvió a postergar el debate del proyecto sobre falsas denuncias",
-    "Juan Grabois exigió la renuncia de Caputo y lo llamó 'garca fracasado'",
-    "Grabois aseguró que “Caputo es un garca fracasado que se tiene que ir del Gobierno”",
-    "La AGN detectó que el oro argentino en Inglaterra no tiene seguro",
-    "Explosiva auditoría de la AGN: el oro argentino está en Inglaterra y no se constató que su envío esté asegurado",
-    "Roy Cortina lanzó un instituto socialdemócrata opositor",
-    "Roy Cortina lanzó el Instituto Socialdemócrata Argentino para articular un espacio opositor rumbo a 2027",
+    "La AGN detect\u00f3 que el oro argentino en Inglaterra no tiene seguro",
+    "Explosiva auditor\u00eda de la AGN: el oro argentino est\u00e1 en Inglaterra y no se constat\u00f3 que su env\u00edo est\u00e9 asegurado",
+    "Roy Cortina lanz\u00f3 un instituto socialdem\u00f3crata opositor",
+    "Roy Cortina lanz\u00f3 el Instituto Socialdem\u00f3crata Argentino para articular un espacio opositor rumbo a 2027",
     "Encuesta: la imagen de Cristina, Macri y Villarruel",
     "Nueva encuesta: sorpresa con los datos de Cristina Kirchner, Mauricio Macri y Victoria Villarruel",
-    "Diputados aprobó el Presupuesto 2027: así votó cada legislador",
-    "Cómo votó cada diputado el presupuesto 2027",
+    "Diputados aprob\u00f3 el Presupuesto 2027: as\u00ed vot\u00f3 cada legislador",
+    "C\u00f3mo vot\u00f3 cada diputado el presupuesto 2027",
     "El peronismo bonaerense usa las PASO para evitar dividirse en 2027",
     "PASO bonaerense: el peronismo se une para sostener las primarias y tener un solo candidato a gobernador",
     "El Senado vota 68 a 3 para mantener el estatuto del periodista",
-    "El Senado votó a favor de prorrogar el estatuto del periodista a partir del 1° de enero de 2027",
+    "El Senado vot\u00f3 a favor de prorrogar el estatuto del periodista a partir del 1\u00b0 de enero de 2027",
     "Macri critica la falta de previsibilidad en plenas negociaciones",
-    "En medio de las negociaciones con LLA, Mauricio Macri volvió a marcar la “falta de previsibilidad y confianza” en la Argentina",
-    "Casación revisará condena y absoluciones por el caso ARA San Juan",
-    "ARA San Juan: Casación fijó fecha para revisar la condena y las absoluciones de exmiembros de la Armada Argentina",
+    "En medio de las negociaciones con LLA, Mauricio Macri volvi\u00f3 a marcar la \u201cfalta de previsibilidad y confianza\u201d en la Argentina",
+    "Casaci\u00f3n revisar\u00e1 condena y absoluciones por el caso ARA San Juan",
+    "ARA San Juan: Casaci\u00f3n fij\u00f3 fecha para revisar la condena y las absoluciones de exmiembros de la Armada Argentina",
     "El Banco Central y la AGN se enfrentan por el oro argentino",
     "Lo que no se sabe de la guerra entre el Banco Central y la AGN por el oro argentino",
-    "La suspensión de las PASO divide a los candidatos alternativos",
-    "Efecto reforma electoral: la suspensión de las PASO divide la estrategia de los “outsiders”",
-    "Passalacqua rompe con Rovira y va a la reelección con sello propio",
-    "Hugo Passalacqua contó las razones de su ruptura con Carlos Rovira y anunció que irá por la reelección en Misiones",
+    "La suspensi\u00f3n de las PASO divide a los candidatos alternativos",
+    "Efecto reforma electoral: la suspensi\u00f3n de las PASO divide la estrategia de los \u201coutsiders\u201d",
+    "Passalacqua rompe con Rovira y va a la reelecci\u00f3n con sello propio",
+    "Hugo Passalacqua cont\u00f3 las razones de su ruptura con Carlos Rovira y anunci\u00f3 que ir\u00e1 por la reelecci\u00f3n en Misiones",
     "Fiscal pide investigar giro de $260 millones de AFA a Tapia",
-    "Pollicita pidió investigar una transferencia de $260 millones de la AFA a Claudio \"Chiqui\" Tapia",
-    "Kicillof envió 110 pliegos judiciales y prepara otros 140",
-    "Kicillof envió 110 pliegos judiciales al Senado bonaerense y planea mandar otros 140 en los próximos días",
+    "Pollicita pidi\u00f3 investigar una transferencia de $260 millones de la AFA a Claudio \"Chiqui\" Tapia",
+    "Kicillof envi\u00f3 110 pliegos judiciales y prepara otros 140",
+    "Kicillof envi\u00f3 110 pliegos judiciales al Senado bonaerense y planea mandar otros 140 en los pr\u00f3ximos d\u00edas",
     "Macri invita a Bullrich a su documental en medio de tensiones",
-    "Mauricio Macri invitó a Patricia Bullrich al estreno de su documental",
-    "Santa Cruz aprobó un nuevo Código Electoral para 2027",
-    "Santa Cruz aprobó su nuevo Código Electoral y definió las reglas para las elecciones de 2027: cuáles son los principales cambios",
-    "El intendente adicto a la cocaína conservó su cargo",
-    "El intendente que contó que es adicto a la cocaína enfrentó un proceso de destitución y logró conservar su cargo",
-    "Coalición Cívica alertó que Suizo Argentina ganó más licitaciones",
-    "Causa ANDIS: advierten que la Suizo Argentina siguió ganando licitaciones tras el estallido del escándalo",
-    "Piden allanar otra mansión ligada a autoridades de la AFA",
-    "Pidieron allanar una segunda mansión de Pilar que aparece ligada a las autoridades de la AFA",
-    "Carlos Curci deja los medios públicos tras 16 meses de gestión",
-    "Cambio de funcionarios en el Gobierno: renunció Carlos Curci, interventor de los medios públicos y ya tienen a su reemplazo",
-    "Oposición se reunió en la UBA para buscar alternativa a Milei en 2027",
-    "De Lali Espósito al peronismo y la UCR: cómo fue la cumbre opositora en la UBA que busca armar una alternativa para 2027",
+    "Mauricio Macri invit\u00f3 a Patricia Bullrich al estreno de su documental",
+    "Santa Cruz aprob\u00f3 un nuevo C\u00f3digo Electoral para 2027",
+    "Santa Cruz aprob\u00f3 su nuevo C\u00f3digo Electoral y defini\u00f3 las reglas para las elecciones de 2027: cu\u00e1les son los principales cambios",
+    "El intendente adicto a la coca\u00edna conserv\u00f3 su cargo",
+    "El intendente que cont\u00f3 que es adicto a la coca\u00edna enfrent\u00f3 un proceso de destituci\u00f3n y logr\u00f3 conservar su cargo",
+    "Coalici\u00f3n C\u00edvica alert\u00f3 que Suizo Argentina gan\u00f3 m\u00e1s licitaciones",
+    "Causa ANDIS: advierten que la Suizo Argentina sigui\u00f3 ganando licitaciones tras el estallido del esc\u00e1ndalo",
+    "Piden allanar otra mansi\u00f3n ligada a autoridades de la AFA",
+    "Pidieron allanar una segunda mansi\u00f3n de Pilar que aparece ligada a las autoridades de la AFA",
+    "Carlos Curci deja los medios p\u00fablicos tras 16 meses de gesti\u00f3n",
+    "Cambio de funcionarios en el Gobierno: renunci\u00f3 Carlos Curci, interventor de los medios p\u00fablicos y ya tienen a su reemplazo",
+    "Oposici\u00f3n se reuni\u00f3 en la UBA para buscar alternativa a Milei en 2027",
+    "De Lali Esp\u00f3sito al peronismo y la UCR: c\u00f3mo fue la cumbre opositora en la UBA que busca armar una alternativa para 2027",
     "Imputaron a un dirigente de izquierda por mensajes antisemitas",
     "Imputaron a un dirigente de izquierda por mensajes antisemitas contra un comerciante en Rosario",
     "Argentina busca captar inversiones en Washington y Abu Dhabi",
-    "Entre Washington y Abu Dhabi: las oportunidades de la Argentina para captar inversiones y los desafíos de consolidar sus alianzas",
-    "El Gobierno logró media sanción del Presupuesto y la reforma electoral",
-    "El Gobierno debió ordenar la política para los mercados y la inquietante duda que plantó Patricia Bullrich",
+    "Entre Washington y Abu Dhabi: las oportunidades de la Argentina para captar inversiones y los desaf\u00edos de consolidar sus alianzas",
+    "El Gobierno logr\u00f3 media sanci\u00f3n del Presupuesto y la reforma electoral",
+    "El Gobierno debi\u00f3 ordenar la pol\u00edtica para los mercados y la inquietante duda que plant\u00f3 Patricia Bullrich",
     "Encuesta de Opinaia muestra tres leves mejoras para Milei",
     "La nueva encuesta que le mandaron a Javier Milei con tres mejoras (leves)",
-    "LLA selló en La Pampa un frente con la UCR, el MID y partidos locales",
-    "La Libertad Avanza se alió con la UCR, el MID y partidos provinciales para armar un frente electoral en La Pampa",
+    "LLA sell\u00f3 en La Pampa un frente con la UCR, el MID y partidos locales",
+    "La Libertad Avanza se ali\u00f3 con la UCR, el MID y partidos provinciales para armar un frente electoral en La Pampa",
     "El peronismo de Chubut no logra unificar a sus candidatos a gobernador",
     "El peronismo de Chubut negocia una lista de unidad, pero no logra acercar las posiciones de sus tres aspirantes a gobernador",
-    "Sturzenegger celebró la aprobación del acuerdo Mercosur-EFTA",
-    "Federico Sturzenegger celebró la aprobación del acuerdo de libre comercio Mercosur-EFTA en el Congreso",
-    "Un politólogo cuestiona el liderazgo real de Milei y la democracia",
-    "Argentina \"odiológica\", Milei zorro con peluca y no león, democracia \"des-electiva\": decenas de definiciones de Luis Tonelli en un reportaje imperdible",
-    "El presidente de la Corte alertó sobre los vínculos virtuales en redes",
-    "El presidente de la Corte advirtió sobre los riesgos de la inteligencia artificial",
-    "Hadad descarta ser presidente en 2027 por la suspensión de las PASO",
-    "Daniel Hadad anunció que no será candidato a presidente en 2027 y explicó por qué descartó competir",
-    "Hay más de 65 sancionados por operar ilegalmente en Malvinas",
-    "El Gobierno anunció que ya hay más de 65 empresas y personas sancionadas por operar en Malvinas",
-    "El concejal K usó una entrega escolar para hacer campaña en Zárate",
-    "Polémica en Zárate: un concejal K se puso a adoctrinar a alumnos mientras entregaba computadoras y el intendente salió a cruzarlo",
-    "El Congreso tuvo victorias oficialistas, opositoras e hipocresía",
-    "Postales del Congreso: triunfo libertario, un éxito opositor y un trazo de hipocresía compartida",
-    "Diputados fijó fecha para reelegir a Martín Menem como presidente",
-    "Diputados puso fecha para reelegir a Martín Menem como presidente de la Cámara",
+    "Sturzenegger celebr\u00f3 la aprobaci\u00f3n del acuerdo Mercosur-EFTA",
+    "Federico Sturzenegger celebr\u00f3 la aprobaci\u00f3n del acuerdo de libre comercio Mercosur-EFTA en el Congreso",
+    "Un polit\u00f3logo cuestiona el liderazgo real de Milei y la democracia",
+    "Argentina \"odiol\u00f3gica\", Milei zorro con peluca y no le\u00f3n, democracia \"des-electiva\": decenas de definiciones de Luis Tonelli en un reportaje imperdible",
+    "El presidente de la Corte alert\u00f3 sobre los v\u00ednculos virtuales en redes",
+    "El presidente de la Corte advirti\u00f3 sobre los riesgos de la inteligencia artificial",
+    "Hadad descarta ser presidente en 2027 por la suspensi\u00f3n de las PASO",
+    "Daniel Hadad anunci\u00f3 que no ser\u00e1 candidato a presidente en 2027 y explic\u00f3 por qu\u00e9 descart\u00f3 competir",
+    "Hay m\u00e1s de 65 sancionados por operar ilegalmente en Malvinas",
+    "El Gobierno anunci\u00f3 que ya hay m\u00e1s de 65 empresas y personas sancionadas por operar en Malvinas",
+    "El concejal K us\u00f3 una entrega escolar para hacer campa\u00f1a en Z\u00e1rate",
+    "Pol\u00e9mica en Z\u00e1rate: un concejal K se puso a adoctrinar a alumnos mientras entregaba computadoras y el intendente sali\u00f3 a cruzarlo",
+    "El Congreso tuvo victorias oficialistas, opositoras e hipocres\u00eda",
+    "Postales del Congreso: triunfo libertario, un \u00e9xito opositor y un trazo de hipocres\u00eda compartida",
+    "Diputados fij\u00f3 fecha para reelegir a Mart\u00edn Menem como presidente",
+    "Diputados puso fecha para reelegir a Mart\u00edn Menem como presidente de la C\u00e1mara",
     "La UCR se divide tras el voto por fondos universitarios",
-    "Crece la interna de la UCR después de la sesión en Diputados: \"Para llevar el nombre hay que ganar una elección\"",
-    "Milei activa su reelección y crece el enojo con Bullrich",
-    "Pese al malestar económico, Milei activa su plan de reelección mientras crece el enojo con Bullrich por su ambición presidencial",
-    "José Luis Manzano compra el 20% de Infobae en España y Perú",
-    "José Luis Manzano se asocia con Daniel Hadad y compra una parte de la operación internacional de Infobae",
-    "Bullrich, clave en la interna de LLA por la gobernación de Córdoba",
-    "La Libertad Avanza suma tensión para definir el candidato a gobernador en Córdoba: el rol de Patricia Bullrich",
-    "El Gobierno detalló sus planes de reequipamiento militar",
-    "En medio de la tensión por Malvinas, el Gobierno detalló sus planes de reequipamiento militar",
+    "Crece la interna de la UCR despu\u00e9s de la sesi\u00f3n en Diputados: \"Para llevar el nombre hay que ganar una elecci\u00f3n\"",
+    "Milei activa su reelecci\u00f3n y crece el enojo con Bullrich",
+    "Pese al malestar econ\u00f3mico, Milei activa su plan de reelecci\u00f3n mientras crece el enojo con Bullrich por su ambici\u00f3n presidencial",
+    "Jos\u00e9 Luis Manzano compra el 20% de Infobae en Espa\u00f1a y Per\u00fa",
+    "Jos\u00e9 Luis Manzano se asocia con Daniel Hadad y compra una parte de la operaci\u00f3n internacional de Infobae",
+    "Bullrich, clave en la interna de LLA por la gobernaci\u00f3n de C\u00f3rdoba",
+    "La Libertad Avanza suma tensi\u00f3n para definir el candidato a gobernador en C\u00f3rdoba: el rol de Patricia Bullrich",
+    "El Gobierno detall\u00f3 sus planes de reequipamiento militar",
+    "En medio de la tensi\u00f3n por Malvinas, el Gobierno detall\u00f3 sus planes de reequipamiento militar",
     "Milei busca apoyo de China y el peronismo se reorganiza",
-    "Milei aplica el manual de supervivencia política: China y el pragmatismo de caja chica",
-    "Management & Fit midió la imagen de Bullrich y la comparó con Milei",
-    "Una nueva encuesta se metió a fondo con Patricia Bullrich: ¿Cuántos votos tiene? ¿Representa al Gobierno de Milei?",
+    "Milei aplica el manual de supervivencia pol\u00edtica: China y el pragmatismo de caja chica",
+    "Management & Fit midi\u00f3 la imagen de Bullrich y la compar\u00f3 con Milei",
+    "Una nueva encuesta se meti\u00f3 a fondo con Patricia Bullrich: \u00bfCu\u00e1ntos votos tiene? \u00bfRepresenta al Gobierno de Milei?",
     "Salta desdobla sus elecciones de los comicios nacionales de 2027",
-    "Calendario electoral 2027: cuándo se vota gobernador en Salta",
-    "El oficialismo busca aprobar la Ley Malvinas tras el revés judicial",
-    "Tras el revés ante el Tribunal del Mar, el oficialismo busca acelerar la aprobación de la Ley Malvinas",
+    "Calendario electoral 2027: cu\u00e1ndo se vota gobernador en Salta",
+    "El oficialismo busca aprobar la Ley Malvinas tras el rev\u00e9s judicial",
+    "Tras el rev\u00e9s ante el Tribunal del Mar, el oficialismo busca acelerar la aprobaci\u00f3n de la Ley Malvinas",
     "Francos respalda a Milei y minimiza la interna con Bullrich",
-    "Francos volvió a respaldar al Gobierno, dijo que Milei \"va a ganar la elección sin problema\" y minimizó la interna con Bullrich",
+    "Francos volvi\u00f3 a respaldar al Gobierno, dijo que Milei \"va a ganar la elecci\u00f3n sin problema\" y minimiz\u00f3 la interna con Bullrich",
     "Piden renuncia de Quirno tras fallo del Tribunal del Mar",
     "Malvinas: piden la renuncia de Pablo Quirno tras el fallo del Tribunal del Mar",
-    "La esposa de Toviggino cobra el 2% de entradas de la Selección",
-    "La esposa de Pablo Toviggino recibió un 2% de las entradas de cada partido de local de la Selección Argentina desde 2023",
-    "La CGT confirmó una protesta con paro y asambleas antes de fin de año",
-    "La CGT ratificó una protesta antes de fin de año y advirtió que puede terminar en “una medida mucho más grande”",
-    "El presidente de Magistrados: las cárceles agravan la exclusión",
-    "El juez Andrés Basso: “¿De qué sirve que las personas que enviamos a un centro carcelario salgan peor?”",
-    "PAMI: nueva conducción enfrenta deudas y tironeos con Economía",
-    "Radiografía de PAMI: con Santiago Caputo en las sombras, la nueva conducción enfrenta números en rojo y prestaciones acotadas",
+    "La esposa de Toviggino cobra el 2% de entradas de la Selecci\u00f3n",
+    "La esposa de Pablo Toviggino recibi\u00f3 un 2% de las entradas de cada partido de local de la Selecci\u00f3n Argentina desde 2023",
+    "La CGT confirm\u00f3 una protesta con paro y asambleas antes de fin de a\u00f1o",
+    "La CGT ratific\u00f3 una protesta antes de fin de a\u00f1o y advirti\u00f3 que puede terminar en \u201cuna medida mucho m\u00e1s grande\u201d",
+    "El presidente de Magistrados: las c\u00e1rceles agravan la exclusi\u00f3n",
+    "El juez Andr\u00e9s Basso: \u201c\u00bfDe qu\u00e9 sirve que las personas que enviamos a un centro carcelario salgan peor?\u201d",
+    "PAMI: nueva conducci\u00f3n enfrenta deudas y tironeos con Econom\u00eda",
+    "Radiograf\u00eda de PAMI: con Santiago Caputo en las sombras, la nueva conducci\u00f3n enfrenta n\u00fameros en rojo y prestaciones acotadas",
     "Brasil y Chile votaron contra Argentina en el Tribunal del Mar",
     "Brasil y Chile votaron contra la Argentina en el reclamo ante el Tribunal Internacional del Mar",
-    "Tribunal del Mar rechazó medidas contra Sea Lion",
-    "Malvinas: el Tribunal del Mar rechazó el pedido argentino de medidas provisionales contra Sea Lion",
-    "Milei llamó a sesiones extraordinarias con 11 puntos para diciembre",
-    "El Gobierno confirmó el llamado a sesiones extraordinarias: cuáles son los proyectos que tratará el Congreso",
-    "Milei celebró las elecciones en España: \"Ganó la libertad\"",
-    "Javier Milei celebró el resultado de las elecciones de España: “Ganó la libertad, perdió el socialismo”",
+    "Tribunal del Mar rechaz\u00f3 medidas contra Sea Lion",
+    "Malvinas: el Tribunal del Mar rechaz\u00f3 el pedido argentino de medidas provisionales contra Sea Lion",
+    "Milei llam\u00f3 a sesiones extraordinarias con 11 puntos para diciembre",
+    "El Gobierno confirm\u00f3 el llamado a sesiones extraordinarias: cu\u00e1les son los proyectos que tratar\u00e1 el Congreso",
+    "Milei celebr\u00f3 las elecciones en Espa\u00f1a: \"Gan\u00f3 la libertad\"",
+    "Javier Milei celebr\u00f3 el resultado de las elecciones de Espa\u00f1a: \u201cGan\u00f3 la libertad, perdi\u00f3 el socialismo\u201d",
     "Carlos Bianco revela la pelea interna del peronismo por 2027",
-    "El ministro bonaerense Carlos Bianco planteó dos opciones para definir la candidatura presidencial del peronismo y crece la interna por Kicillof",
+    "El ministro bonaerense Carlos Bianco plante\u00f3 dos opciones para definir la candidatura presidencial del peronismo y crece la interna por Kicillof",
     "Obras sociales sindicales, en crisis por falta de fondos",
-    "Obras sociales: un llamado urgente del Gobierno para negociar y el colapso del sistema si no aparecen $50 mil millones antes de fines de año",
-    "El padrón provisorio 2027 ya está disponible para consultar",
-    "Dónde voto: publicaron el padrón provisorio para las elecciones de Argentina 2027",
+    "Obras sociales: un llamado urgente del Gobierno para negociar y el colapso del sistema si no aparecen $50 mil millones antes de fines de a\u00f1o",
+    "El padr\u00f3n provisorio 2027 ya est\u00e1 disponible para consultar",
+    "D\u00f3nde voto: publicaron el padr\u00f3n provisorio para las elecciones de Argentina 2027",
     "El Gobierno busca que Reino Unido no perfore en Malvinas hasta 2027",
-    "Malvinas: el Gobierno acusa el impacto del Tribunal del Mar y busca rescatar el compromiso británico de no perforar hasta 2027",
+    "Malvinas: el Gobierno acusa el impacto del Tribunal del Mar y busca rescatar el compromiso brit\u00e1nico de no perforar hasta 2027",
     "El Gobierno enfoca su semana en inversiones y el Congreso",
     "El Gobierno inicia una semana concentrada en su agenda de inversiones mientras busca ordenar las sesiones extraordinarias en el Congreso",
     "Karina Milei delinea la estrategia electoral de cara a 2027",
@@ -1573,71 +1585,83 @@
     "Solo en Off | Con acento italiano, Angelici busca convertirse en dirigente for export",
     "Interna peronista: \"el principal problema es de jefatura\"",
     "Interna peronista: \"el principal problema es de jefatura\"",
-    "Martín Menem apuesta a conseguir apoyos para reelegir en Diputados",
-    "El novelón de las PASO, un Menem en busca de la reelección y otro pulpo de la política",
-    "El jefe de Gabinete bonaerense advirtió a Bullrich y habló de las PASO",
-    "Santilli le lanzó una fuerte advertencia a Patricia Bullrich, habló de la suspensión de las PASO y del revés que sufrió LLA con Malvinas en el Tribunal del Mar",
+    "Mart\u00edn Menem apuesta a conseguir apoyos para reelegir en Diputados",
+    "El novel\u00f3n de las PASO, un Menem en busca de la reelecci\u00f3n y otro pulpo de la pol\u00edtica",
+    "El jefe de Gabinete bonaerense advirti\u00f3 a Bullrich y habl\u00f3 de las PASO",
+    "Santilli le lanz\u00f3 una fuerte advertencia a Patricia Bullrich, habl\u00f3 de la suspensi\u00f3n de las PASO y del rev\u00e9s que sufri\u00f3 LLA con Malvinas en el Tribunal del Mar",
     "El Gobierno proyecta 130 votos para suspender las PASO en Diputados",
-    "El Gobierno confía en suspender las PASO, con una mayoría ajustada y negociaciones abiertas en Diputados",
-    "Karina Milei y Macri se mostrarán juntos en La Rural",
-    "En medio de las negociaciones entre LLA y el PRO, Karina Milei y Macri profundizan los contactos y mañana se mostrarán juntos en La Rural",
+    "El Gobierno conf\u00eda en suspender las PASO, con una mayor\u00eda ajustada y negociaciones abiertas en Diputados",
+    "Karina Milei y Macri se mostrar\u00e1n juntos en La Rural",
+    "En medio de las negociaciones entre LLA y el PRO, Karina Milei y Macri profundizan los contactos y ma\u00f1ana se mostrar\u00e1n juntos en La Rural",
     "El peronismo busca un mecanismo para elegir candidato sin las PASO",
-    "Suspensión de las PASO: el peronismo empieza a discutir el formato de una interna para evitar el \"dedo\" y el riesgo de ruptura",
+    "Suspensi\u00f3n de las PASO: el peronismo empieza a discutir el formato de una interna para evitar el \"dedo\" y el riesgo de ruptura",
     "Con el Gabinete como invitado, Javier Milei presenta su nuevo libro",
     "Con el Gabinete como invitado, Javier Milei presenta su nuevo libro",
-    "Milei usó la estabilidad económica como mensaje electoral",
-    "Milei destacó que la estabilidad económica atrae inversiones y lanzó un mensaje en clave electoral: \"Se acabó el 'combatiendo al capital'\"",
-    "Cristina Kirchner no logró flexibilizar su prisión domiciliaria",
-    "Cristina Kirchner pidió flexibilizar su prisión domiciliaria, pero la Justicia mantuvo las restricciones",
+    "Milei us\u00f3 la estabilidad econ\u00f3mica como mensaje electoral",
+    "Milei destac\u00f3 que la estabilidad econ\u00f3mica atrae inversiones y lanz\u00f3 un mensaje en clave electoral: \"Se acab\u00f3 el 'combatiendo al capital'\"",
+    "Cristina Kirchner no logr\u00f3 flexibilizar su prisi\u00f3n domiciliaria",
+    "Cristina Kirchner pidi\u00f3 flexibilizar su prisi\u00f3n domiciliaria, pero la Justicia mantuvo las restricciones",
     "Santilli: Kicillof prefiere indultar a Cristina antes que gobernar",
-    "Diego Santilli acusó a Axel Kicillof de estar más preocupado por indultar a Cristina Kirchner que en gobernar la provincia de Buenos Aires",
-    "Argentina Sub-17 goleó a México y clasificó a octavos del Mundial",
-    "La Selección argentina goleó a México y se clasificó a los octavos de final del Mundial Sub-17",
-    "Kirchnerismo y Nación se cruzan por un acto escolar en Zárate",
-    "El Gobierno denunció adoctrinamiento en una escuela bonaerense y le pidió explicaciones a la gestión de Kicillof",
-    "El Gobierno denunció un vuelo no autorizado a las Malvinas",
-    "El Gobierno denunció una operación aérea no autorizada entre Punta Arenas y las Islas Malvinas",
-    "El PJ negocia cómo elegir a su candidato presidencial",
+    "Diego Santilli acus\u00f3 a Axel Kicillof de estar m\u00e1s preocupado por indultar a Cristina Kirchner que en gobernar la provincia de Buenos Aires",
+    "Argentina Sub-17 gole\u00f3 a M\u00e9xico y clasific\u00f3 a octavos del Mundial",
+    "La Selecci\u00f3n argentina gole\u00f3 a M\u00e9xico y se clasific\u00f3 a los octavos de final del Mundial Sub-17",
+    "Kirchnerismo y Naci\u00f3n se cruzan por un acto escolar en Z\u00e1rate",
+    "El Gobierno denunci\u00f3 adoctrinamiento en una escuela bonaerense y le pidi\u00f3 explicaciones a la gesti\u00f3n de Kicillof",
+    "El Gobierno denunci\u00f3 un vuelo no autorizado a las Malvinas",
+    "El Gobierno denunci\u00f3 una operaci\u00f3n a\u00e9rea no autorizada entre Punta Arenas y las Islas Malvinas",
+    "El PJ negocia c\u00f3mo elegir a su candidato presidencial",
     "En medio de las diferencias internas, Massa, Kicillof y el PJ federal buscan acordar un mecanismo para elegir a su candidato presidencial",
     "Milei tiene confirmados el Mercosur y el G20 para fines de 2026",
-    "Javier Milei cerrará el 2026 con dos viajes clave: la cumbre del Mercosur en Uruguay y el G20 en Miami",
-    "Caso Libra: la Justicia rechazó reemplazar a Taiano y reabrir la causa",
-    "Caso Libra: la Justicia rechazó que una fiscalía anticorrupción reemplace a Taiano y que se reabra la investigación",
-    "El documental de Macri ilusiona al Gobierno con un acuerdo político",
+    "Javier Milei cerrar\u00e1 el 2026 con dos viajes clave: la cumbre del Mercosur en Uruguay y el G20 en Miami",
+    "Caso Libra: la Justicia rechaz\u00f3 reemplazar a Taiano y reabrir la causa",
+    "Caso Libra: la Justicia rechaz\u00f3 que una fiscal\u00eda anticorrupci\u00f3n reemplace a Taiano y que se reabra la investigaci\u00f3n",
+    "El documental de Macri ilusiona al Gobierno con un acuerdo pol\u00edtico",
     "La foto de unidad que vaticina el Gobierno, el acercamiento entre los Macri y la nueva etapa para los acuerdos",
-    "Diego Kravetz deja la SIDE y apunta a competir en Lanús",
-    "Diego Kravetz deja la SIDE para ir por Lanús y La Libertad Avanza empieza a ordenar sus candidaturas en la Provincia",
+    "Diego Kravetz deja la SIDE y apunta a competir en Lan\u00fas",
+    "Diego Kravetz deja la SIDE para ir por Lan\u00fas y La Libertad Avanza empieza a ordenar sus candidaturas en la Provincia",
     "Tres gobernadores del norte esperan fallo de la Corte para reelegirse",
-    "La definición de la Corte Suprema sobre otra reelección de Gildo Insfrán podría impactar en las aspiraciones de tres gobernadores",
-    "Weretilneck pide que el sacrificio de tres años no caiga en saco roto",
-    "Alberto Weretilneck, gobernador de Río Negro: “No quiero que este sacrificio de estos tres años caiga en saco roto”",
-    "El Gobierno autorizó enviar 35 militares a Brasil para ejercicios",
-    "El Gobierno autorizó el despliegue de las Fuerzas Armadas en Brasil para ejercicios militares",
+    "La definici\u00f3n de la Corte Suprema sobre otra reelecci\u00f3n de Gildo Insfr\u00e1n podr\u00eda impactar en las aspiraciones de tres gobernadores",
+    "Weretilneck pide que el sacrificio de tres a\u00f1os no caiga en saco roto",
+    "Alberto Weretilneck, gobernador de R\u00edo Negro: \u201cNo quiero que este sacrificio de estos tres a\u00f1os caiga en saco roto\u201d",
+    "El Gobierno autoriz\u00f3 enviar 35 militares a Brasil para ejercicios",
+    "El Gobierno autoriz\u00f3 el despliegue de las Fuerzas Armadas en Brasil para ejercicios militares",
     "Kicillof visita Santa Fe para construir poder fuera de Buenos Aires",
-    "Parada clave de Kicillof en su camino hacia 2027: llega a Santa Fe para hacer pie en la región centro",
-    "María Soledad Calle cobró un 63% más que la empresa anterior en la UOM",
-    "Un informe revela que a la empresa de la vecina de Cristina Kirchner se le permitía cobrar un 63% más caro que su antecesora en el manejo de la UOM",
-    "Quién es realmente el mejor ministro del gabinete",
+    "Parada clave de Kicillof en su camino hacia 2027: llega a Santa Fe para hacer pie en la regi\u00f3n centro",
+    "Mar\u00eda Soledad Calle cobr\u00f3 un 63% m\u00e1s que la empresa anterior en la UOM",
+    "Un informe revela que a la empresa de la vecina de Cristina Kirchner se le permit\u00eda cobrar un 63% m\u00e1s caro que su antecesora en el manejo de la UOM",
+    "Qui\u00e9n es realmente el mejor ministro del gabinete",
     "El verdadero mejor ministro",
     "Karina Milei y el PRO se cruzan por la Ciudad de Buenos Aires",
     "El PRO y La Libertad Avanza tensionan el armado en la Ciudad de Buenos Aires con sugestivos mensajes",
-    "El Gobierno anunció inversión de US$51.000 millones con dudas",
-    "El Gobierno anunció una inversión histórica de US$51.000 millones, pero enfrenta el desafío de llegar a 2030",
-    "Kicillof y La Cámpora pelean por la ley de apuestas online",
-    "La ley de ludopatía en la provincia de Buenos Aires abre otra disputa entre Kicillof y La Cámpora",
-    "Bregman chocó con diputados libertarios en el debate electoral",
-    "El enojo de Myriam Bregman durante la discusión de la reforma electoral: “Cacatúas, callensé”",
-    "El Gobierno habilitó al CONICET a cubrir 330 cargos vacantes",
-    "El Gobierno habilitó al CONICET a cubrir 330 cargos vacantes de investigadores y personal de apoyo",
-    "China extendió exención de visado para Argentina hasta 2028",
-    "China extendió la exención de visado para la Argentina y otros 48 países hasta fines de 2028",
-    "Jorge Macri defendió su gestión y criticó al kirchnerismo",
-    "Jorge Macri defendió su gestión, habló de su futuro político y lanzó una dura crítica al kirchnerismo: “Representa el caos y el desorden”",
+    "El Gobierno anunci\u00f3 inversi\u00f3n de US$51.000 millones con dudas",
+    "El Gobierno anunci\u00f3 una inversi\u00f3n hist\u00f3rica de US$51.000 millones, pero enfrenta el desaf\u00edo de llegar a 2030",
+    "Kicillof y La C\u00e1mpora pelean por la ley de apuestas online",
+    "La ley de ludopat\u00eda en la provincia de Buenos Aires abre otra disputa entre Kicillof y La C\u00e1mpora",
+    "Bregman choc\u00f3 con diputados libertarios en el debate electoral",
+    "El enojo de Myriam Bregman durante la discusi\u00f3n de la reforma electoral: \u201cCacat\u00faas, callens\u00e9\u201d",
+    "El Gobierno habilit\u00f3 al CONICET a cubrir 330 cargos vacantes",
+    "El Gobierno habilit\u00f3 al CONICET a cubrir 330 cargos vacantes de investigadores y personal de apoyo",
+    "China extendi\u00f3 exenci\u00f3n de visado para Argentina hasta 2028",
+    "China extendi\u00f3 la exenci\u00f3n de visado para la Argentina y otros 48 pa\u00edses hasta fines de 2028",
+    "Jorge Macri defendi\u00f3 su gesti\u00f3n y critic\u00f3 al kirchnerismo",
+    "Jorge Macri defendi\u00f3 su gesti\u00f3n, habl\u00f3 de su futuro pol\u00edtico y lanz\u00f3 una dura cr\u00edtica al kirchnerismo: \u201cRepresenta el caos y el desorden\u201d",
     "Milei va al Mercosur sin definir si se acerca a Lula",
-    "Marchas y contramarchas del Gobierno en la relación con Brasil de cara a la cumbre del Mercosur",
-    "José Claudio Escribano recibió la máxima distinción del Senado",
-    "El Senado otorgó su máxima distinción al periodista José Claudio Escribano",
-    "Encuesta rankea senadores: Zamora, López y Andrada, arriba",
-    "Una encuesta reveló qué senadores nacionales están en el podio y cuáles ocupan los últimos lugares del ranking de imagen"
+    "Marchas y contramarchas del Gobierno en la relaci\u00f3n con Brasil de cara a la cumbre del Mercosur",
+    "Jos\u00e9 Claudio Escribano recibi\u00f3 la m\u00e1xima distinci\u00f3n del Senado",
+    "El Senado otorg\u00f3 su m\u00e1xima distinci\u00f3n al periodista Jos\u00e9 Claudio Escribano",
+    "Encuesta rankea senadores: Zamora, L\u00f3pez y Andrada, arriba",
+    "Una encuesta revel\u00f3 qu\u00e9 senadores nacionales est\u00e1n en el podio y cu\u00e1les ocupan los \u00faltimos lugares del ranking de imagen",
+    "Caso Grillo: la Justicia apunta a la cadena de mando de Gendarmer\u00eda",
+    "Causa Pablo Grillo: citaron a indagatoria a un jefe de Gendarmer\u00eda que le daba \u00f3rdenes al tirador",
+    "La CGT anunci\u00f3 un paro de cuatro horas sin movilizaci\u00f3n",
+    "La CGT anunci\u00f3 un paro de cuatro horas sin movilizaci\u00f3n para el lunes 21 de diciembre",
+    "El Gobierno cuestion\u00f3 el informe de pobreza de la UCA",
+    "El Gobierno cuestion\u00f3 el informe sobre pobreza que hizo la UCA: \u201cEl problema parte de la base estad\u00edstica del dato\u201d",
+    "La Corte Suprema recibir\u00e1 los bienes decomisados a L\u00e1zaro B\u00e1ez",
+    "Ruta del dinero K: la Corte Suprema de Justicia de la Naci\u00f3n se quedar\u00e1 con los bienes incautados de L\u00e1zaro B\u00e1ez",
+    "El Senado posterg\u00f3 el dictamen del Presupuesto 2027",
+    "En medio de las diferencias por los fondos universitarios, el Senado posterg\u00f3 el dictamen del Presupuesto 2027",
+    "La Procuraci\u00f3n avala la reelecci\u00f3n del gobernador de Tucum\u00e1n",
+    "El gobernador de Tucum\u00e1n obtuvo un gui\u00f1o de la Justicia para ir por la reelecci\u00f3n"
   ]
 }
