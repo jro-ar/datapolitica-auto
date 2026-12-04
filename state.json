@@ -57,21 +57,6 @@
   "x_last_tweet_url": "https://datapolitica.com/4651~el-gobierno-y-el-pj-pelean-por-la-magistratura",
   "run_log": [
     {
-      "fecha": "2026-11-14 18:01",
-      "publicadas": 2,
-      "cinta": false,
-      "estado": "SIN NOVEDADES",
-      "detalle": [
-        "Titulo distinto de la noticia original: Carri\u00f3 dijo que Bullrich busca el poder dentro del ofic",
-        "Titulo malo: Tensi\u00f3n en Devoto: proponen un sitio de Memoria donde el gob",
-        "Cinta: Candado: dice 'nacimiento' y la noticia original no."
-      ],
-      "titulos": [
-        "Kicillof, Massa y Bullrich: sus movimientos de cara a 2027",
-        "Karina Milei sube su perfil y apunta contra Patricia Bullrich"
-      ]
-    },
-    {
       "fecha": "2026-11-14 23:01",
       "publicadas": 5,
       "cinta": true,
@@ -1411,6 +1396,28 @@
         "El Senado posterg\u00f3 el dictamen del Presupuesto 2027",
         "La Procuraci\u00f3n avala la reelecci\u00f3n del gobernador de Tucum\u00e1n"
       ]
+    },
+    {
+      "fecha": "2026-12-04 14:01",
+      "publicadas": 5,
+      "cinta": true,
+      "estado": "OK",
+      "detalle": [
+        "Titulo malo: El MTE celebrar\u00e1 la Navidad solidaria para unas 5.000 person",
+        "Titulo malo: Le\u00f3n XIV agradeci\u00f3 a la Iglesia argentina tras las jornadas ",
+        "Titulo malo: Identificaron en La Perla los restos de Ren\u00e9 Salamanca, hist",
+        "Titulo malo: Le\u00f3n XIV agradeci\u00f3 a la Argentina con una carta al Episcopad",
+        "Titulo distinto de la noticia original: Porte\u00f1os usar\u00e1n viviendas sin herederos para personas c",
+        "Titulo malo: Los gremios docentes de la CGT le dar\u00e1n la espalda al Consej"
+      ],
+      "titulos": [
+        "Milei asume la presidencia del Mercosur en tensi\u00f3n con Brasil",
+        "El principal candidato a gobernador podr\u00eda faltar al congreso de LLA",
+        "Pablo Quirno desmiente sus propias palabras sobre Brasil",
+        "La Corte fren\u00f3 al Gobierno: las SAD siguen suspendidas",
+        "Imputaron a Beligoy, director de Arbitraje de la AFA, por lavado",
+        "Menem rechaz\u00f3 el reclamo salarial de los diputados"
+      ]
     }
   ],
   "borradas_a_mano": [
@@ -1422,59 +1429,70 @@
     "ftp": "no (error_perm)"
   },
   "orden1_ids": [
-    5485,
-    5486,
-    5487,
-    5488,
-    5489
+    5491,
+    5492,
+    5493,
+    5494,
+    5495
   ],
-  "cinta_id": 5490,
+  "cinta_id": 5496,
   "published_links": [
-    "https://www.infobae.com/politica/2026/12/03/marchas-y-contramarchas-del-gobierno-en-la-relacion-con-brasil-de-cara-a-la-cumbre-del-mercosur/",
-    "https://www.infobae.com/politica/2026/12/01/el-pro-y-la-libertad-avanza-tensionan-el-armado-en-la-ciudad-de-buenos-aires-con-sugestivos-mensajes/",
-    "https://www.lanacion.com.ar/politica/el-enojo-de-myriam-bregman-durante-la-discusion-de-la-reforma-electoral-nid02122026/",
-    "https://tn.com.ar/politica/2026/12/02/el-gobierno-habilito-al-conicet-a-cubrir-330-cargos-vacantes-de-investigadores-y-personal-de-apoyo/",
     "https://tn.com.ar/politica/2026/12/01/el-gobierno-anuncio-una-inversion-historica-de-us51000-millones-pero-enfrenta-el-desafio-de-llegar-a-2030/",
-    "https://www.lanacion.com.ar/politica/el-senado-otorgo-su-maxima-distincion-al-periodista-jose-claudio-escribano-nid02122026/",
-    "https://www.ambito.com/politica/causa-pablo-grillo-citaron-indagatoria-un-jefe-gendarmeria-que-le-daba-ordenes-al-tirador-n6352308",
-    "https://tn.com.ar/politica/2026/12/03/empezo-la-reunion-de-la-cgt-para-definir-la-fecha-y-la-modalidad-del-paro-contra-el-gobierno-de-javier-milei/",
-    "https://www.lanacion.com.ar/politica/el-gobierno-cuestiono-el-informe-sobre-pobreza-que-hizo-la-uca-el-problema-parte-de-la-base-nid03122026/",
-    "https://tn.com.ar/politica/2026/12/03/ruta-del-dinero-k-la-corte-suprema-de-justicia-se-quedara-con-los-bienes-incautados-de-lazaro-baez/",
     "https://tn.com.ar/politica/2026/12/03/presupuesto-2027-el-gobierno-postergo-el-dictamen-en-el-senado-en-medio-de-las-diferencias-por-los-fondos-universitarios/",
-    "https://www.clarin.com/politica/gobernador-tucuman-obtuvo-guino-justicia-ir-reeleccion_0_k1iiM2mUKi.html"
+    "https://tn.com.ar/politica/2026/12/03/empezo-la-reunion-de-la-cgt-para-definir-la-fecha-y-la-modalidad-del-paro-contra-el-gobierno-de-javier-milei/",
+    "https://www.infobae.com/politica/2026/12/03/marchas-y-contramarchas-del-gobierno-en-la-relacion-con-brasil-de-cara-a-la-cumbre-del-mercosur/",
+    "https://tn.com.ar/politica/2026/12/03/ruta-del-dinero-k-la-corte-suprema-de-justicia-se-quedara-con-los-bienes-incautados-de-lazaro-baez/",
+    "https://www.lanacion.com.ar/politica/el-senado-otorgo-su-maxima-distincion-al-periodista-jose-claudio-escribano-nid02122026/",
+    "https://www.infobae.com/politica/2026/12/04/cumbre-del-mercosur-en-vivo-milei-asume-la-presidencia-del-bloque-en-un-contexto-de-maxima-tension-con-brasil/",
+    "https://www.clarin.com/politica/pelea-santilli-pareja-provincia-libertarios-buscan-condicionar-candidatura-jefe-gabinete_0_CeYlmAvO5z.html",
+    "https://www.perfil.com/politica/pablo-quirno-nego-sus-dichos-sobre-las-elecciones-en-brasil-nunca-dije-que-fueron-poco-transparentes.-az7D05b0Kftj",
+    "https://tn.com.ar/politica/2026/12/03/la-corte-suprema-rechazo-un-recurso-del-gobierno-y-mantiene-vigente-la-cautelar-que-frena-las-sociedades-anonimas-deportivas/",
+    "https://tn.com.ar/politica/2026/12/03/la-fiscalia-imputo-a-federico-beligoy-por-presunto-lavado-de-dinero-y-pidio-levantar-el-secreto-fiscal-y-bancario/",
+    "https://tn.com.ar/politica/2026/12/03/martin-menem-rechazo-el-reclamo-salarial-de-los-diputados-la-gente-no-gana-65-millones/"
   ],
   "used_img_hashes": [
-    "6b678e295aaed449f692143c563ad345",
-    "e1e192714e551573c317e4e5462b22db",
-    "4e91de5c246d5eda9af47a607dc25c7d",
+    "4966f105ba59ce7ddb23507f123a504b",
+    "abc49ae2a863861bdc42e25c07b2fc10",
+    "b6acd5c229a51fcdddc4ce89d070f482",
+    "189d18a4513f6388d4d9cc39dd0a5295",
+    "153a1b8a1c5ad0a16a5e9416ad92f703",
+    "812017323743a0103208f287a7dd0366",
     "14601f8fdbbd0006f8f2e55cbe157f66",
+    "88b03edf6f0364e56b01009041e7799d",
+    "18d88f82c2f1345b3f349042beb76085",
+    "4ac82f37341cbd8ab20a0873029a309b",
+    "bd726bcc55b04d38f06505bdf942b94c",
     "d87c44782064530f9c357ff9fe7a8825",
     "b5adbc9aa181d6d340292b646036f789",
+    "d0bf3519854a6c943585b3e8322f39dd",
     "1e6e169033e2df98950a35517c7b936f",
+    "d939667be387848fc4fbf6c19fdc99e1",
+    "e79e46b7147445f6e22cebfdde1ab1b5",
+    "2629063c4b211da5fc0183874d84076b",
+    "dd402da7dde52aad149dbd76414c2f58",
     "ecd8f2c08ec3412b9cc068aa19564313",
-    "88b03edf6f0364e56b01009041e7799d",
-    "ecd8f2c08ec3412b9cc068aa19564313",
-    "88b03edf6f0364e56b01009041e7799d",
-    "e1e192714e551573c317e4e5462b22db",
-    "4e91de5c246d5eda9af47a607dc25c7d",
-    "d87c44782064530f9c357ff9fe7a8825",
-    "1e6e169033e2df98950a35517c7b936f",
     "6b678e295aaed449f692143c563ad345",
-    "14601f8fdbbd0006f8f2e55cbe157f66"
+    "e1e192714e551573c317e4e5462b22db",
+    "5d2a90583ff0e1aa44bd4896bb58dc81",
+    "4da1647dd39d2247e2c3c22d6704b2ed",
+    "4e91de5c246d5eda9af47a607dc25c7d",
+    "bd726bcc55b04d38f06505bdf942b94c",
+    "819af83a225d73967f401a682d276bdc",
+    "18d88f82c2f1345b3f349042beb76085",
+    "d0bf3519854a6c943585b3e8322f39dd",
+    "dd402da7dde52aad149dbd76414c2f58",
+    "e79e46b7147445f6e22cebfdde1ab1b5",
+    "5d2a90583ff0e1aa44bd4896bb58dc81",
+    "153a1b8a1c5ad0a16a5e9416ad92f703",
+    "4da1647dd39d2247e2c3c22d6704b2ed",
+    "4ac82f37341cbd8ab20a0873029a309b",
+    "693babac05131504f8ed2f43cea9e8f2",
+    "b6acd5c229a51fcdddc4ce89d070f482",
+    "812017323743a0103208f287a7dd0366",
+    "5b71badfaa47dd6871eb9cc9bd7f452d",
+    "0d09b06338cb2fa6aabb0e39d175699b"
   ],
   "published_titles": [
-    "La AGN detect\u00f3 que el oro argentino en Inglaterra no tiene seguro",
-    "Explosiva auditor\u00eda de la AGN: el oro argentino est\u00e1 en Inglaterra y no se constat\u00f3 que su env\u00edo est\u00e9 asegurado",
-    "Roy Cortina lanz\u00f3 un instituto socialdem\u00f3crata opositor",
-    "Roy Cortina lanz\u00f3 el Instituto Socialdem\u00f3crata Argentino para articular un espacio opositor rumbo a 2027",
-    "Encuesta: la imagen de Cristina, Macri y Villarruel",
-    "Nueva encuesta: sorpresa con los datos de Cristina Kirchner, Mauricio Macri y Victoria Villarruel",
-    "Diputados aprob\u00f3 el Presupuesto 2027: as\u00ed vot\u00f3 cada legislador",
-    "C\u00f3mo vot\u00f3 cada diputado el presupuesto 2027",
-    "El peronismo bonaerense usa las PASO para evitar dividirse en 2027",
-    "PASO bonaerense: el peronismo se une para sostener las primarias y tener un solo candidato a gobernador",
-    "El Senado vota 68 a 3 para mantener el estatuto del periodista",
-    "El Senado vot\u00f3 a favor de prorrogar el estatuto del periodista a partir del 1\u00b0 de enero de 2027",
     "Macri critica la falta de previsibilidad en plenas negociaciones",
     "En medio de las negociaciones con LLA, Mauricio Macri volvi\u00f3 a marcar la \u201cfalta de previsibilidad y confianza\u201d en la Argentina",
     "Casaci\u00f3n revisar\u00e1 condena y absoluciones por el caso ARA San Juan",
@@ -1662,6 +1680,18 @@
     "El Senado posterg\u00f3 el dictamen del Presupuesto 2027",
     "En medio de las diferencias por los fondos universitarios, el Senado posterg\u00f3 el dictamen del Presupuesto 2027",
     "La Procuraci\u00f3n avala la reelecci\u00f3n del gobernador de Tucum\u00e1n",
-    "El gobernador de Tucum\u00e1n obtuvo un gui\u00f1o de la Justicia para ir por la reelecci\u00f3n"
+    "El gobernador de Tucum\u00e1n obtuvo un gui\u00f1o de la Justicia para ir por la reelecci\u00f3n",
+    "Milei asume la presidencia del Mercosur en tensi\u00f3n con Brasil",
+    "Milei y Lula llegaron a la cumbre del MERCOSUR: Argentina asume la presidencia del bloque en un contexto de m\u00e1xima tensi\u00f3n con Brasil",
+    "El principal candidato a gobernador podr\u00eda faltar al congreso de LLA",
+    "La pelea entre Santilli y Pareja por la Provincia: los libertarios buscan condicionar la candidatura del jefe de Gabinete",
+    "Pablo Quirno desmiente sus propias palabras sobre Brasil",
+    "Pablo Quirno neg\u00f3 sus dichos sobre las elecciones en Brasil: \u201cNunca dije que fueron poco transparentes\".",
+    "La Corte fren\u00f3 al Gobierno: las SAD siguen suspendidas",
+    "La Corte Suprema rechaz\u00f3 un recurso del Gobierno y mantiene vigente la cautelar que frena las Sociedades An\u00f3nimas Deportivas",
+    "Imputaron a Beligoy, director de Arbitraje de la AFA, por lavado",
+    "La Fiscal\u00eda imput\u00f3 a Federico Beligoy por presunto lavado de dinero y pidi\u00f3 levantar el secreto bancario",
+    "Menem rechaz\u00f3 el reclamo salarial de los diputados",
+    "Mart\u00edn Menem rechaz\u00f3 el reclamo salarial de los diputados: \"La gente no gana $6,5 millones\""
   ]
 }
