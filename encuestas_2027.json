@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T16:54Z",
+ "actualizado": "2026-12-04T22:11Z",
  "procesadas": [
   "https://www.clarin.com/politica/acabo-sueno-outsider-2027-ultimas-encuestas-dan-mal-famosos_0_oq8JyTt8SL.html",
   "https://www.clarin.com/politica/alerta-gobierno-hicieron-encuesta-votantes-libertarios-milei-quedo-cuarto_0_KKgOtDH0tA.html",
@@ -17,6 +17,7 @@
   "https://www.clarin.com/politica/nueva-encuesta-electoral-sorpresa-empate-primera-vuelta-10-puntos-diferencia-balotaje_0_vzolPbfAOh.html",
   "https://www.clarin.com/politica/nueva-encuesta-enfrento-kicillof-milei-bullrich-conurbano-paliza-20-4_0_7t91iiMxGs.html",
   "https://www.clarin.com/politica/nueva-encuesta-enfrento-milei-kicillof-bullrich-pais-ganadores_0_a0OBefTUun.html",
+  "https://www.clarin.com/politica/nueva-encuesta-gente-eligio-10-grandes-aciertos-errores-milei-dejo-datos-clave-2027_0_U2eRr7NOoX.html",
   "https://www.clarin.com/politica/nueva-encuesta-incluyo-patricia-bullrich-presidencial-mal-escenario-bien_0_a7WO868fV9.html",
   "https://www.clarin.com/politica/nueva-encuesta-javier-milei-repunto-sigue-relegado-ranking-presidentes_0_i3SN3KuvO2.html",
   "https://www.clarin.com/politica/nueva-encuesta-mandaron-javier-milei-mejoras-leves_0_yh19FPO4cF.html",
@@ -36,6 +37,66 @@
   "https://www.clarin.com/politica/votaria-nueva-encuesta-midio-15-posibles-candidatos-reprobaron_0_EZRECyVMY6.html"
  ],
  "encuestas": [
+  {
+   "consultora": "Atlas Intel",
+   "alcance": "Nacional",
+   "fecha_campo": "23 al 27 de noviembre",
+   "casos": "4.063",
+   "metodologia": "+/- 1% de margen de error",
+   "preguntas": [
+    {
+     "pregunta": "¿Consideras que las siguientes medidas tomadas durante la presidencia de Javier Milei han sido un acierto o un error? - ",
+     "opciones": [
+      {
+       "nombre": "Acierto",
+       "valor": "61%"
+      },
+      {
+       "nombre": "Error",
+       "valor": "25%"
+      }
+     ]
+    },
+    {
+     "pregunta": "¿Consideras que las siguientes medidas tomadas durante la presidencia de Javier Milei han sido un acierto o un error? - ",
+     "opciones": [
+      {
+       "nombre": "Acierto",
+       "valor": "52%"
+      },
+      {
+       "nombre": "Error",
+       "valor": "39%"
+      },
+      {
+       "nombre": "No sabe",
+       "valor": "9%"
+      }
+     ]
+    },
+    {
+     "pregunta": "¿Consideras que las siguientes medidas tomadas durante la presidencia de Javier Milei han sido un acierto o un error? - ",
+     "opciones": [
+      {
+       "nombre": "Error",
+       "valor": "74%"
+      },
+      {
+       "nombre": "Acierto",
+       "valor": "13%"
+      },
+      {
+       "nombre": "No sabe",
+       "valor": "13%"
+      }
+     ]
+    }
+   ],
+   "publicada": "2026-12-04",
+   "fuente": "Clarín (Eduardo Paladini)",
+   "url": "https://www.clarin.com/politica/nueva-encuesta-gente-eligio-10-grandes-aciertos-errores-milei-dejo-datos-clave-2027_0_U2eRr7NOoX.html",
+   "titulo_fuente": ""
+  },
   {
    "consultora": "Atlas Intel",
    "alcance": "Nacional",
