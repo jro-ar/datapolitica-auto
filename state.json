@@ -57,21 +57,6 @@
   "x_last_tweet_url": "https://datapolitica.com/4651~el-gobierno-y-el-pj-pelean-por-la-magistratura",
   "run_log": [
     {
-      "fecha": "2026-11-15 10:01",
-      "publicadas": 5,
-      "cinta": true,
-      "estado": "OK",
-      "detalle": [],
-      "titulos": [
-        "El Senado, bot\u00edn de guerra entre internas y la presi\u00f3n por las PASO",
-        "Milei ordena a su gabinete y frena candidaturas provinciales fuertes",
-        "El Gobierno elimin\u00f3 el bono del 30% al GNC en colectivos",
-        "El Gobierno omiti\u00f3 la c\u00e1rcel y el Cottolengo del resumen de la visita",
-        "La UCR porte\u00f1a busca candidato propio a jefe de gobierno en 2027",
-        "La negociaci\u00f3n por las PASO expuso grietas en el oficialismo"
-      ]
-    },
-    {
       "fecha": "2026-11-15 14:01",
       "publicadas": 3,
       "cinta": true,
@@ -1420,6 +1405,27 @@
         "Avelluto: Macri se siente padre fundador del Gobierno de Milei",
         "Fiscal Villate denuncia a dos j\u00f3venes libertarios por video"
       ]
+    },
+    {
+      "fecha": "2026-12-05 14:01",
+      "publicadas": 4,
+      "cinta": true,
+      "estado": "PROBLEMA",
+      "detalle": [
+        "Titulo malo: Un simulacro de interna peronista con 26.010 votos: un candi",
+        "Control (copia una frase de la nota original ('avanzar en la determinacion del ): Santilli firm\u00f3 acuerdos con La Pampa y Santia",
+        "Titulo malo: Una encuesta midi\u00f3 a 24 intendentes de distintas provincias:",
+        "Titulo malo: Naci\u00f3n acord\u00f3 con La Pampa financiar la caja previsional por",
+        "Control (copia una frase de la nota original ('menu de tres pasos duchas movile): El MTE celebrar\u00e1 su d\u00e9cima Navidad solidaria ",
+        "Titulo distinto de la noticia original: Radicales, peronistas y socialistas buscan un frente op"
+      ],
+      "titulos": [
+        "La Corte Suprema tratar\u00e1 la causa por la reelecci\u00f3n de Jaldo",
+        "Bullrich y Fern\u00e1ndez se pelean en redes por el juicio de las vacunas",
+        "Quince jurisdicciones simularon combatir un ciberataque",
+        "Le\u00f3n XIV agradeci\u00f3 a la Iglesia argentina por la visita de noviembre",
+        "Milei, Karina y Bullrich en modo campa\u00f1a electoral"
+      ]
     }
   ],
   "borradas_a_mano": [
@@ -1431,62 +1437,69 @@
     "ftp": "no (error_perm)"
   },
   "orden1_ids": [
-    5497,
-    5498,
-    5499,
-    5500,
-    5501
+    5503,
+    5504,
+    5505,
+    5506
   ],
-  "cinta_id": 5502,
+  "cinta_id": 5507,
   "published_links": [
     "https://www.lanacion.com.ar/politica/el-senado-otorgo-su-maxima-distincion-al-periodista-jose-claudio-escribano-nid02122026/",
+    "https://www.lanacion.com.ar/politica/un-fiscal-federal-denuncio-a-dos-jovenes-libertarios-por-el-video-en-el-que-se-llevan-a-un-hombre-nid04122026/",
+    "https://www.infobae.com/politica/2026/12/03/marchas-y-contramarchas-del-gobierno-en-la-relacion-con-brasil-de-cara-a-la-cumbre-del-mercosur/",
     "https://www.clarin.com/politica/pelea-santilli-pareja-provincia-libertarios-buscan-condicionar-candidatura-jefe-gabinete_0_CeYlmAvO5z.html",
     "https://tn.com.ar/politica/2026/12/03/empezo-la-reunion-de-la-cgt-para-definir-la-fecha-y-la-modalidad-del-paro-contra-el-gobierno-de-javier-milei/",
-    "https://www.perfil.com/politica/pablo-quirno-nego-sus-dichos-sobre-las-elecciones-en-brasil-nunca-dije-que-fueron-poco-transparentes.-az7D05b0Kftj",
-    "https://tn.com.ar/politica/2026/12/03/ruta-del-dinero-k-la-corte-suprema-de-justicia-se-quedara-con-los-bienes-incautados-de-lazaro-baez/",
-    "https://www.infobae.com/politica/2026/12/03/marchas-y-contramarchas-del-gobierno-en-la-relacion-con-brasil-de-cara-a-la-cumbre-del-mercosur/",
-    "https://www.perfil.com/mas-perfil/rdi-la-critica-de-miguel-angel-pichetto-reavivo-la-polemica-por-la-brecha-entre-las-dietas-de-diputados-y-senadores-aWyqq7p9oQ9X",
-    "https://www.lanacion.com.ar/politica/la-libertad-avanza-competira-sin-alianzas-en-neuquen-pero-aun-no-anuncia-sus-candidatos-nid04122026/",
     "https://www.ambito.com/politica/baja-importante-el-paro-la-cgt-la-uta-critico-la-medida-y-no-se-sumara-n6352770",
-    "https://www.clarin.com/politica/lula-invito-jura-todas-embajadas-acreditadas-brasil-argentina_0_Dp2DMHPbYl.html",
-    "https://www.perfil.com/modo-fontevecchia/pablo-avelluto-macri-se-siente-padre-fundador-del-gobierno-actual-a0b6z8Y3NQQ0",
-    "https://www.lanacion.com.ar/politica/un-fiscal-federal-denuncio-a-dos-jovenes-libertarios-por-el-video-en-el-que-se-llevan-a-un-hombre-nid04122026/"
+    "https://www.perfil.com/politica/pablo-quirno-nego-sus-dichos-sobre-las-elecciones-en-brasil-nunca-dije-que-fueron-poco-transparentes.-az7D05b0Kftj",
+    "https://tn.com.ar/politica/2026/12/03/la-procuracion-dictamino-que-la-corte-suprema-no-es-competente-para-intervenir-en-la-causa-por-la-reeleccion-de-osvaldo-jaldo/",
+    "https://www.perfil.com/politica/alberto-fernandez-y-patricia-bullrich-enfrentados-por-un-juicio-aSRD69h3TeTO",
+    "https://www.infobae.com/politica/2026/12/04/funcionarios-y-tecnicos-de-quince-jurisdicciones-ensayaron-como-combatir-un-ciberataque-contra-un-gobierno-provincial/",
+    "https://www.infobae.com/politica/2026/12/04/nos-hemos-sentido-bienvenidos-el-agradecimiento-del-papa-leon-xiv-tras-su-paso-por-argentina/",
+    "https://www.infobae.com/politica/2026/12/05/el-gobierno-en-modo-electoral-milei-arranca-la-campana-karina-se-muestra-con-macri-y-la-gira-de-bullrich/"
   ],
   "used_img_hashes": [
-    "d162c558816155b06ef4b3d8e7c0b46f",
-    "fa4469774d8d3a050c4d8dfdab857b31",
-    "91cae453430bb2e3c0079d814d802bdf",
-    "770adb90c624db857f6eca60035aa363",
-    "1aa018bab403210d5a5b489c115b5fbc",
-    "6c5bbbf0b89d4d21520b271e69db8d5d",
-    "30effcb68582e36d2b8ab8d2781d676c",
-    "5defc45e37143e5e1db60fd2b82aebac",
-    "c0d8bd006b4057c65207c64106eed5b7",
-    "86bee767499850cb7b48345a5c1e83be",
-    "a05870a37143ed9aac86a381d6f141cf",
     "69591450fc84d733b8bb06ffa819ed26",
-    "c0d8bd006b4057c65207c64106eed5b7",
-    "3c4b8a96157692898d4339078611c765",
-    "770adb90c624db857f6eca60035aa363",
-    "5defc45e37143e5e1db60fd2b82aebac",
+    "35aacd76620b2e07b944319e6dab7b9a",
     "30effcb68582e36d2b8ab8d2781d676c",
-    "a05870a37143ed9aac86a381d6f141cf",
+    "bd726bcc55b04d38f06505bdf942b94c",
+    "51885e41a2ead1a2e07530a2bd1dab9a",
+    "013a711621be9dc506bc3fab0a89cc47",
+    "1d29a9eedf36991e5c81757bbfefef9e",
+    "770adb90c624db857f6eca60035aa363",
     "6c5bbbf0b89d4d21520b271e69db8d5d",
+    "460b189b0e465f54a3ae90ea3f1988a1",
+    "1aa018bab403210d5a5b489c115b5fbc",
+    "3c4b8a96157692898d4339078611c765",
+    "ef5579d5cdca9be30574865a981c7149",
+    "c21ba15c6d10f0272237c5d39d27d2e0",
+    "5690b1a6dfd14f348e40011c288dd4b1",
+    "f368528c9304d7f8527c2a650d7d96ed",
+    "d162c558816155b06ef4b3d8e7c0b46f",
+    "4107f2c78872e5e3b307462bc313b6b8",
     "91cae453430bb2e3c0079d814d802bdf",
+    "a31dbf3f4f61fb4f422b131d6181ac57",
+    "a73158ada21898bdf44972e546191e44",
     "d6fb95cf53cf3686f94c54cbf3a4ba00",
-    "69591450fc84d733b8bb06ffa819ed26"
+    "5defc45e37143e5e1db60fd2b82aebac",
+    "c0d8bd006b4057c65207c64106eed5b7",
+    "18d88f82c2f1345b3f349042beb76085",
+    "4107f2c78872e5e3b307462bc313b6b8",
+    "a2057ade4b0335999cc861b355d7c0cb",
+    "a625688d765f3b327a012e4b2423ba05",
+    "dd3529eed1b677543ddd77441597b5e8",
+    "f368528c9304d7f8527c2a650d7d96ed",
+    "a31dbf3f4f61fb4f422b131d6181ac57",
+    "5690b1a6dfd14f348e40011c288dd4b1",
+    "18d88f82c2f1345b3f349042beb76085",
+    "bd726bcc55b04d38f06505bdf942b94c",
+    "ef5579d5cdca9be30574865a981c7149",
+    "460b189b0e465f54a3ae90ea3f1988a1",
+    "c21ba15c6d10f0272237c5d39d27d2e0",
+    "1d29a9eedf36991e5c81757bbfefef9e",
+    "013a711621be9dc506bc3fab0a89cc47",
+    "7bf1796122d34417f69ecc96845ac6f1"
   ],
   "published_titles": [
-    "Kicillof envi\u00f3 110 pliegos judiciales y prepara otros 140",
-    "Kicillof envi\u00f3 110 pliegos judiciales al Senado bonaerense y planea mandar otros 140 en los pr\u00f3ximos d\u00edas",
-    "Macri invita a Bullrich a su documental en medio de tensiones",
-    "Mauricio Macri invit\u00f3 a Patricia Bullrich al estreno de su documental",
-    "Santa Cruz aprob\u00f3 un nuevo C\u00f3digo Electoral para 2027",
-    "Santa Cruz aprob\u00f3 su nuevo C\u00f3digo Electoral y defini\u00f3 las reglas para las elecciones de 2027: cu\u00e1les son los principales cambios",
-    "El intendente adicto a la coca\u00edna conserv\u00f3 su cargo",
-    "El intendente que cont\u00f3 que es adicto a la coca\u00edna enfrent\u00f3 un proceso de destituci\u00f3n y logr\u00f3 conservar su cargo",
-    "Coalici\u00f3n C\u00edvica alert\u00f3 que Suizo Argentina gan\u00f3 m\u00e1s licitaciones",
-    "Causa ANDIS: advierten que la Suizo Argentina sigui\u00f3 ganando licitaciones tras el estallido del esc\u00e1ndalo",
     "Piden allanar otra mansi\u00f3n ligada a autoridades de la AFA",
     "Pidieron allanar una segunda mansi\u00f3n de Pilar que aparece ligada a las autoridades de la AFA",
     "Carlos Curci deja los medios p\u00fablicos tras 16 meses de gesti\u00f3n",
@@ -1676,6 +1689,16 @@
     "Avelluto: Macri se siente padre fundador del Gobierno de Milei",
     "Pablo Avelluto: \u201cMacri se siente padre fundador del Gobierno actual\u201d",
     "Fiscal Villate denuncia a dos j\u00f3venes libertarios por video",
-    "Un fiscal federal denunci\u00f3 a dos j\u00f3venes libertarios por el video en el que se llevan a un hombre encapuchado"
+    "Un fiscal federal denunci\u00f3 a dos j\u00f3venes libertarios por el video en el que se llevan a un hombre encapuchado",
+    "La Corte Suprema tratar\u00e1 la causa por la reelecci\u00f3n de Jaldo",
+    "La Corte Suprema tratar\u00e1 la causa por la reelecci\u00f3n de Osvaldo Jaldo pese al dictamen de la Procuraci\u00f3n",
+    "Bullrich y Fern\u00e1ndez se pelean en redes por el juicio de las vacunas",
+    "Alberto Fern\u00e1ndez y Patricia Bullrich enfrentados por un juicio",
+    "Quince jurisdicciones simularon combatir un ciberataque",
+    "Funcionarios y t\u00e9cnicos de quince jurisdicciones ensayaron c\u00f3mo combatir un ciberataque contra un gobierno provincial",
+    "Le\u00f3n XIV agradeci\u00f3 a la Iglesia argentina por la visita de noviembre",
+    "\u201cNos hemos sentido bienvenidos\u201d: el agradecimiento del papa Le\u00f3n XIV tras su paso por Argentina",
+    "Milei, Karina y Bullrich en modo campa\u00f1a electoral",
+    "El Gobierno en modo electoral: Milei arranca la campa\u00f1a, Karina se muestra con Macri y la gira de Bullrich"
   ]
 }
