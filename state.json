@@ -57,22 +57,6 @@
   "x_last_tweet_url": "https://datapolitica.com/4651~el-gobierno-y-el-pj-pelean-por-la-magistratura",
   "run_log": [
     {
-      "fecha": "2026-11-15 18:01",
-      "publicadas": 1,
-      "cinta": true,
-      "estado": "PROBLEMA",
-      "detalle": [
-        "Titulo malo: Argentina espera un fallo clave sobre Malvinas con tres plan",
-        "Titulo malo: Marcelo Colombo pide a Milei enfocarse en la situaci\u00f3n socia",
-        "Titulo malo: Elisa Carri\u00f3 advierte: Bullrich busca el poder para s\u00ed misma",
-        "Titulo malo: PRO no avalar\u00e1 cambios de \u00faltimo momento en la reforma elect"
-      ],
-      "titulos": [
-        "Elisa Carri\u00f3 dice que Patricia Bullrich busca el poder",
-        "C\u00f3mo vari\u00f3 la cantidad de cat\u00f3licos en las \u00faltimas dos d\u00e9cadas"
-      ]
-    },
-    {
       "fecha": "2026-11-15 23:01",
       "publicadas": 5,
       "cinta": true,
@@ -1426,6 +1410,27 @@
         "El Mercosur respald\u00f3 la soberan\u00eda argentina sobre Malvinas",
         "El Senado designar\u00eda m\u00e1s de 200 jueces antes de fin de a\u00f1o"
       ]
+    },
+    {
+      "fecha": "2026-12-06 14:01",
+      "publicadas": 4,
+      "cinta": true,
+      "estado": "PROBLEMA",
+      "detalle": [
+        "Titulo malo: La rotaci\u00f3n de una banca en la Magistratura desat\u00f3 una nueva",
+        "Control (copia una frase de la nota original ('el canciller mauro vieira cuesti): Brasil advierte que el Mercosur puede rompers",
+        "Titulo malo: PJ: el peronismo sigue el poroteo en Diputados y prepara una",
+        "Control (tiene el numero 19 que no esta en ninguna fuente): Muri\u00f3 Roberto Salvarezza, exministro de Cienc",
+        "Titulo malo: El Gobierno recibi\u00f3 a organizaciones que defienden a represo",
+        "Titulo malo: Encuesta: n\u00fameros negativos para el Gobierno de Milei en dos"
+      ],
+      "titulos": [
+        "El Gobierno ve mejoras financieras, pero teme conflictos internos",
+        "M\u00e1ximo Kirchner inst\u00f3 al peronismo a definir qu\u00e9 va a hacer",
+        "Cinco gobernadores van solos en 2027 y dejan a Milei sin aliados",
+        "Milei encabez\u00f3 el Congreso de la Juventud libertaria en Rosario",
+        "Milei acumula conflictos mientras espera resultados econ\u00f3micos"
+      ]
     }
   ],
   "borradas_a_mano": [
@@ -1437,66 +1442,69 @@
     "ftp": "no (error_perm)"
   },
   "orden1_ids": [
-    5508,
-    5509
+    5511,
+    5512,
+    5513,
+    5514
   ],
-  "cinta_id": 5510,
+  "cinta_id": 5515,
   "published_links": [
-    "https://www.infobae.com/politica/2026/12/04/nos-hemos-sentido-bienvenidos-el-agradecimiento-del-papa-leon-xiv-tras-su-paso-por-argentina/",
-    "https://www.lanacion.com.ar/politica/el-senado-otorgo-su-maxima-distincion-al-periodista-jose-claudio-escribano-nid02122026/",
-    "https://www.clarin.com/politica/pelea-santilli-pareja-provincia-libertarios-buscan-condicionar-candidatura-jefe-gabinete_0_CeYlmAvO5z.html",
+    "https://www.ambito.com/politica/bandera-blanca-la-tension-regional-respaldo-del-mercosur-la-soberania-argentina-las-islas-malvinas-n6352781",
     "https://www.perfil.com/politica/pablo-quirno-nego-sus-dichos-sobre-las-elecciones-en-brasil-nunca-dije-que-fueron-poco-transparentes.-az7D05b0Kftj",
+    "https://www.clarin.com/politica/pelea-santilli-pareja-provincia-libertarios-buscan-condicionar-candidatura-jefe-gabinete_0_CeYlmAvO5z.html",
     "https://www.lanacion.com.ar/politica/un-fiscal-federal-denuncio-a-dos-jovenes-libertarios-por-el-video-en-el-que-se-llevan-a-un-hombre-nid04122026/",
     "https://www.infobae.com/politica/2026/12/03/marchas-y-contramarchas-del-gobierno-en-la-relacion-con-brasil-de-cara-a-la-cumbre-del-mercosur/",
-    "https://www.infobae.com/politica/2026/12/04/funcionarios-y-tecnicos-de-quince-jurisdicciones-ensayaron-como-combatir-un-ciberataque-contra-un-gobierno-provincial/",
-    "https://www.perfil.com/politica/alberto-fernandez-y-patricia-bullrich-enfrentados-por-un-juicio-aSRD69h3TeTO",
-    "https://www.infobae.com/politica/2026/12/05/el-gobierno-en-modo-electoral-milei-arranca-la-campana-karina-se-muestra-con-macri-y-la-gira-de-bullrich/",
     "https://www.ambito.com/politica/el-gobierno-reenvio-su-proyecto-competitividad-financiera-que-propone-plazos-fijos-y-el-mercado-valores-n6352980",
-    "https://www.ambito.com/politica/bandera-blanca-la-tension-regional-respaldo-del-mercosur-la-soberania-argentina-las-islas-malvinas-n6352781",
-    "https://www.infobae.com/politica/2026/12/04/el-senado-sesionaria-hasta-el-28-de-diciembre-para-cerrar-el-ano-con-mas-de-200-designaciones-judiciales/"
+    "https://www.infobae.com/politica/2026/12/04/el-senado-sesionaria-hasta-el-28-de-diciembre-para-cerrar-el-ano-con-mas-de-200-designaciones-judiciales/",
+    "https://www.infobae.com/politica/2026/12/06/el-gobierno-se-esperanza-con-un-vuelco-en-las-expectativas-pero-se-avecina-una-guerra-interna-en-los-proximos-meses/",
+    "https://www.clarin.com/politica/maximo-kirchner-hablo-balcon-cristina-calento-interna-hora-peronismo-diga-va-hacer_0_DGetabmQoP.html",
+    "https://www.lanacion.com.ar/politica/ninguno-de-los-cinco-gobernadores-que-desdoblaron-su-eleccion-cerro-aun-una-alianza-con-la-libertad-nid05122026/",
+    "https://tn.com.ar/politica/2026/12/05/milei-anticipa-la-campana-2027-con-un-acto-para-resaltar-el-triunfo-de-karina-en-la-interna-y-condicionar-a-los-gobernadores/",
+    "https://www.infobae.com/politica/2026/12/06/a-la-espera-de-resultados-economicos-milei-se-refugia-en-el-conflicto/"
   ],
   "used_img_hashes": [
-    "f368528c9304d7f8527c2a650d7d96ed",
+    "dbe322ddb411a5003f354d06744c224e",
+    "70506ab9e66e384fc41d42064cb273f5",
     "b3966d81a96f7bfdb429cfa6f1909d92",
-    "c0ebef3fed25a583a2d148f9d99f7327",
-    "086b77b1e1802f7b8c4728fcf101de9e",
-    "a625688d765f3b327a012e4b2423ba05",
-    "a33b7c3ccd6c9150f37b6133179c6418",
-    "316e47b02975f69a1f322401e93616f3",
     "c0d8bd006b4057c65207c64106eed5b7",
-    "a31dbf3f4f61fb4f422b131d6181ac57",
-    "6e6424996875608910d228a84c029f69",
-    "35aacd76620b2e07b944319e6dab7b9a",
-    "30effcb68582e36d2b8ab8d2781d676c",
-    "cd11166534c79561d552e0ba92c6ab94",
-    "503f9e18e1df0930fe7c19a8e69af2a8",
-    "89152a3e86722a25db153dafe5766726",
-    "b3966d81a96f7bfdb429cfa6f1909d92",
+    "a5988a0bdc1f664380fb4c3cfbbcb897",
+    "37d63c59632b55e62deb77e0529bc61a",
+    "316e47b02975f69a1f322401e93616f3",
+    "b715eac71637f8c40819a46dd40fdaa7",
+    "f33cf03d8fefcb61b601c74735e85863",
     "8442a3c137a5071e3c14b346baac5c7e",
-    "c0ebef3fed25a583a2d148f9d99f7327",
-    "6e6424996875608910d228a84c029f69",
+    "252fbc319a2a326e79fd8afcd0bfa975",
     "086b77b1e1802f7b8c4728fcf101de9e",
-    "dd3529eed1b677543ddd77441597b5e8",
-    "a33b7c3ccd6c9150f37b6133179c6418",
-    "a625688d765f3b327a012e4b2423ba05",
-    "30effcb68582e36d2b8ab8d2781d676c",
-    "cd11166534c79561d552e0ba92c6ab94",
+    "6e6424996875608910d228a84c029f69",
+    "498b9efa18a22dbcee67c24ceb42f96d",
     "f368528c9304d7f8527c2a650d7d96ed",
+    "65e72232ed68c92db9744ac560ac00d4",
+    "a33b7c3ccd6c9150f37b6133179c6418",
+    "75d592dbe97f25bfd9a85ffa9df276e3",
+    "9e99a047875ff682657d00413a76626b",
+    "350b33bb581f07903435ff293edde65e",
+    "a41578a680adcb134ed57736af03f8d4",
     "a31dbf3f4f61fb4f422b131d6181ac57",
-    "e293f6d211b3c32328576560ac13d994",
-    "503f9e18e1df0930fe7c19a8e69af2a8"
+    "503f9e18e1df0930fe7c19a8e69af2a8",
+    "35aacd76620b2e07b944319e6dab7b9a",
+    "350b33bb581f07903435ff293edde65e",
+    "252fbc319a2a326e79fd8afcd0bfa975",
+    "dbe322ddb411a5003f354d06744c224e",
+    "65e72232ed68c92db9744ac560ac00d4",
+    "37d63c59632b55e62deb77e0529bc61a",
+    "a41578a680adcb134ed57736af03f8d4",
+    "b502af1f9a84320b168b2b260eb36ee2",
+    "b715eac71637f8c40819a46dd40fdaa7",
+    "498b9efa18a22dbcee67c24ceb42f96d",
+    "101b87e984400e03104f059b616fe7be",
+    "cdc24c27f08420e00dbadba91080de33",
+    "a3142714fdfb68e640e155a00b0b7370",
+    "9e99a047875ff682657d00413a76626b",
+    "a5988a0bdc1f664380fb4c3cfbbcb897",
+    "ffd730e324b0c7a667ad752ff8b9bdb2",
+    "70506ab9e66e384fc41d42064cb273f5"
   ],
   "published_titles": [
-    "Imputaron a un dirigente de izquierda por mensajes antisemitas",
-    "Imputaron a un dirigente de izquierda por mensajes antisemitas contra un comerciante en Rosario",
-    "Argentina busca captar inversiones en Washington y Abu Dhabi",
-    "Entre Washington y Abu Dhabi: las oportunidades de la Argentina para captar inversiones y los desaf\u00edos de consolidar sus alianzas",
-    "El Gobierno logr\u00f3 media sanci\u00f3n del Presupuesto y la reforma electoral",
-    "El Gobierno debi\u00f3 ordenar la pol\u00edtica para los mercados y la inquietante duda que plant\u00f3 Patricia Bullrich",
-    "Encuesta de Opinaia muestra tres leves mejoras para Milei",
-    "La nueva encuesta que le mandaron a Javier Milei con tres mejoras (leves)",
-    "LLA sell\u00f3 en La Pampa un frente con la UCR, el MID y partidos locales",
-    "La Libertad Avanza se ali\u00f3 con la UCR, el MID y partidos provinciales para armar un frente electoral en La Pampa",
     "El peronismo de Chubut no logra unificar a sus candidatos a gobernador",
     "El peronismo de Chubut negocia una lista de unidad, pero no logra acercar las posiciones de sus tres aspirantes a gobernador",
     "Sturzenegger celebr\u00f3 la aprobaci\u00f3n del acuerdo Mercosur-EFTA",
@@ -1686,6 +1694,16 @@
     "El Mercosur respald\u00f3 la soberan\u00eda argentina sobre Malvinas",
     "Bandera blanca a la tensi\u00f3n regional: respaldo del Mercosur a la soberan\u00eda argentina por las islas Malvinas",
     "El Senado designar\u00eda m\u00e1s de 200 jueces antes de fin de a\u00f1o",
-    "El Senado sesionar\u00eda hasta el 28 de diciembre para cerrar el a\u00f1o con m\u00e1s de 200 designaciones judiciales"
+    "El Senado sesionar\u00eda hasta el 28 de diciembre para cerrar el a\u00f1o con m\u00e1s de 200 designaciones judiciales",
+    "El Gobierno ve mejoras financieras, pero teme conflictos internos",
+    "El Gobierno se esperanza con un vuelco en las expectativas, pero se avecina una \u201cguerra\u201d interna en los pr\u00f3ximos meses",
+    "M\u00e1ximo Kirchner inst\u00f3 al peronismo a definir qu\u00e9 va a hacer",
+    "M\u00e1ximo Kirchner habl\u00f3 bajo el balc\u00f3n de Cristina y calent\u00f3 la interna: \"Es hora de que el peronismo diga qu\u00e9 va a hacer\"",
+    "Cinco gobernadores van solos en 2027 y dejan a Milei sin aliados",
+    "Ninguno de los cinco gobernadores que desdoblaron su elecci\u00f3n cerr\u00f3 a\u00fan una alianza con La Libertad Avanza",
+    "Milei encabez\u00f3 el Congreso de la Juventud libertaria en Rosario",
+    "Javier Milei encabez\u00f3 el Congreso de la Juventud de LLA en Rosario: \u201cVamos a ganar en primera vuelta y enterrar el pasado decadente\u201d",
+    "Milei acumula conflictos mientras espera resultados econ\u00f3micos",
+    "A la espera de resultados econ\u00f3micos, Milei se refugia en el conflicto"
   ]
 }
