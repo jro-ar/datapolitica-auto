@@ -81,6 +81,7 @@ jobs:
       - name: Publicar noticias
         env:
           PYTHONUNBUFFERED: "1"
+          TOPE_USD_DIA: "0.50"
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           DATAPOLITICA_PANEL_PASS: ${{ secrets.DATAPOLITICA_PANEL_PASS }}
         run: python automatizar_datapolitica_FINAL.py
@@ -94,6 +95,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add -f state.json || true
+          git add -f gasto_api.json || true
           if git diff --cached --quiet; then
             echo "Sin cambios de estado"
             exit 0

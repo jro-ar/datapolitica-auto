@@ -16,6 +16,7 @@ import json
 import io
 import xml.etree.ElementTree as ET
 import anthropic
+import tope_gasto  # tope de gasto diario (USD) de la API
 import requests
 from bs4 import BeautifulSoup
 from datetime import datetime, timezone, timedelta

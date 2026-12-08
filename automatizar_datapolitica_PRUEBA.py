@@ -16,6 +16,7 @@ import json
 import io
 import xml.etree.ElementTree as ET
 import anthropic
+import tope_gasto  # tope de gasto diario (USD) de la API
 import requests
 from bs4 import BeautifulSoup
 from datetime import datetime, timezone, timedelta
@@ -31,7 +32,7 @@ PANEL_DEL_URL   = f"{PANEL_BASE}/Function.ashx"
 PANEL_USER = "admin"
 PANEL_PASS = os.environ["DATAPOLITICA_PANEL_PASS"]
 
-CLAUDE_MODEL = "claude-sonnet-4-6"
+CLAUDE_MODEL = "claude-haiku-4-5"
 
 RSS_SOURCES = [
     "https://www.infobae.com/arc/outboundfeeds/rss/category/politica/",
