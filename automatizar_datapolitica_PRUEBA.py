@@ -32,7 +32,7 @@ PANEL_DEL_URL   = f"{PANEL_BASE}/Function.ashx"
 PANEL_USER = "admin"
 PANEL_PASS = os.environ["DATAPOLITICA_PANEL_PASS"]
 
-CLAUDE_MODEL = "claude-haiku-4-5"
+CLAUDE_MODEL = "claude-sonnet-4-6"
 
 RSS_SOURCES = [
     "https://www.infobae.com/arc/outboundfeeds/rss/category/politica/",

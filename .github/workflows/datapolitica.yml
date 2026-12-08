@@ -3,13 +3,13 @@ name: Automatizar datapolitica.com
 
 on:
   # La orden de actualizar llega desde cron-job.org (7, 11, 15 y 20 hs de Argentina).
-  # AHORRO DE CREDITO (1/12/2026, pedido de Jorge): solo se publica a las 11 y a las 20 hs.
-  # Las ordenes de las 7 y las 15 terminan enseguida sin usar la API de Claude.
+  # PRESUPUESTO (8/12/2026, pedido de Jorge: USD 30/mes entre las dos webs): 1 actualizacion
+  # por dia, a las 11 hs AR, con tope de USD 0.60 diarios. Las demas ordenes terminan enseguida.
   # Para publicar fuera de horario: "Run workflow" y marcar "forzar".
   workflow_dispatch:
     inputs:
       forzar:
-        description: 'Publicar aunque no sea horario (11 o 20 hs)'
+        description: 'Publicar aunque no sea horario (11 hs)'
         type: boolean
         default: false
 
@@ -30,10 +30,10 @@ jobs:
         run: |
           H=$(TZ=America/Argentina/Buenos_Aires date +%-H)
           echo "Hora Argentina: $H"
-          if [ "${{ inputs.forzar }}" = "true" ] || [ "$H" = "11" ] || [ "$H" = "12" ] || [ "$H" = "20" ] || [ "$H" = "21" ]; then
+          if [ "${{ inputs.forzar }}" = "true" ] || [ "$H" = "11" ] || [ "$H" = "12" ]; then
             echo "correr=true" >> "$GITHUB_OUTPUT"; echo "Toca publicar"
           else
-            echo "correr=false" >> "$GITHUB_OUTPUT"; echo "No toca publicar (solo 11 y 20 hs): no se usa la API"
+            echo "correr=false" >> "$GITHUB_OUTPUT"; echo "No toca publicar (solo 11 hs): no se usa la API"
           fi
 
   publicar:
@@ -81,7 +81,7 @@ jobs:
       - name: Publicar noticias
         env:
           PYTHONUNBUFFERED: "1"
-          TOPE_USD_DIA: "0.50"
+          TOPE_USD_DIA: "0.60"
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           DATAPOLITICA_PANEL_PASS: ${{ secrets.DATAPOLITICA_PANEL_PASS }}
         run: python automatizar_datapolitica_FINAL.py
