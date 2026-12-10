@@ -57,26 +57,6 @@
   "x_last_tweet_url": "https://datapolitica.com/4651~el-gobierno-y-el-pj-pelean-por-la-magistratura",
   "run_log": [
     {
-      "fecha": "2026-11-16 23:01",
-      "publicadas": 5,
-      "cinta": true,
-      "estado": "OK",
-      "detalle": [
-        "Titulo malo: Kirchner y Massa llevan a Guillermo Michel al Consejo de la ",
-        "Titulo distinto de la noticia original: Ley de Soberan\u00eda llega a Diputados con diferencias en e",
-        "Titulo distinto de la noticia original: Salta desdoblar\u00e1 sus elecciones y votar\u00e1 gobernador el ",
-        "Titulo malo: La Justicia obliga al Ministerio de Salud a actuar en tr\u00e1mit"
-      ],
-      "titulos": [
-        "Milei asistir\u00e1 a una cena contra el antisemitismo con 300 personas",
-        "Milei celebra que Lego abrir\u00e1 su primer local en Argentina",
-        "Un diputado de La Libertad Avanza impulsa eliminar Ingresos Brutos",
-        "Pilar Ram\u00edrez negociar\u00e1 cambios en el Presupuesto 2027 de CABA",
-        "Adorni: el fiscal aval\u00f3 su explicaci\u00f3n de ganancias con bitcoin",
-        "Llaryora baja 26,3% la al\u00edcuota de Ingresos Brutos en C\u00f3rdoba"
-      ]
-    },
-    {
       "fecha": "2026-11-17 10:01",
       "publicadas": 5,
       "cinta": true,
@@ -1433,6 +1413,23 @@
         "Diputados de La Libertad Avanza piden homenaje a v\u00edctimas del ERP",
         "Un empresario, con nuevas pruebas de sobornos a funcionarios de ANDIS"
       ]
+    },
+    {
+      "fecha": "2026-12-10 14:01",
+      "publicadas": 4,
+      "cinta": false,
+      "estado": "PROBLEMA",
+      "detalle": [
+        "La corrida se corto antes de terminar (quedo anotado lo publicado)",
+        "Control (copia una frase de la nota original ('la sala ii de la camara federal ): Sobreseyeron a activistas de Greenpeace que s",
+        "Titulo distinto de la noticia original: Senadores peronistas prometieron defender fondos educat"
+      ],
+      "titulos": [
+        "El embajador de EE.UU. pide frenar productos chinos en Argentina",
+        "Pareja: quien lo critique va contra la decisi\u00f3n de Milei",
+        "Marcelo Orrego hace dominadas en un parque y viraliza su imagen",
+        "Massa se mostrar\u00e1 en un acto con sectores del PJ y la UCR"
+      ]
     }
   ],
   "borradas_a_mano": [
@@ -1444,44 +1441,45 @@
     "ftp": "no (error_perm)"
   },
   "orden1_ids": [
-    5530,
-    5531
+    5532,
+    5533,
+    5534,
+    5535
   ],
   "published_links": [
-    "https://www.clarin.com/politica/vialidad-ano-despues-orden-decomisar-bienes-cristina-corte-define-incluye-maximo-florencia-kirchner_0_flKnrKeIWh.html",
-    "https://www.infobae.com/politica/2026/12/07/el-gobierno-prepara-la-propuesta-formal-para-las-universidades-con-el-objetivo-de-evitar-un-veto-presidencial-y-que-el-conflicto-escale/",
-    "https://www.lanacion.com.ar/politica/un-intendente-radical-llego-a-la-plata-a-pie-para-promocionarse-como-candidato-a-gobernador-nid07122026/",
-    "https://www.perfil.com/politica/pj-poroteo-en-diputados-una-muestra-de-buena-voluntad-y-el-desafio-para-2027-aX3Hv0N1wGwe",
-    "https://tn.com.ar/politica/2026/12/06/provincias-unidas-y-el-pro-acordaron-repartirse-una-banca-del-consejo-de-la-magistratura-y-buscan-cerrar-la-disputa/",
     "https://tn.com.ar/politica/2026/12/07/javier-milei-nego-una-formula-con-karina-en-2027-no-creo-que-mi-hermana-haya-manifestado-esa-vocacion/",
+    "https://www.ambito.com/politica/caso-andis-miguel-angel-calvete-vuelve-declarar-y-debera-explicar-los-pagos-diego-spagnuolo-los-sobornos-y-su-vinculo-la-suizo-argentina-n6353918",
+    "https://www.perfil.com/politica/pj-poroteo-en-diputados-una-muestra-de-buena-voluntad-y-el-desafio-para-2027-aX3Hv0N1wGwe",
+    "https://www.lanacion.com.ar/politica/un-intendente-radical-llego-a-la-plata-a-pie-para-promocionarse-como-candidato-a-gobernador-nid07122026/",
+    "https://tn.com.ar/politica/2026/12/08/tras-la-polemica-por-el-reconocimiento-a-mario-santucho-diputados-de-lla-impulsan-un-homenaje-a-las-victimas-del-erp/",
+    "https://tn.com.ar/politica/2026/12/05/milei-anticipa-la-campana-2027-con-un-acto-para-resaltar-el-triunfo-de-karina-en-la-interna-y-condicionar-a-los-gobernadores/",
     "https://www.perfil.com/politica/aceiteros-cuestiono-a-la-cgt-por-el-paro-de-cuatro-horas-y-exigio-una-huelga-por-tiempo-indeterminado-aZszw3G4OrUv",
     "https://www.clarin.com/politica/milei-bilardista-quiere-gabinete-indulto-francos-pedido-iglesia-salvia_0_eRI4LJCQlB.html",
-    "https://tn.com.ar/politica/2026/12/05/milei-anticipa-la-campana-2027-con-un-acto-para-resaltar-el-triunfo-de-karina-en-la-interna-y-condicionar-a-los-gobernadores/",
-    "https://www.lanacion.com.ar/politica/zancadillas-en-el-peronismo-en-busca-de-la-foto-con-lula-da-silva-en-montevideo-nid07122026/",
-    "https://tn.com.ar/politica/2026/12/08/tras-la-polemica-por-el-reconocimiento-a-mario-santucho-diputados-de-lla-impulsan-un-homenaje-a-las-victimas-del-erp/",
-    "https://www.ambito.com/politica/caso-andis-miguel-angel-calvete-vuelve-declarar-y-debera-explicar-los-pagos-diego-spagnuolo-los-sobornos-y-su-vinculo-la-suizo-argentina-n6353918"
+    "https://tn.com.ar/politica/2026/12/10/el-embajador-estadounidense-volvio-a-respaldar-al-gobierno-y-reclamo-medidas-para-frenar-el-ingreso-de-productos-chinos/",
+    "https://www.infobae.com/politica/2026/12/10/sebastian-pareja-desafio-la-interna-en-lla-aquel-que-este-en-contra-esta-contra-la-decision-del-presidente/",
+    "https://www.perfil.com/politica/reto-viral-en-san-juan-el-gobernador-acepto-el-desafio-de-las-dominadas-aYC2t5K2jFZr",
+    "https://www.infobae.com/politica/2026/12/10/sergio-massa-volvera-a-mostrarse-en-un-acto-en-donde-confluiran-sectores-del-pj-y-la-ucr/"
   ],
   "used_img_hashes": [
     "467db768eaaf6bc2ee3e00f93d8bb0ce",
-    "c10a5cf5de033489dc6a247a61113052",
     "80b843c53dd8b2c4be6136480f71371b",
+    "dfbdd454ebe810f53437e6b6e86ed661",
+    "fbad411afc59d1cbba90519d1e392a94",
     "4fff77e931cb393646b0efe1d875bb60",
+    "7d918713de478b2cb21e09248adc516b",
+    "d162c558816155b06ef4b3d8e7c0b46f",
     "dcd1544545357c50a32767d4aa0d13bc",
-    "80b843c53dd8b2c4be6136480f71371b",
+    "30e6bcccb22898e8c37c9770e37bcf85",
     "c10a5cf5de033489dc6a247a61113052",
-    "467db768eaaf6bc2ee3e00f93d8bb0ce",
-    "4fff77e931cb393646b0efe1d875bb60",
-    "dcd1544545357c50a32767d4aa0d13bc"
+    "842f001fc31c0b9c0bd0f622a07e6049",
+    "fbad411afc59d1cbba90519d1e392a94",
+    "842f001fc31c0b9c0bd0f622a07e6049",
+    "dfbdd454ebe810f53437e6b6e86ed661",
+    "dfd9849051558d18ba01e298dae84934",
+    "30e6bcccb22898e8c37c9770e37bcf85",
+    "fad03f6544204cae7a6cf7cf707b5553"
   ],
   "published_titles": [
-    "Salta desdobla sus elecciones de los comicios nacionales de 2027",
-    "Calendario electoral 2027: cu\u00e1ndo se vota gobernador en Salta",
-    "El oficialismo busca aprobar la Ley Malvinas tras el rev\u00e9s judicial",
-    "Tras el rev\u00e9s ante el Tribunal del Mar, el oficialismo busca acelerar la aprobaci\u00f3n de la Ley Malvinas",
-    "Francos respalda a Milei y minimiza la interna con Bullrich",
-    "Francos volvi\u00f3 a respaldar al Gobierno, dijo que Milei \"va a ganar la elecci\u00f3n sin problema\" y minimiz\u00f3 la interna con Bullrich",
-    "Piden renuncia de Quirno tras fallo del Tribunal del Mar",
-    "Malvinas: piden la renuncia de Pablo Quirno tras el fallo del Tribunal del Mar",
     "La esposa de Toviggino cobra el 2% de entradas de la Selecci\u00f3n",
     "La esposa de Pablo Toviggino recibi\u00f3 un 2% de las entradas de cada partido de local de la Selecci\u00f3n Argentina desde 2023",
     "La CGT confirm\u00f3 una protesta con paro y asambleas antes de fin de a\u00f1o",
@@ -1673,6 +1671,14 @@
     "Diputados de La Libertad Avanza piden homenaje a v\u00edctimas del ERP",
     "Tras la pol\u00e9mica por el reconocimiento a Mario Santucho, diputados de LLA impulsan un homenaje a las v\u00edctimas del ERP",
     "Un empresario, con nuevas pruebas de sobornos a funcionarios de ANDIS",
-    "Causa ANDIS: Miguel \u00c1ngel Calvete vuelve a declarar y deber\u00e1 explicar los pagos a Diego Spagnuolo, los sobornos y su v\u00ednculo con la Suizo Argentina"
+    "Causa ANDIS: Miguel \u00c1ngel Calvete vuelve a declarar y deber\u00e1 explicar los pagos a Diego Spagnuolo, los sobornos y su v\u00ednculo con la Suizo Argentina",
+    "El embajador de EE.UU. pide frenar productos chinos en Argentina",
+    "El embajador estadounidense volvi\u00f3 a respaldar al Gobierno y reclam\u00f3 medidas para frenar el ingreso de productos chinos",
+    "Pareja: quien lo critique va contra la decisi\u00f3n de Milei",
+    "Sebasti\u00e1n Pareja desafi\u00f3 la interna en LLA: \u201cAquel que est\u00e9 en contra, est\u00e1 contra la decisi\u00f3n del Presidente\u201d",
+    "Marcelo Orrego hace dominadas en un parque y viraliza su imagen",
+    "Reto viral en San Juan: el gobernador acept\u00f3 el desaf\u00edo de las dominadas",
+    "Massa se mostrar\u00e1 en un acto con sectores del PJ y la UCR",
+    "Sergio Massa volver\u00e1 a mostrarse en un acto en donde confluir\u00e1n sectores del PJ y la UCR"
   ]
 }
