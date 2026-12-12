@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T07:19Z",
+ "actualizado": "2026-12-12T07:15Z",
  "procesadas": [
   "https://www.clarin.com/politica/acabo-sueno-outsider-2027-ultimas-encuestas-dan-mal-famosos_0_oq8JyTt8SL.html",
   "https://www.clarin.com/politica/alejandro-catterberg-principio-ano-milei-ganaba-primera-vuelta-ahora-iria-balotaje-apretado_0_M3tXfDw8vm.html",
@@ -17,6 +17,7 @@
   "https://www.clarin.com/politica/nueva-encuesta-electoral-midio-formulas-2027-milei-bullrich-vs-kicillof-massa_0_zf92ve9O2q.html",
   "https://www.clarin.com/politica/nueva-encuesta-electoral-polarizacion-light-notable-diferencia-voto-hombres-mujeres_0_jHTqC5h12S.html",
   "https://www.clarin.com/politica/nueva-encuesta-electoral-sorpresa-empate-primera-vuelta-10-puntos-diferencia-balotaje_0_vzolPbfAOh.html",
+  "https://www.clarin.com/politica/nueva-encuesta-electoral-volvieron-medir-outsiders-famosos-presidencial-2027_0_H49lJrpL7p.html",
   "https://www.clarin.com/politica/nueva-encuesta-enfrento-kicillof-milei-bullrich-conurbano-paliza-20-4_0_7t91iiMxGs.html",
   "https://www.clarin.com/politica/nueva-encuesta-enfrento-milei-kicillof-bullrich-pais-ganadores_0_a0OBefTUun.html",
   "https://www.clarin.com/politica/nueva-encuesta-gente-eligio-10-grandes-aciertos-errores-milei-dejo-datos-clave-2027_0_U2eRr7NOoX.html",
@@ -41,6 +42,69 @@
   "https://www.clarin.com/politica/votaria-nueva-encuesta-midio-15-posibles-candidatos-reprobaron_0_EZRECyVMY6.html"
  ],
  "encuestas": [
+  {
+   "consultora": "Zuban Córdoba",
+   "alcance": "Nacional",
+   "fecha_campo": "1 al 5 de diciembre",
+   "casos": "2.000",
+   "metodologia": "Relevamiento online, +/- 2,19% de margen de error",
+   "preguntas": [
+    {
+     "pregunta": "Imagen positiva de dirigentes políticos",
+     "opciones": [
+      {
+       "nombre": "Myriam Bregman",
+       "valor": "45,4%"
+      },
+      {
+       "nombre": "Axel Kicillof",
+       "valor": "45%"
+      },
+      {
+       "nombre": "Patricia Bullrich",
+       "valor": "43,9%"
+      },
+      {
+       "nombre": "Cristina Kirchner",
+       "valor": "40,6%"
+      },
+      {
+       "nombre": "Javier Milei",
+       "valor": "35,2%"
+      },
+      {
+       "nombre": "Victoria Villarruel",
+       "valor": "35,2%"
+      }
+     ]
+    },
+    {
+     "pregunta": "Intención de voto para presidencial 2027",
+     "opciones": [
+      {
+       "nombre": "Victoria Villarruel",
+       "valor": "3,8%"
+      },
+      {
+       "nombre": "Dante Gebel",
+       "valor": "0,1%"
+      },
+      {
+       "nombre": "Daniel Hadad",
+       "valor": "0,1%"
+      },
+      {
+       "nombre": "Jorge Brito",
+       "valor": "0,1%"
+      }
+     ]
+    }
+   ],
+   "publicada": "2026-12-11",
+   "fuente": "Clarín (Eduardo Paladini)",
+   "url": "https://www.clarin.com/politica/nueva-encuesta-electoral-volvieron-medir-outsiders-famosos-presidencial-2027_0_H49lJrpL7p.html",
+   "titulo_fuente": ""
+  },
   {
    "consultora": "Management & Fit",
    "alcance": "Nacional",
