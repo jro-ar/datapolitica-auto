@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T07:15Z",
+ "actualizado": "2026-12-13T05:44Z",
  "procesadas": [
   "https://www.clarin.com/politica/acabo-sueno-outsider-2027-ultimas-encuestas-dan-mal-famosos_0_oq8JyTt8SL.html",
   "https://www.clarin.com/politica/alejandro-catterberg-principio-ano-milei-ganaba-primera-vuelta-ahora-iria-balotaje-apretado_0_M3tXfDw8vm.html",
@@ -38,10 +38,53 @@
   "https://www.clarin.com/politica/nuevas-encuestas-crecen-criticas-economia-salarios-empleo-convirtieron-principal-preocupacion_0_T73546RJWN.html",
   "https://www.clarin.com/politica/nuevas-encuestas-electorales-caba-santa-fe-mendoza-viene-pelea-2027_0_4yQvZBU9zZ.html",
   "https://www.clarin.com/politica/nuevas-encuestas-midieron-puede-impactar-visita-papa-beneficia-perjudica-milei_0_pQ7TtpB4Ng.html",
+  "https://www.clarin.com/politica/nuevas-encuestas-pelea-gobernador-provincias-anti-k-pais_0_lR7H31Tasa.html",
   "https://www.clarin.com/politica/sorpresa-ahora-nueva-encuesta-pone-javier-milei-16-puntos-arriba-balotaje_0_SDuoxqy2mC.html",
   "https://www.clarin.com/politica/votaria-nueva-encuesta-midio-15-posibles-candidatos-reprobaron_0_EZRECyVMY6.html"
  ],
  "encuestas": [
+  {
+   "consultora": "CB Global Data",
+   "alcance": "Córdoba",
+   "fecha_campo": "1 al 6 de diciembre",
+   "casos": "1.253",
+   "metodologia": "+/- 2,8% de margen de error",
+   "preguntas": [
+    {
+     "pregunta": "¿De cuál de los siguientes espacios políticos se siente más cercano?",
+     "opciones": [
+      {
+       "nombre": "La Libertad Avanza",
+       "valor": "28,6%"
+      },
+      {
+       "nombre": "Hacemos Unidos por Córdoba",
+       "valor": "18,6%"
+      },
+      {
+       "nombre": "PRO",
+       "valor": "8,6%"
+      },
+      {
+       "nombre": "Kirchnerismo",
+       "valor": "8,4%"
+      },
+      {
+       "nombre": "UCR",
+       "valor": "5%"
+      },
+      {
+       "nombre": "Izquierda",
+       "valor": "4,3%"
+      }
+     ]
+    }
+   ],
+   "publicada": "2026-12-12",
+   "fuente": "Clarín (Eduardo Paladini)",
+   "url": "https://www.clarin.com/politica/nuevas-encuestas-pelea-gobernador-provincias-anti-k-pais_0_lR7H31Tasa.html",
+   "titulo_fuente": ""
+  },
   {
    "consultora": "Zuban Córdoba",
    "alcance": "Nacional",
