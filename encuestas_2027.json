@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T05:44Z",
+ "actualizado": "2026-12-14T05:19Z",
  "procesadas": [
   "https://www.clarin.com/politica/acabo-sueno-outsider-2027-ultimas-encuestas-dan-mal-famosos_0_oq8JyTt8SL.html",
   "https://www.clarin.com/politica/alejandro-catterberg-principio-ano-milei-ganaba-primera-vuelta-ahora-iria-balotaje-apretado_0_M3tXfDw8vm.html",
@@ -14,6 +14,7 @@
   "https://www.clarin.com/politica/nueva-encuesta-despues-meses-javier-milei-supera-40-medicion-clave_0_fxGMcpUh3P.html",
   "https://www.clarin.com/politica/nueva-encuesta-dio-mal-milei-dato-clave-oposicion_0_MgquvC2QEa.html",
   "https://www.clarin.com/politica/nueva-encuesta-electoral-dato-clave-milei-kicillof-ganaron-bullrich-massa_0_qpYfi0kcE2.html",
+  "https://www.clarin.com/politica/nueva-encuesta-electoral-midieron-primera-vuelta-balotaje-milei-vs-bullrich-vs-massa-vs-kicillof_0_QEnZfwCl7K.html",
   "https://www.clarin.com/politica/nueva-encuesta-electoral-midio-formulas-2027-milei-bullrich-vs-kicillof-massa_0_zf92ve9O2q.html",
   "https://www.clarin.com/politica/nueva-encuesta-electoral-polarizacion-light-notable-diferencia-voto-hombres-mujeres_0_jHTqC5h12S.html",
   "https://www.clarin.com/politica/nueva-encuesta-electoral-sorpresa-empate-primera-vuelta-10-puntos-diferencia-balotaje_0_vzolPbfAOh.html",
@@ -43,6 +44,61 @@
   "https://www.clarin.com/politica/votaria-nueva-encuesta-midio-15-posibles-candidatos-reprobaron_0_EZRECyVMY6.html"
  ],
  "encuestas": [
+  {
+   "consultora": "Explanans",
+   "alcance": "Nacional",
+   "fecha_campo": "3 al 10 de diciembre",
+   "casos": "7.936",
+   "metodologia": "+/- 1,1% de margen de error",
+   "preguntas": [
+    {
+     "pregunta": "Si las elecciones presidenciales fueran hoy (escenario con menos candidatos)",
+     "opciones": [
+      {
+       "nombre": "Javier Milei",
+       "valor": "41,2%"
+      },
+      {
+       "nombre": "Axel Kicillof",
+       "valor": "31%"
+      },
+      {
+       "nombre": "Bregman",
+       "valor": "10,3%"
+      },
+      {
+       "nombre": "Otro candidato",
+       "valor": "8,2%"
+      },
+      {
+       "nombre": "Votaría en blanco",
+       "valor": "3,6%"
+      },
+      {
+       "nombre": "No sé",
+       "valor": "3,2%"
+      }
+     ]
+    },
+    {
+     "pregunta": "Nota de gestión del gobierno de Milei",
+     "opciones": [
+      {
+       "nombre": "Nota promedio",
+       "valor": "4,5"
+      },
+      {
+       "nombre": "Pone nota 1 (rechaza totalmente)",
+       "valor": "47%"
+      }
+     ]
+    }
+   ],
+   "publicada": "2026-12-13",
+   "fuente": "Clarín (Eduardo Paladini)",
+   "url": "https://www.clarin.com/politica/nueva-encuesta-electoral-midieron-primera-vuelta-balotaje-milei-vs-bullrich-vs-massa-vs-kicillof_0_QEnZfwCl7K.html",
+   "titulo_fuente": ""
+  },
   {
    "consultora": "CB Global Data",
    "alcance": "Córdoba",
