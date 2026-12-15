@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T05:19Z",
+ "actualizado": "2026-12-15T11:42Z",
  "procesadas": [
   "https://www.clarin.com/politica/acabo-sueno-outsider-2027-ultimas-encuestas-dan-mal-famosos_0_oq8JyTt8SL.html",
   "https://www.clarin.com/politica/alejandro-catterberg-principio-ano-milei-ganaba-primera-vuelta-ahora-iria-balotaje-apretado_0_M3tXfDw8vm.html",
@@ -17,6 +17,7 @@
   "https://www.clarin.com/politica/nueva-encuesta-electoral-midieron-primera-vuelta-balotaje-milei-vs-bullrich-vs-massa-vs-kicillof_0_QEnZfwCl7K.html",
   "https://www.clarin.com/politica/nueva-encuesta-electoral-midio-formulas-2027-milei-bullrich-vs-kicillof-massa_0_zf92ve9O2q.html",
   "https://www.clarin.com/politica/nueva-encuesta-electoral-polarizacion-light-notable-diferencia-voto-hombres-mujeres_0_jHTqC5h12S.html",
+  "https://www.clarin.com/politica/nueva-encuesta-electoral-pronosticos-distintos-triunfos-pj-milei-empate-balotaje_0_KLiyeLnG1x.html",
   "https://www.clarin.com/politica/nueva-encuesta-electoral-sorpresa-empate-primera-vuelta-10-puntos-diferencia-balotaje_0_vzolPbfAOh.html",
   "https://www.clarin.com/politica/nueva-encuesta-electoral-volvieron-medir-outsiders-famosos-presidencial-2027_0_H49lJrpL7p.html",
   "https://www.clarin.com/politica/nueva-encuesta-enfrento-kicillof-milei-bullrich-conurbano-paliza-20-4_0_7t91iiMxGs.html",
@@ -44,6 +45,98 @@
   "https://www.clarin.com/politica/votaria-nueva-encuesta-midio-15-posibles-candidatos-reprobaron_0_EZRECyVMY6.html"
  ],
  "encuestas": [
+  {
+   "consultora": "Proyección",
+   "alcance": "Nacional",
+   "fecha_campo": "1 al 9 de diciembre",
+   "casos": "1.210",
+   "metodologia": "+/- 2,82% de margen de error",
+   "preguntas": [
+    {
+     "pregunta": "Si hoy hubiera elecciones nacionales, ¿A qué espacio votaría?",
+     "opciones": [
+      {
+       "nombre": "Fuerza Patria",
+       "valor": "37,8%"
+      },
+      {
+       "nombre": "La Libertad Avanza",
+       "valor": "30,1%"
+      },
+      {
+       "nombre": "PRO",
+       "valor": "7,7%"
+      },
+      {
+       "nombre": "Frente de Izquierda",
+       "valor": "4,4%"
+      },
+      {
+       "nombre": "Provincias Unidas",
+       "valor": "2,2%"
+      },
+      {
+       "nombre": "En blanco/Impugnado",
+       "valor": "17,8%"
+      }
+     ]
+    },
+    {
+     "pregunta": "¿A qué candidato votaría?",
+     "opciones": [
+      {
+       "nombre": "Javier Milei",
+       "valor": "35,5%"
+      },
+      {
+       "nombre": "Axel Kicillof",
+       "valor": "31,5%"
+      },
+      {
+       "nombre": "Myriam Bregman",
+       "valor": "7,4%"
+      },
+      {
+       "nombre": "Maximiliano Pullaro",
+       "valor": "4,9%"
+      },
+      {
+       "nombre": "En blanco/Impugnado",
+       "valor": "10,3%"
+      },
+      {
+       "nombre": "No lo sé",
+       "valor": "10,4%"
+      }
+     ]
+    },
+    {
+     "pregunta": "Balotaje: Javier Milei vs Axel Kicillof",
+     "opciones": [
+      {
+       "nombre": "Axel Kicillof",
+       "valor": "41,5%"
+      },
+      {
+       "nombre": "Javier Milei",
+       "valor": "41,3%"
+      },
+      {
+       "nombre": "En blanco/Impugnado",
+       "valor": "10,5%"
+      },
+      {
+       "nombre": "No lo sé",
+       "valor": "6,7%"
+      }
+     ]
+    }
+   ],
+   "publicada": "2026-12-15",
+   "fuente": "Clarín (Eduardo Paladini)",
+   "url": "https://www.clarin.com/politica/nueva-encuesta-electoral-pronosticos-distintos-triunfos-pj-milei-empate-balotaje_0_KLiyeLnG1x.html",
+   "titulo_fuente": ""
+  },
   {
    "consultora": "Explanans",
    "alcance": "Nacional",
