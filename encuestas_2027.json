@@ -1,9 +1,10 @@
 {
- "actualizado": "2026-12-15T11:42Z",
+ "actualizado": "2026-12-17T19:20Z",
  "procesadas": [
   "https://www.clarin.com/politica/acabo-sueno-outsider-2027-ultimas-encuestas-dan-mal-famosos_0_oq8JyTt8SL.html",
   "https://www.clarin.com/politica/alejandro-catterberg-principio-ano-milei-ganaba-primera-vuelta-ahora-iria-balotaje-apretado_0_M3tXfDw8vm.html",
   "https://www.clarin.com/politica/alerta-gobierno-hicieron-encuesta-votantes-libertarios-milei-quedo-cuarto_0_KKgOtDH0tA.html",
+  "https://www.clarin.com/politica/buena-noticia-milei-encuestas-repunto-ranking-presidentes-region_0_RW92KZWGHz.html",
   "https://www.clarin.com/politica/congreso-nido-ratas-hicieron-encuesta-visita-papa-gano-frase-polemica_0_heNgEmrdHA.html",
   "https://www.clarin.com/politica/dice-ultima-encuesta-llego-milei-hizo-consultor-anticipo-triunfo-2023_0_DTtICcH71Z.html",
   "https://www.clarin.com/politica/encuesta-llego-cristina-sacudio-interna-pj-kicillof-massa-vs-milei-balotaje_0_myy9iqEAr9.html",
@@ -45,6 +46,48 @@
   "https://www.clarin.com/politica/votaria-nueva-encuesta-midio-15-posibles-candidatos-reprobaron_0_EZRECyVMY6.html"
  ],
  "encuestas": [
+  {
+   "consultora": "CB Global Data",
+   "alcance": "América Latina (18 países)",
+   "fecha_campo": "4 al 10 de diciembre",
+   "casos": "1.921 a 3.954 por país",
+   "metodologia": "Margen de error +/- 1,6% a 2,2%",
+   "preguntas": [
+    {
+     "pregunta": "Imagen positiva de presidentes latinoamericanos - Ranking general",
+     "opciones": [
+      {
+       "nombre": "Nayib Bukele (El Salvador)",
+       "valor": "71,3%"
+      },
+      {
+       "nombre": "Claudia Sheinbaum (México)",
+       "valor": "70,2%"
+      },
+      {
+       "nombre": "Luis Abinader (República Dominicana)",
+       "valor": "51,5%"
+      },
+      {
+       "nombre": "Javier Milei (Argentina)",
+       "valor": "40,7%"
+      },
+      {
+       "nombre": "José Antonio Kast (Chile)",
+       "valor": "31,6%"
+      },
+      {
+       "nombre": "Bernardo Arévalo (Guatemala)",
+       "valor": "32,7%"
+      }
+     ]
+    }
+   ],
+   "publicada": "2026-12-17",
+   "fuente": "Clarín (Eduardo Paladini)",
+   "url": "https://www.clarin.com/politica/buena-noticia-milei-encuestas-repunto-ranking-presidentes-region_0_RW92KZWGHz.html",
+   "titulo_fuente": ""
+  },
   {
    "consultora": "Proyección",
    "alcance": "Nacional",
