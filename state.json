@@ -57,25 +57,6 @@
   "x_last_tweet_url": "https://datapolitica.com/4651~el-gobierno-y-el-pj-pelean-por-la-magistratura",
   "run_log": [
     {
-      "fecha": "2026-11-18 18:01",
-      "publicadas": 5,
-      "cinta": true,
-      "estado": "OK",
-      "detalle": [
-        "Candado (dice 'accidente' y la noticia original no): El Gobierno se abstuvo en la ONU en un voto sobre ",
-        "Titulo malo: Rodr\u00edguez Larreta: un video de IA para integrar CABA al conu",
-        "Titulo distinto de la noticia original: Milei critic\u00f3 la justicia social y proclam\u00f3 una era lib"
-      ],
-      "titulos": [
-        "El Gobierno culpa a C\u00f3rdoba y Santa Fe por una sesi\u00f3n ca\u00edda",
-        "M\u00e1ximo Kirchner y Ziliotto se reunieron en La Pampa",
-        "Cristina Kirchner suma $3 millones m\u00e1s por mes a su pensi\u00f3n",
-        "El due\u00f1o de Rasti minimiz\u00f3 la apertura de una tienda Lego en Argentina",
-        "Argentina tomar\u00e1 la presidencia del organismo antidrogas de la OEA",
-        "Caputo: combatir el capital es una estupidez"
-      ]
-    },
-    {
       "fecha": "2026-11-18 23:01",
       "publicadas": 5,
       "cinta": true,
@@ -1440,6 +1421,24 @@
         "El Gobierno negocia en Diputados la suspensi\u00f3n de las PASO",
         "El PRO admite que los votos para suspender las PASO no sobran"
       ]
+    },
+    {
+      "fecha": "2026-12-17 14:01",
+      "publicadas": 3,
+      "cinta": false,
+      "estado": "PROBLEMA",
+      "detalle": [
+        "La corrida se corto antes de terminar (quedo anotado lo publicado)",
+        "Control (copia una frase de la nota original ('el presidente participara del am): Milei cierra su gira con un discurso y un rec",
+        "Titulo malo: Tras la suspensi\u00f3n de las PASO, el peronismo tantea las prim",
+        "Titulo malo: Leiva rompi\u00f3 una bandera brit\u00e1nica en Diputados y apunt\u00f3 con",
+        "Control (copia una frase de la nota original ('las reglas del sistema politico ): Diputados aprob\u00f3 una reforma electoral que el"
+      ],
+      "titulos": [
+        "El Senado vota el Presupuesto 2027, la Hojarasca y el S\u00faper RIGI",
+        "Duhalde y Storani exploran una alianza peronista-radical para 2027",
+        "LLA bloque\u00f3 en Diputados una investigaci\u00f3n sobre el PAMI Santa Cruz"
+      ]
     }
   ],
   "borradas_a_mano": [
@@ -1451,38 +1450,44 @@
     "ftp": "no (error_perm)"
   },
   "orden1_ids": [
-    5556,
-    5557
+    5558,
+    5559,
+    5560
   ],
   "published_links": [
-    "https://tn.com.ar/politica/2026/12/11/el-gobierno-prepara-un-decreto-estrategico-de-defensa-y-condiciona-su-publicacion-a-la-sancion-de-la-ley-malvinas/",
-    "https://tn.com.ar/politica/2026/12/12/karina-milei-no-viajara-al-g20-en-miami-y-encabezara-la-mesa-politica-en-la-casa-rosada-para-ordenar-la-estrategia-legislativa/",
-    "https://tn.com.ar/politica/2026/12/05/milei-anticipa-la-campana-2027-con-un-acto-para-resaltar-el-triunfo-de-karina-en-la-interna-y-condicionar-a-los-gobernadores/",
+    "https://tn.com.ar/politica/2026/12/16/el-pro-confia-en-que-el-gobierno-conseguira-los-votos-para-suspender-las-paso-pero-advierte-no-es-un-numero-holgado/",
     "https://tn.com.ar/politica/2026/12/14/los-peritos-de-la-corte-suprema-determinaron-que-la-mansion-de-pilar-atribuida-a-toviggino-tiene-un-valor-de-us88-millones/",
+    "https://tn.com.ar/politica/2026/12/05/milei-anticipa-la-campana-2027-con-un-acto-para-resaltar-el-triunfo-de-karina-en-la-interna-y-condicionar-a-los-gobernadores/",
+    "https://tn.com.ar/politica/2026/12/15/el-embajador-de-eeuu-anticipo-que-habra-novedades-en-la-reunion-entre-luis-caputo-y-bessent/",
     "https://www.infobae.com/politica/2026/12/14/video-el-gobernador-de-chubut-llamo-a-diego-santilli-en-pleno-acto-para-pedirle-acelerar-el-rigi/",
     "https://www.clarin.com/politica/ate-anuncio-paro-general-lunes-21-cuestiona-cese-tareas-cgt-necesitamos-paro-verdad_0_crYCiX3FOl.html",
-    "https://tn.com.ar/politica/2026/12/15/el-embajador-de-eeuu-anticipo-que-habra-novedades-en-la-reunion-entre-luis-caputo-y-bessent/",
-    "https://tn.com.ar/politica/2026/12/12/los-riesgos-de-la-estrategia-electoral-del-gobierno-el-frente-anti-milei-que-arma-massa-y-el-calculo-de-bullrich-para-2027/",
-    "https://www.infobae.com/politica/2026/12/11/la-uba-elegira-hoy-al-nuevo-rector-emiliano-yacobitti-llega-como-el-principal-candidato/",
     "https://www.infobae.com/politica/2026/12/14/super-rigi-cuales-son-los-cambios-que-hara-el-senado-para-forzar-su-regreso-a-diputados/",
-    "https://tn.com.ar/politica/2026/12/16/el-gobierno-enfrentara-una-sesion-maratonica-en-diputados-y-negocia-hasta-ultimo-momento-para-aprobar-tres-proyectos-clave/",
-    "https://tn.com.ar/politica/2026/12/16/el-pro-confia-en-que-el-gobierno-conseguira-los-votos-para-suspender-las-paso-pero-advierte-no-es-un-numero-holgado/"
+    "https://tn.com.ar/politica/2026/12/12/karina-milei-no-viajara-al-g20-en-miami-y-encabezara-la-mesa-politica-en-la-casa-rosada-para-ordenar-la-estrategia-legislativa/",
+    "https://www.infobae.com/politica/2026/12/11/la-uba-elegira-hoy-al-nuevo-rector-emiliano-yacobitti-llega-como-el-principal-candidato/",
+    "https://www.perfil.com/politica/el-senado-vota-presupuesto-2027-ley-hojarasca-y-super-rigi-con-cambios-ae0Wa9A40s6d",
+    "https://www.infobae.com/politica/2026/12/17/eduardo-duhalde-se-reunio-con-el-dirigente-radical-federico-storani-para-analizar-el-futuro-de-la-provincia-de-buenos-aires/",
+    "https://www.perfil.com/politica/las-sospechas-de-corrupcion-en-el-pami-santa-cruz-entraron-al-congreso-y-abren-un-nuevo-frente-para-el-gobierno-ascUG4A2x92v"
   ],
   "used_img_hashes": [
-    "597dd6bcaf9c4b4fd9cc363154dab613",
+    "2d88c27e075ec60120b71caeb61a78ca",
     "365aff1b06e8215b485d5675451fbb2c",
+    "6389896b2ecd6105894ee180dffb5f32",
+    "fb6778af6c93b71dcc33395e21e1b4aa",
+    "1699ed16a1aebcccfa9a7ed8a694ad20",
+    "597dd6bcaf9c4b4fd9cc363154dab613",
+    "1db793a91fc1dbd752f7bbd47e869233",
     "38f5ee0c20c16145bb706b03c5ba44c5",
-    "365aff1b06e8215b485d5675451fbb2c",
-    "597dd6bcaf9c4b4fd9cc363154dab613",
-    "38f5ee0c20c16145bb706b03c5ba44c5"
+    "6f3a5f78c9683ce368a5ec7242f358c1",
+    "7bb63674d2cd15bf7843b2538a5c86bd",
+    "fb6778af6c93b71dcc33395e21e1b4aa",
+    "6389896b2ecd6105894ee180dffb5f32",
+    "fa1fed2c9fc92dba7aa9c31c69d67692",
+    "6f3a5f78c9683ce368a5ec7242f358c1",
+    "7bb63674d2cd15bf7843b2538a5c86bd",
+    "2d88c27e075ec60120b71caeb61a78ca",
+    "1db793a91fc1dbd752f7bbd47e869233"
   ],
   "published_titles": [
-    "Con el Gabinete como invitado, Javier Milei presenta su nuevo libro",
-    "Con el Gabinete como invitado, Javier Milei presenta su nuevo libro",
-    "Milei us\u00f3 la estabilidad econ\u00f3mica como mensaje electoral",
-    "Milei destac\u00f3 que la estabilidad econ\u00f3mica atrae inversiones y lanz\u00f3 un mensaje en clave electoral: \"Se acab\u00f3 el 'combatiendo al capital'\"",
-    "Cristina Kirchner no logr\u00f3 flexibilizar su prisi\u00f3n domiciliaria",
-    "Cristina Kirchner pidi\u00f3 flexibilizar su prisi\u00f3n domiciliaria, pero la Justicia mantuvo las restricciones",
     "Santilli: Kicillof prefiere indultar a Cristina antes que gobernar",
     "Diego Santilli acus\u00f3 a Axel Kicillof de estar m\u00e1s preocupado por indultar a Cristina Kirchner que en gobernar la provincia de Buenos Aires",
     "Argentina Sub-17 gole\u00f3 a M\u00e9xico y clasific\u00f3 a octavos del Mundial",
@@ -1676,6 +1681,12 @@
     "El Gobierno negocia en Diputados la suspensi\u00f3n de las PASO",
     "El Gobierno enfrentar\u00e1 una sesi\u00f3n marat\u00f3nica en Diputados y negociar\u00e1 hasta \u00faltimo momento para aprobar la suspensi\u00f3n de las PASO y la Ley Malvinas",
     "El PRO admite que los votos para suspender las PASO no sobran",
-    "El PRO conf\u00eda en que el Gobierno conseguir\u00e1 los votos para suspender las PASO, pero advierte: \"No es un n\u00famero holgado\""
+    "El PRO conf\u00eda en que el Gobierno conseguir\u00e1 los votos para suspender las PASO, pero advierte: \"No es un n\u00famero holgado\"",
+    "El Senado vota el Presupuesto 2027, la Hojarasca y el S\u00faper RIGI",
+    "El Senado vota Presupuesto 2027, Ley Hojarasca y S\u00faper RIGI",
+    "Duhalde y Storani exploran una alianza peronista-radical para 2027",
+    "Eduardo Duhalde se reuni\u00f3 con el dirigente radical Federico Storani para analizar el futuro de la provincia de Buenos Aires",
+    "LLA bloque\u00f3 en Diputados una investigaci\u00f3n sobre el PAMI Santa Cruz",
+    "Las sospechas de corrupci\u00f3n en el PAMI Santa Cruz entraron al Congreso y abren un nuevo frente para el Gobierno"
   ]
 }
