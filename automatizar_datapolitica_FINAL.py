@@ -33,6 +33,9 @@ PANEL_USER = "admin"
 PANEL_PASS = os.environ["DATAPOLITICA_PANEL_PASS"]
 
 CLAUDE_MODEL = "claude-sonnet-4-6"
+# v31 (18/12, pedido de Jorge): Sonnet ESCRIBE las notas; Haiku (mas barato) hace las revisiones
+# de titulos (fidelidad, calidad, largo). Asi rinde mas el tope diario de gasto.
+MODELO_REVISION = "claude-haiku-4-5"
 
 RSS_SOURCES = [
     "https://www.infobae.com/arc/outboundfeeds/rss/category/politica/",
@@ -1463,7 +1466,7 @@ def titulo_sin_nombre(client, titulo: str, copete: str) -> str:
     """Reescribe el titulo SIN nombre propio al comienzo (usa el cargo o el tema). Si algo falla, devuelve ''."""
     try:
         resp = client.messages.create(
-            model=CLAUDE_MODEL,
+            model=MODELO_REVISION,
             max_tokens=150,
             messages=[{"role": "user", "content": (
                 "Reescribi este titulo de una noticia politica argentina para que NO empiece con el nombre de ninguna persona: "
@@ -1956,7 +1959,7 @@ REGLAS ESTRICTAS:
         if ultima not in STOP_WORDS:
             break
         fix_resp = client.messages.create(
-            model=CLAUDE_MODEL,
+            model=MODELO_REVISION,
             max_tokens=200,
             messages=[{"role": "user", "content": (
                 f"El titulo '{tit}' esta cortado (termina en '{ultima}'). "
@@ -2023,7 +2026,7 @@ def verificar_fidelidad(client, titulo: str, copete: str, art: dict):
     for intento in range(3):
         try:
             resp = client.messages.create(
-                model=CLAUDE_MODEL,
+                model=MODELO_REVISION,
                 max_tokens=900,
                 messages=[{"role": "user", "content": pedido}]
             )
@@ -2143,7 +2146,7 @@ def control_calidad_titulo(client, titulo: str, copete: str, fuente: str = "") -
         motivo = _titulo_pasa_reglas_basicas(t)
         try:
             resp = client.messages.create(
-                model=CLAUDE_MODEL,
+                model=MODELO_REVISION,
                 max_tokens=300,
                 messages=[{"role": "user", "content": (
                     "Sos el corrector final de titulos de DATAPOLITICA (sitio de politica argentina). "
@@ -2208,7 +2211,7 @@ Responde SOLO con JSON valido, sin markdown: {{"titulo": "...", "copete": "..."}
 titulo actual ({len(data['titulo'])} caracteres; limite {MAX_TITULO - 5}): {data['titulo']}
 copete actual ({len(data['copete'])} caracteres; limite {MAX_COPETE}): {data['copete']}"""
     resp = client.messages.create(
-        model=CLAUDE_MODEL,
+        model=MODELO_REVISION,
         max_tokens=500,
         messages=[{"role": "user", "content": prompt}]
     )
