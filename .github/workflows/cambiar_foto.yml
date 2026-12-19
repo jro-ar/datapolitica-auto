@@ -1,0 +1,34 @@
+name: Cambiar foto de una nota (sin IA)
+
+on:
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: 'ver (solo muestra la foto) o aplicar (la sube)'
+        default: 'ver'
+      id:
+        description: 'Numero de la nota'
+      nombre:
+        description: 'Nombre y apellido de la persona'
+
+jobs:
+  foto:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install anthropic requests beautifulsoup4 Pillow numpy "opencv-python-headless<5"
+      - name: Cambiar foto
+        env:
+          DATAPOLITICA_PANEL_PASS: ${{ secrets.DATAPOLITICA_PANEL_PASS }}
+          ARCHIVO_GASTO: /tmp/gasto_no_se_usa.json
+        run: python cambiar_foto.py "${{ inputs.modo }}" "${{ inputs.id }}" "${{ inputs.nombre }}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: foto_nueva
+          path: foto_nueva.jpg
+          if-no-files-found: ignore

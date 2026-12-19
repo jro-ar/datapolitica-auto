@@ -1032,6 +1032,31 @@ def _evaluar_encuadre(caras, w, h) -> bool:
     return True
 
 
+def encuadre_salida_ok(out: bytes, caja=None) -> bool:
+    """v33: mide la cara en la foto FINAL (1200x675). Mal si la cara es muy grande o toca un borde.
+    `caja` = donde quedo la cara de la foto original despues del recorte (sirve aunque en la foto
+    final la cara quede tan cortada que el detector ya no la encuentre)."""
+    try:
+        from PIL import Image
+        img = Image.open(io.BytesIO(out)).convert("RGB")
+        W, H = img.size
+        caras = _caras(img)
+        if caja is not None:
+            caras = list(caras) + [tuple(caja)]
+        if not caras:
+            return True
+        x, y, cw, ch = max(caras, key=lambda c: c[2] * c[3])
+        if ch > H * 0.40 or cw > W * 0.30:
+            return False          # primer plano exagerado
+        if y < H * 0.04 or y + ch > H * 0.90:
+            return False          # frente o menton pegados/cortados por el borde
+        if x < W * 0.15 or x + cw > W * 0.85:
+            return False          # en la portada se recortan los costados: la cara quedaria cortada
+        return True
+    except Exception:
+        return True
+
+
 def _crop_to_16_9(data: bytes) -> bytes:
     """Recorta a 16:9 (1200x675) centrando las CARAS de la foto, para que ninguna miniatura
     de la portada (que recorta los costados) deje a la persona cortada o fuera de cuadro.
@@ -1041,6 +1066,7 @@ def _crop_to_16_9(data: bytes) -> bytes:
         img = Image.open(io.BytesIO(data)).convert("RGB")
         w, h = img.size
         R = 16 / 9
+        caja_final = None
         caras = _caras(img)
         if caras:
             x0 = min(c[0] for c in caras); x1 = max(c[0] + c[2] for c in caras)
@@ -1077,6 +1103,10 @@ def _crop_to_16_9(data: bytes) -> bytes:
                 img = fondo
                 left += pad_l; top += pad_t
             img = img.crop((int(left), int(top), int(left + cw), int(top + ch)))
+            # v33: donde queda la cara mas grande en la foto final (1200x675)
+            _fx, _fy, _fw, _fh = max(caras, key=lambda c: c[2] * c[3])
+            _k = 1200 / cw
+            caja_final = ((_fx + pad_l - left) * _k, (_fy + pad_t - top) * _k, _fw * _k, _fh * _k)
         else:
             cur = w / h
             if cur > R:
@@ -1090,7 +1120,9 @@ def _crop_to_16_9(data: bytes) -> bytes:
         img.save(buf, format="JPEG", quality=85)
         out = buf.getvalue()
         import hashlib
-        _ENCUADRE[hashlib.md5(out).hexdigest()] = _evaluar_encuadre(caras, w, h)
+        # v33: se juzga la foto TAL COMO SE PUBLICA (recortada), no solo la original. El 19/12 paso una foto
+        # de Martin Menem con la cara enorme y el menton cortado porque se media sobre la foto original.
+        _ENCUADRE[hashlib.md5(out).hexdigest()] = _evaluar_encuadre(caras, w, h) and encuadre_salida_ok(out, caja_final)
         return out
     except Exception as e:
         print(f"   Aviso: No se pudo recortar imagen: {e}")
