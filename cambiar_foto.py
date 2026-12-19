@@ -20,6 +20,12 @@ if not foto:
     raise SystemExit("No se encontro una foto bien encuadrada")
 open("foto_nueva.jpg", "wb").write(foto)
 print(f"Foto nueva lista: {len(foto)//1024}KB")
+if modo == "ver":
+    # la foto queda en el registro (base64) para poder revisarla antes de subirla
+    import base64
+    b64 = base64.b64encode(foto).decode()
+    for i in range(0, len(b64), 4000):
+        print("FOTO64 " + b64[i:i + 4000])
 
 s = requests.Session()
 s.headers.update({"User-Agent": "Mozilla/5.0 (compatible; automatizador/1.0)"})
