@@ -1075,10 +1075,13 @@ def _crop_to_16_9(data: bytes) -> bytes:
             cy = (y0 + y1) / 2
             ancho_caras = x1 - x0
             alto_cara = max(c[3] for c in caras)
-            # tamano del recorte: lo mas grande posible, pero que la persona no quede diminuta
-            # y que las caras entren en el 70% central (zona segura de las miniaturas)
+            # tamano del recorte: lo mas grande posible DENTRO de la foto
             cw = min(w, h * R)
-            cw = max(cw, ancho_caras / 0.70)
+            if ancho_caras / 0.70 > cw:
+                # v33: caras muy repartidas (foto grupal, ej. el estrado de Diputados): antes se alejaba
+                # la camara y quedaba una franja borrosa enorme. Ahora se centra en la cara principal.
+                _p = max(caras, key=lambda c: c[2] * c[3])
+                cx, cy = _p[0] + _p[2] / 2, _p[1] + _p[3] / 2
             ch = cw / R
             # v24: la cara ocupa como maximo ~35% del alto del recorte (cabeza entera y hombros);
             # en fotos verticales (retratos) se completan los costados con fondo difuminado
