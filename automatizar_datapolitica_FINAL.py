@@ -1221,7 +1221,14 @@ def _download_image(url: str) -> bytes | None:
     if any(b in url for b in _URL_BLACKLIST):
         return None
     try:
-        resp = requests.get(url, headers=HEADERS, timeout=15, stream=True)
+        # v33: Wikimedia exige que el robot se identifique; si no, devuelve una pagina de error
+        _hdr = ({"User-Agent": "datapolitica-bot/1.0 (https://datapolitica.com)"}
+                if "wikimedia.org" in url or "wikipedia.org" in url else HEADERS)
+        for _i in range(3):
+            resp = requests.get(url, headers=_hdr, timeout=15, stream=True)
+            if resp.status_code != 429:
+                break
+            time.sleep(3 * (_i + 1))
         content_type = resp.headers.get("content-type", "")
         if "image" not in content_type:
             print(f"   Imagen descartada (content-type={content_type[:40]}): {url[:60]}")
