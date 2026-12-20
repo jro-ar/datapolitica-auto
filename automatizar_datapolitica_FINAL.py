@@ -65,7 +65,7 @@ ORDEN_NOTA  = 1
 ORDEN_CINTA = 5
 
 # Cuantos articulos publicar en Orden 1 por corrida
-N_ORDEN1 = 5   # v23: la portada muestra 5 notas de Orden 1 (+ Editorial manual + Cinta); con 6 la primera quedaba afuera
+N_ORDEN1 = int(os.environ.get("N_NOTAS") or 5)   # v34: se puede pedir menos a mano. v23: la portada muestra 5 notas de Orden 1 (+ Editorial manual + Cinta); con 6 la primera quedaba afuera
 
 # v28: noticias con mas de estas horas de publicadas NO se usan (evita notas viejas como nuevas)
 MAX_EDAD_HORAS = 36

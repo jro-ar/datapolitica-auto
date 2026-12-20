@@ -12,6 +12,9 @@ on:
         description: 'Publicar aunque no sea horario (11 hs)'
         type: boolean
         default: false
+      cantidad:
+        description: 'Cuantas notas nuevas publicar (5 = portada completa)'
+        default: '5'
 
 
 concurrency:
@@ -81,7 +84,9 @@ jobs:
       - name: Publicar noticias
         env:
           PYTHONUNBUFFERED: "1"
-          TOPE_USD_DIA: "0.60"
+          # v34 (19/12, Jorge: "la web debe actualizarse siempre"): tope 1.00 para completar la portada
+          TOPE_USD_DIA: "1.00"
+          N_NOTAS: ${{ inputs.cantidad || '5' }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           DATAPOLITICA_PANEL_PASS: ${{ secrets.DATAPOLITICA_PANEL_PASS }}
         run: python automatizar_datapolitica_FINAL.py
