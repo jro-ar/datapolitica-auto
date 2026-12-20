@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T19:20Z",
+ "actualizado": "2026-12-20T18:50Z",
  "procesadas": [
   "https://www.clarin.com/politica/acabo-sueno-outsider-2027-ultimas-encuestas-dan-mal-famosos_0_oq8JyTt8SL.html",
   "https://www.clarin.com/politica/alejandro-catterberg-principio-ano-milei-ganaba-primera-vuelta-ahora-iria-balotaje-apretado_0_M3tXfDw8vm.html",
@@ -26,6 +26,7 @@
   "https://www.clarin.com/politica/nueva-encuesta-gente-eligio-10-grandes-aciertos-errores-milei-dejo-datos-clave-2027_0_U2eRr7NOoX.html",
   "https://www.clarin.com/politica/nueva-encuesta-incluyo-patricia-bullrich-presidencial-mal-escenario-bien_0_a7WO868fV9.html",
   "https://www.clarin.com/politica/nueva-encuesta-javier-milei-repunto-sigue-relegado-ranking-presidentes_0_i3SN3KuvO2.html",
+  "https://www.clarin.com/politica/nueva-encuesta-llego-gobierno-mejores-numeros-karina-pronostico-optimista-2027_0_jLmwGkVbzj.html",
   "https://www.clarin.com/politica/nueva-encuesta-mandaron-javier-milei-mejoras-leves_0_yh19FPO4cF.html",
   "https://www.clarin.com/politica/nueva-encuesta-metio-fondo-patricia-bullrich-votos-representa-gobierno-milei_0_wneoSybPD1.html",
   "https://www.clarin.com/politica/nueva-encuesta-midieron-candidatos-outsiders-delincuente-famoso_0_8rTSbXfVXz.html",
@@ -46,6 +47,40 @@
   "https://www.clarin.com/politica/votaria-nueva-encuesta-midio-15-posibles-candidatos-reprobaron_0_EZRECyVMY6.html"
  ],
  "encuestas": [
+  {
+   "consultora": "Isasi - Burdman",
+   "alcance": "Nacional",
+   "fecha_campo": "11 al 17 de este mes",
+   "casos": "1.100",
+   "metodologia": "+/- 2,95% de margen de error",
+   "preguntas": [
+    {
+     "pregunta": "Intención de voto por espacio político",
+     "opciones": [
+      {
+       "nombre": "La Libertad Avanza",
+       "valor": "38,7%"
+      },
+      {
+       "nombre": "Peronismo",
+       "valor": "19,7%"
+      },
+      {
+       "nombre": "Kirchnerismo",
+       "valor": "10,4%"
+      },
+      {
+       "nombre": "Indecisos",
+       "valor": "20,6%"
+      }
+     ]
+    }
+   ],
+   "publicada": "2026-12-20",
+   "fuente": "Clarín (Eduardo Paladini)",
+   "url": "https://www.clarin.com/politica/nueva-encuesta-llego-gobierno-mejores-numeros-karina-pronostico-optimista-2027_0_jLmwGkVbzj.html",
+   "titulo_fuente": ""
+  },
   {
    "consultora": "CB Global Data",
    "alcance": "América Latina (18 países)",
