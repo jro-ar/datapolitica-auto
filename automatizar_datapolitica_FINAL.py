@@ -2515,6 +2515,15 @@ def main():
 
     client = _cliente_seguro()
 
+    # v36: si no queda credito del dia para armar las notas, no se toca nada de la portada
+    # (el 21/12 una corrida forzada borro la Cinta y despues no pudo publicar por el tope).
+    _queda = tope_gasto.TOPE_USD_DIA - tope_gasto.gasto_de_hoy()
+    _hace_falta = min(0.40, 0.12 * (N_ORDEN1 + 1))
+    if not DRY_RUN and _queda < _hace_falta:
+        print(f"\n>> Queda poco credito hoy (USD {_queda:.2f}, hacen falta ~{_hace_falta:.2f}). "
+              "No se borra ni se publica nada; sigue en la proxima corrida.")
+        return
+
     # v22: en modo prueba, autocontrol del detector de fotos con marca de medios
     if DRY_RUN:
         try:
