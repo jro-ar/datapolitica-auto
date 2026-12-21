@@ -57,25 +57,6 @@
   "x_last_tweet_url": "https://datapolitica.com/4651~el-gobierno-y-el-pj-pelean-por-la-magistratura",
   "run_log": [
     {
-      "fecha": "2026-11-19 23:01",
-      "publicadas": 5,
-      "cinta": true,
-      "estado": "OK",
-      "detalle": [
-        "Titulo malo: Villarruel le da al PJ m\u00e1s poder en el Consejo de la Magistr",
-        "Titulo malo: Sin consenso para un paro, la CGT llamar\u00e1 a un cese de activ",
-        "Titulo malo: Bill Gates recorre la Argentina en modo turista: Ushuaia, pe"
-      ],
-      "titulos": [
-        "Tras reclamos de la Iglesia, el Senado debatir\u00e1 la ley de ludopat\u00eda",
-        "Mart\u00edn Menem debe resolver la disputa del PRO por una banca",
-        "La Corte Suprema obliga al Estado a publicar datos educativos",
-        "El embajador brit\u00e1nico admiti\u00f3 tensiones por el petr\u00f3leo en Malvinas",
-        "La CGT moviliza por la crisis en las obras sociales sindicales",
-        "Tucum\u00e1n entreg\u00f3 al Gobierno una carta hist\u00f3rica sobre Malvinas"
-      ]
-    },
-    {
       "fecha": "2026-11-20 10:01",
       "publicadas": 5,
       "cinta": true,
@@ -1432,6 +1413,28 @@
         "Sacaron la tobillera a Cristina Kirchner pese a fallo de la Corte",
         "Intendentes ir\u00e1n a la Corte Suprema por subsidios al transporte"
       ]
+    },
+    {
+      "fecha": "2026-12-21 14:01",
+      "publicadas": 5,
+      "cinta": true,
+      "estado": "OK",
+      "detalle": [
+        "Titulo malo: El Gobierno enfrenta una semana de definiciones en el Congre",
+        "Titulo malo: El Gobierno design\u00f3 nuevas autoridades en la Fuerza A\u00e9rea, l",
+        "Titulo malo: Juan Pablo Baylac muri\u00f3 un d\u00eda despu\u00e9s de cumplirse 25 a\u00f1os ",
+        "Control (copia una frase de la nota original ('la cgt reclamo una mesa de dialo): La CGT reclam\u00f3 una mesa de di\u00e1logo con el Gob",
+        "Sin foto de Victoria Tolosa Paz: Tolosa Paz confirm\u00f3 su candidatura a gobernadora b",
+        "Titulo malo: La UTEP prev\u00e9 cortes sorpresivos en accesos a Buenos Aires d"
+      ],
+      "titulos": [
+        "Empez\u00f3 el paro de la CGT: horarios y servicios en CABA",
+        "El Gobierno reestructur\u00f3 la Anmat y le cambi\u00f3 el nombre",
+        "El paro de la CGT paraliza los interurbanos de C\u00f3rdoba 4 horas",
+        "El Gobierno promulg\u00f3 la Ley de ludopat\u00eda",
+        "CGT para solo cuatro horas y sus propios gremios la cuestionan",
+        "Referentes de La Libertad Avanza esperan el gui\u00f1o de Karina Milei"
+      ]
     }
   ],
   "borradas_a_mano": [
@@ -1444,48 +1447,65 @@
     "ftp": "no (error_perm)"
   },
   "orden1_ids": [
-    5573,
-    5574
+    5576,
+    5577,
+    5578,
+    5579,
+    5580
   ],
-  "cinta_id": 5575,
+  "cinta_id": 5581,
   "published_links": [
-    "https://www.lanacion.com.ar/politica/el-gobierno-convoco-a-ate-a-una-audiencia-el-lunes-para-garantizar-servicios-minimos-en-los-nid18122026/",
-    "https://tn.com.ar/politica/2026/12/18/misiones-se-sumo-a-las-provincias-que-desdoblan-las-elecciones-y-votara-gobernador-intendentes-y-legisladores-el-4-de-abril/",
-    "https://www.ambito.com/politica/la-embajada-britanica-protesto-la-bandera-rota-diputados-y-martin-menem-le-respondio-un-reclamo-malvinas-n6357658",
-    "https://www.infobae.com/politica/2026/12/20/la-nueva-normalidad-de-cfk-los-dos-candidatos-para-reemplazar-a-kicillof-y-las-definiciones-en-el-interior/",
+    "https://www.lanacion.com.ar/politica/intendentes-iran-a-la-corte-suprema-contra-el-gobierno-nacional-por-los-subsidios-al-transporte-nid20122026/",
     "https://www.perfil.com/politica/las-sospechas-de-corrupcion-en-el-pami-santa-cruz-entraron-al-congreso-y-abren-un-nuevo-frente-para-el-gobierno-ascUG4A2x92v",
     "https://www.ambito.com/politica/la-corte-interamericana-condeno-la-argentina-violar-garantias-judiciales-una-causa-contra-dos-abogados-n6357252",
-    "https://www.perfil.com/politica/el-gobierno-busca-cerrar-el-ano-legislativo-con-la-aprobacion-de-leyes-clave-pese-a-las-persistentes-descoordinaciones-internas-aeIHw7o4dXeR",
-    "https://www.infobae.com/politica/2026/12/11/la-uba-elegira-hoy-al-nuevo-rector-emiliano-yacobitti-llega-como-el-principal-candidato/",
-    "https://tn.com.ar/politica/2026/12/14/los-peritos-de-la-corte-suprema-determinaron-que-la-mansion-de-pilar-atribuida-a-toviggino-tiene-un-valor-de-us88-millones/",
+    "https://www.lanacion.com.ar/politica/el-gobierno-convoco-a-ate-a-una-audiencia-el-lunes-para-garantizar-servicios-minimos-en-los-nid18122026/",
     "https://tn.com.ar/politica/2026/12/20/milei-prepara-su-primera-alianza-electoral-para-2027-y-preve-un-acuerdo-con-ignacio-torres-en-chubut/",
-    "https://www.clarin.com/politica/crece-polemica-tobillera-cristina-kirchner-corte-ratificado-usarla_0_odWun9yuVS.html",
-    "https://www.lanacion.com.ar/politica/intendentes-iran-a-la-corte-suprema-contra-el-gobierno-nacional-por-los-subsidios-al-transporte-nid20122026/"
+    "https://www.perfil.com/politica/el-gobierno-busca-cerrar-el-ano-legislativo-con-la-aprobacion-de-leyes-clave-pese-a-las-persistentes-descoordinaciones-internas-aeIHw7o4dXeR",
+    "https://tn.com.ar/politica/2026/12/20/paro-de-la-cgt-como-funcionaran-los-colectivos-el-subte-y-la-recoleccion-de-basura-en-la-ciudad-de-buenos-aires/",
+    "https://www.lanacion.com.ar/politica/el-gobierno-reestructuro-la-anmat-le-cambio-el-nombre-y-tendra-nuevas-funciones-a-su-cargo-nid21122026/",
+    "https://www.perfil.com/cordoba/interurbanos-aoita-adhiere-al-paro-de-la-cgt-y-el-servicio-estara-resentido-por-4-horas-a2DpR9L3V1AP",
+    "https://www.perfil.com/politica/el-gobierno-nacional-promulgo-la-ley-de-ludopatia-y-comenzara-a-regir-a-partir-del-martes-22-de-diciembre-aZzxW2H61gbW",
+    "https://www.infobae.com/politica/2026/12/21/paro-de-la-cgt-a-que-hora-comienza-y-que-servicios-se-veran-afectados/",
+    "https://www.lanacion.com.ar/politica/los-candidatos-libertarios-entre-la-disciplina-partidaria-y-el-deseo-de-jugar-en-las-elecciones-nid20122026/"
   ],
   "used_img_hashes": [
-    "ed6e596d271aebdbfaa097a266cc24c1",
-    "a03fee26c8a1c234fa744c55e4644228",
+    "92e525e5a72ff7cceec410f8700c5f78",
+    "093383ad9c5d0bedd27b9505d074a6f9",
+    "e659b7605220667a96e8b0042db909bf",
     "3e7cbc2bcea0bc080e82e79276cc0fd1",
-    "9b2466886f3987de7443ef86824d71c7",
     "fd588eac0d77c3b91ddb034868962d3c",
-    "3e7cbc2bcea0bc080e82e79276cc0fd1",
+    "c15f3d0047310c5d018a998e6f62ac4b",
+    "d5695bada5033b036fce4571fcf7afc8",
+    "9900abaa95d137d51f443ac7cf258f6a",
+    "9b2466886f3987de7443ef86824d71c7",
+    "f45ba72f940efa5ab857b53b4ff0a908",
     "5e09b6ba9069bb096d661d731a219c85",
+    "a03fee26c8a1c234fa744c55e4644228",
+    "3128061e17b9c1003fe736c5674c60ed",
+    "b488b9684aa366b8b6175b2f29c2aa4c",
+    "f2a52cc487bb651435a27c72105a219d",
+    "20c1d2f84ffd2cc0d79c71169a6b4503",
+    "9161fb264ba5cad03615d95acf8e6b33",
+    "77c8a7a2dd215dad3dbeeac5b8804b27",
+    "e603a9d9db55ab05c829aa7ba3d182cf",
     "ed6e596d271aebdbfaa097a266cc24c1",
-    "f2a52cc487bb651435a27c72105a219d"
+    "a34bd3dc9269cdfc85adeb9ee61290d8",
+    "4fd06be3231cb37bd72cf9c26c854bb7",
+    "20c1d2f84ffd2cc0d79c71169a6b4503",
+    "77c8a7a2dd215dad3dbeeac5b8804b27",
+    "4fd06be3231cb37bd72cf9c26c854bb7",
+    "f45ba72f940efa5ab857b53b4ff0a908",
+    "9900abaa95d137d51f443ac7cf258f6a",
+    "093383ad9c5d0bedd27b9505d074a6f9",
+    "9161fb264ba5cad03615d95acf8e6b33",
+    "b488b9684aa366b8b6175b2f29c2aa4c",
+    "92e525e5a72ff7cceec410f8700c5f78",
+    "a34bd3dc9269cdfc85adeb9ee61290d8",
+    "c15f3d0047310c5d018a998e6f62ac4b",
+    "e659b7605220667a96e8b0042db909bf",
+    "e603a9d9db55ab05c829aa7ba3d182cf"
   ],
   "published_titles": [
-    "Mar\u00eda Soledad Calle cobr\u00f3 un 63% m\u00e1s que la empresa anterior en la UOM",
-    "Un informe revela que a la empresa de la vecina de Cristina Kirchner se le permit\u00eda cobrar un 63% m\u00e1s caro que su antecesora en el manejo de la UOM",
-    "Qui\u00e9n es realmente el mejor ministro del gabinete",
-    "El verdadero mejor ministro",
-    "Karina Milei y el PRO se cruzan por la Ciudad de Buenos Aires",
-    "El PRO y La Libertad Avanza tensionan el armado en la Ciudad de Buenos Aires con sugestivos mensajes",
-    "El Gobierno anunci\u00f3 inversi\u00f3n de US$51.000 millones con dudas",
-    "El Gobierno anunci\u00f3 una inversi\u00f3n hist\u00f3rica de US$51.000 millones, pero enfrenta el desaf\u00edo de llegar a 2030",
-    "Kicillof y La C\u00e1mpora pelean por la ley de apuestas online",
-    "La ley de ludopat\u00eda en la provincia de Buenos Aires abre otra disputa entre Kicillof y La C\u00e1mpora",
-    "Bregman choc\u00f3 con diputados libertarios en el debate electoral",
-    "El enojo de Myriam Bregman durante la discusi\u00f3n de la reforma electoral: \u201cCacat\u00faas, callens\u00e9\u201d",
     "El Gobierno habilit\u00f3 al CONICET a cubrir 330 cargos vacantes",
     "El Gobierno habilit\u00f3 al CONICET a cubrir 330 cargos vacantes de investigadores y personal de apoyo",
     "China extendi\u00f3 exenci\u00f3n de visado para Argentina hasta 2028",
@@ -1673,6 +1693,18 @@
     "Sacaron la tobillera a Cristina Kirchner pese a fallo de la Corte",
     "Crece la pol\u00e9mica por la tobillera de Cristina Kirchner: la Corte ya hab\u00eda ratificado que ten\u00eda que usarla",
     "Intendentes ir\u00e1n a la Corte Suprema por subsidios al transporte",
-    "Intendentes ir\u00e1n a la Corte Suprema contra el gobierno nacional por los subsidios al transporte"
+    "Intendentes ir\u00e1n a la Corte Suprema contra el gobierno nacional por los subsidios al transporte",
+    "Empez\u00f3 el paro de la CGT: horarios y servicios en CABA",
+    "Empez\u00f3 el paro de la CGT: hasta qu\u00e9 hora rige la medida y c\u00f3mo funcionan los colectivos, subtes y recolecci\u00f3n de basura en CABA",
+    "El Gobierno reestructur\u00f3 la Anmat y le cambi\u00f3 el nombre",
+    "El Gobierno reestructur\u00f3 la Anmat: le cambi\u00f3 el nombre y tendr\u00e1 nuevas funciones a cargo",
+    "El paro de la CGT paraliza los interurbanos de C\u00f3rdoba 4 horas",
+    "Interurbanos: AOITA adhiere al paro de la CGT y el servicio est\u00e1 resentido por 4 horas",
+    "El Gobierno promulg\u00f3 la Ley de ludopat\u00eda",
+    "El Gobierno nacional promulg\u00f3 la Ley de ludopat\u00eda y comenzar\u00e1 a regir a partir del martes 22 de diciembre",
+    "CGT para solo cuatro horas y sus propios gremios la cuestionan",
+    "Paro de la CGT: a qu\u00e9 hora comienza y qu\u00e9 servicios se ver\u00e1n afectados",
+    "Referentes de La Libertad Avanza esperan el gui\u00f1o de Karina Milei",
+    "Los candidatos libertarios, entre la disciplina partidaria y el deseo de jugar en las elecciones provinciales"
   ]
 }
