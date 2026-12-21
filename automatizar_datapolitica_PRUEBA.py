@@ -76,7 +76,9 @@ MAX_EDAD_RESERVA_HORAS = 12
 # 4962 = "Patricia Walsh murio a los 74 anos" (7/11), repeticion de la 4912 del 5/11.
 NOTAS_A_BORRAR = [(4962, "walsh"),
                   # 5566 (18/12): mismo tema que la 5564 (Presupuesto bonaerense de Kicillof)
-                  (5566, "bonaerense")]
+                  (5566, "bonaerense"),
+                  # 5578 y 5580 (21/12): repiten el paro de la CGT de la 5576
+                  (5578, "cordoba"), (5580, "cuatro")]
 
 # MODO PRUEBA: con DRY_RUN=1 se arma todo (titulos, fotos, textos) pero NO se borra ni se publica nada,
 # y no se guarda el estado. Sirve para revisar una version nueva antes de que llegue al sitio.
@@ -410,18 +412,29 @@ def es_tema_repetido(titulo: str, titulos_previos: list) -> tuple:
         return False, False
 
 
+_STOP_CORRIDA = {"para", "pero", "como", "tras", "ante", "sobre", "luego", "solo", "todo", "toda", "todos",
+                 "esta", "este", "esto", "estos", "estas", "otra", "otro", "anos", "hace", "dice", "dijo", "sera",
+                 "fue", "ser", "mas", "menos", "hoy", "ayer", "nuevo", "nueva", "gran", "cada", "dias", "semana"}
+
+
 def mismo_tema_en_corrida(titulo: str, titulos_corrida: list) -> bool:
     """v32: dentro de UNA actualizacion, dos notas que comparten 2 o mas palabras clave
     (ej.: 'presupuesto' + 'impositiva') son el mismo tema, aunque el protagonista cambie
     (caso 18/12: 'Kicillof logro el Presupuesto...' y 'Bonaerense aprobo presupuesto...')."""
     def _propios(t):
         # nombres propios: palabras con mayuscula que NO son la primera del titulo
-        return {_normalize(w) for w in re.findall(r"(?<=\s)[A-ZÁÉÍÓÚÑ][\wáéíóúñü]+", t or "")}
-    claves = _palabras_clave(titulo)
+        # (las siglas como "CGT" no cuentan como nombre propio: son el tema)
+        return {_normalize(w) for w in re.findall(r"(?<=\s)[A-ZÁÉÍÓÚÑ][\wáéíóúñü]+", t or "") if not w.isupper()}
+    def _claves_corrida(t):
+        # v35: tambien palabras de 4 letras y siglas ("paro", "CGT"): el 21/12 salieron 3 notas del paro de la CGT
+        base = {w for w in re.findall(r"\w{4,}", _normalize(t or "")) if w not in _STOP_TEMA and w not in _STOP_CORRIDA}
+        return base | {_normalize(w) for w in re.findall(r"\b[A-ZÁÉÍÓÚÑ]{3,}\b", t or "")}
+    _palabras_clave_c = _claves_corrida
+    claves = _claves_corrida(titulo)
     for p in titulos_corrida:
         # una persona o lugar en comun (ej.: 'Sergio Massa', 'Buenos Aires') no alcanza: cuentan
         # las palabras del TEMA, sacando las que en los dos titulos son nombres propios
-        comunes = (claves & _palabras_clave(p or "")) - (_propios(titulo) & _propios(p))
+        comunes = (claves & _palabras_clave_c(p or "")) - (_propios(titulo) & _propios(p))
         if len(comunes) >= 2:
             print(f"  [mismo-tema-corrida] '{titulo[:45]}' ~ '{(p or '')[:45]}' ({', '.join(sorted(comunes))})")
             return True
