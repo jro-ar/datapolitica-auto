@@ -1,0 +1,46 @@
+name: Vigilante de fechas (datapolitica)
+# REGLA FIJA de Jorge (23/12/2026): las notas de datapolitica.com NO pueden mostrar fecha de publicacion,
+# ni al entrar ni en los buscadores. Este control corre todos los dias. Si encuentra una fecha, la corrida
+# falla y GitHub le manda un mail a Jorge. NO desactivar ni cambiar este control.
+on:
+  schedule:
+    - cron: "23 13 * * *"
+  workflow_dispatch:
+jobs:
+  revisar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Revisar que ninguna nota tenga fecha
+        run: |
+          python3 - <<'PY'
+          import re, sys, urllib.request
+          H = {"User-Agent": "Mozilla/5.0 (vigilante-fechas datapolitica)"}
+          def get(u):
+              return urllib.request.urlopen(urllib.request.Request(u, headers=H), timeout=40).read().decode("utf-8", "ignore")
+          problemas = []
+          home = get("https://datapolitica.com/")
+          notas = sorted(set(re.findall(r'href="(/\d+~[^"]+)"', home)))[-6:]
+          notas.append("/3530~la-corte-y-la-ley-de-tierras-el-congreso-como-campo-de-batalla")
+          meses = "enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre"
+          for n in notas:
+              h = get("https://datapolitica.com" + n)
+              if re.search(r"datePublished|dateModified|article:published_time|article:modified_time", h):
+                  problemas.append(f"{n}: le informa la fecha a Google")
+              if re.search(r"(lunes|martes|mi.rcoles|jueves|viernes|s.bado|domingo),\s*\d{1,2} de (%s) de \d{4}" % meses, h, re.I):
+                  problemas.append(f"{n}: muestra la fecha del dia arriba")
+              if re.search(r"\b\d{1,2}/\d{1,2}/20\d\d\b", h):
+                  problemas.append(f"{n}: tiene una fecha dd/mm/aaaa en la pagina")
+          sm = get("https://datapolitica.com/sitemap.aspx")
+          for bloque in re.findall(r"<url>(.*?)</url>", sm, re.S):
+              if re.search(r"/\d+~", bloque) and re.search(r"<lastmod>|<news:publication_date>", bloque):
+                  problemas.append("sitemap.aspx: las notas tienen fecha (lastmod/news)")
+                  break
+          print(f"Notas revisadas: {len(notas)}")
+          if problemas:
+              print("PROBLEMA: aparecieron fechas en las notas (regla fija de Jorge: sin fechas).")
+              for p in problemas:
+                  print(" - " + p)
+              sys.exit(1)
+          print("OK: ninguna nota muestra fecha.")
+          PY
