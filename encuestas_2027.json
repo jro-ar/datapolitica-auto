@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T20:15Z",
+ "actualizado": "2026-12-25T20:09Z",
  "procesadas": [
   "https://www.clarin.com/politica/acabo-sueno-outsider-2027-ultimas-encuestas-dan-mal-famosos_0_oq8JyTt8SL.html",
   "https://www.clarin.com/politica/alejandro-catterberg-principio-ano-milei-ganaba-primera-vuelta-ahora-iria-balotaje-apretado_0_M3tXfDw8vm.html",
@@ -38,6 +38,7 @@
   "https://www.clarin.com/politica/nueva-encuesta-midio-gabinete-milei-mahiques-quedo-ministro-peor-imagen_0_QG02V6ZT7s.html",
   "https://www.clarin.com/politica/nueva-encuesta-pregunto-elecciones-2027-aparecio-grieta-exacta-46-46_0_lFp9lV9HTG.html",
   "https://www.clarin.com/politica/nueva-encuesta-provincia-datos-clave-mujeres-bastante-bien-mal_0_fHyf6YiKaM.html",
+  "https://www.clarin.com/politica/nueva-encuesta-provincia-midio-5-escenarios-gobernador-5-presidente-resultados-sorpresivos_0_OskeNP5NO6.html",
   "https://www.clarin.com/politica/nueva-encuesta-provincia-milei-vs-kicillof-pelea-gobernador-2027_0_9440JlPPzu.html",
   "https://www.clarin.com/politica/nueva-encuesta-sorpresa-datos-cristina-kirchner-mauricio-macri-victoria-villarruel_0_mShPWoaJKk.html",
   "https://www.clarin.com/politica/nuevas-encuestas-crecen-criticas-economia-salarios-empleo-convirtieron-principal-preocupacion_0_T73546RJWN.html",
@@ -48,6 +49,61 @@
   "https://www.clarin.com/politica/votaria-nueva-encuesta-midio-15-posibles-candidatos-reprobaron_0_EZRECyVMY6.html"
  ],
  "encuestas": [
+  {
+   "consultora": "Zuban Córdoba",
+   "alcance": "Provincia de Buenos Aires",
+   "fecha_campo": "7 al 10 de diciembre",
+   "casos": "1.300",
+   "metodologia": "Relevamiento online, +/- 2,72% de margen de error",
+   "preguntas": [
+    {
+     "pregunta": "Aprobación de gestión",
+     "opciones": [
+      {
+       "nombre": "Axel Kicillof",
+       "valor": "50%"
+      },
+      {
+       "nombre": "Javier Milei",
+       "valor": "40,8%"
+      }
+     ]
+    },
+    {
+     "pregunta": "Intención de voto para gobernador por espacio (Escenario 1)",
+     "opciones": [
+      {
+       "nombre": "Peronismo",
+       "valor": "43%"
+      },
+      {
+       "nombre": "La Libertad Avanza",
+       "valor": "29,6%"
+      },
+      {
+       "nombre": "PRO",
+       "valor": "7,2%"
+      },
+      {
+       "nombre": "Espacio de Victoria Villarruel",
+       "valor": "3,3%"
+      },
+      {
+       "nombre": "Frente de Izquierda",
+       "valor": "3,1%"
+      },
+      {
+       "nombre": "No sabe",
+       "valor": "12,1%"
+      }
+     ]
+    }
+   ],
+   "publicada": "2026-12-25",
+   "fuente": "Clarín (Eduardo Paladini)",
+   "url": "https://www.clarin.com/politica/nueva-encuesta-provincia-midio-5-escenarios-gobernador-5-presidente-resultados-sorpresivos_0_OskeNP5NO6.html",
+   "titulo_fuente": ""
+  },
   {
    "consultora": "Universidad de San Andrés (Udesa)",
    "alcance": "Nacional",
