@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T20:09Z",
+ "actualizado": "2026-12-26T19:06Z",
  "procesadas": [
   "https://www.clarin.com/politica/acabo-sueno-outsider-2027-ultimas-encuestas-dan-mal-famosos_0_oq8JyTt8SL.html",
   "https://www.clarin.com/politica/alejandro-catterberg-principio-ano-milei-ganaba-primera-vuelta-ahora-iria-balotaje-apretado_0_M3tXfDw8vm.html",
@@ -36,6 +36,7 @@
   "https://www.clarin.com/politica/nueva-encuesta-midio-afectan-milei-candidaturas-bullrich-villarruel-macri_0_YqOS4YhKSb.html",
   "https://www.clarin.com/politica/nueva-encuesta-midio-balotajes-2027-dejo-sorpresas-milei-bullrich-vs-kicillof-massa_0_rD6rtCvD6x.html",
   "https://www.clarin.com/politica/nueva-encuesta-midio-gabinete-milei-mahiques-quedo-ministro-peor-imagen_0_QG02V6ZT7s.html",
+  "https://www.clarin.com/politica/nueva-encuesta-pelea-gobernador-provincias-anti-k-pais_0_BnoJJYgUWf.html",
   "https://www.clarin.com/politica/nueva-encuesta-pregunto-elecciones-2027-aparecio-grieta-exacta-46-46_0_lFp9lV9HTG.html",
   "https://www.clarin.com/politica/nueva-encuesta-provincia-datos-clave-mujeres-bastante-bien-mal_0_fHyf6YiKaM.html",
   "https://www.clarin.com/politica/nueva-encuesta-provincia-midio-5-escenarios-gobernador-5-presidente-resultados-sorpresivos_0_OskeNP5NO6.html",
@@ -49,6 +50,66 @@
   "https://www.clarin.com/politica/votaria-nueva-encuesta-midio-15-posibles-candidatos-reprobaron_0_EZRECyVMY6.html"
  ],
  "encuestas": [
+  {
+   "consultora": "Isonomía",
+   "alcance": "Mendoza",
+   "fecha_campo": "",
+   "casos": "1.218",
+   "metodologia": "Margen de error +/- 2,81%",
+   "preguntas": [
+    {
+     "pregunta": "Intención de voto para gobernador",
+     "opciones": [
+      {
+       "nombre": "Ulpiano Suárez (Cambia Mendoza + La Libertad Avanza)",
+       "valor": "29%"
+      },
+      {
+       "nombre": "Matías Stevanato (Peronismo)",
+       "valor": "23%"
+      },
+      {
+       "nombre": "Luis Petri (Partido Demócrata)",
+       "valor": "21%"
+      }
+     ]
+    },
+    {
+     "pregunta": "Imagen/Aprobación de Alfredo Cornejo como gobernador",
+     "opciones": [
+      {
+       "nombre": "Positiva",
+       "valor": "48%"
+      },
+      {
+       "nombre": "Negativa",
+       "valor": "50%"
+      }
+     ]
+    },
+    {
+     "pregunta": "Balotaje: Suárez vs Petri",
+     "opciones": [
+      {
+       "nombre": "Ulpiano Suárez",
+       "valor": "34%"
+      },
+      {
+       "nombre": "Luis Petri",
+       "valor": "29%"
+      },
+      {
+       "nombre": "Ninguno de ellos",
+       "valor": "29%"
+      }
+     ]
+    }
+   ],
+   "publicada": "2026-12-26",
+   "fuente": "Clarín (Eduardo Paladini)",
+   "url": "https://www.clarin.com/politica/nueva-encuesta-pelea-gobernador-provincias-anti-k-pais_0_BnoJJYgUWf.html",
+   "titulo_fuente": ""
+  },
   {
    "consultora": "Zuban Córdoba",
    "alcance": "Provincia de Buenos Aires",
