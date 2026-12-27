@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T19:06Z",
+ "actualizado": "2026-12-27T19:10Z",
  "procesadas": [
   "https://www.clarin.com/politica/acabo-sueno-outsider-2027-ultimas-encuestas-dan-mal-famosos_0_oq8JyTt8SL.html",
   "https://www.clarin.com/politica/alejandro-catterberg-principio-ano-milei-ganaba-primera-vuelta-ahora-iria-balotaje-apretado_0_M3tXfDw8vm.html",
@@ -35,6 +35,7 @@
   "https://www.clarin.com/politica/nueva-encuesta-midio-20-politicos-top-terminaron-record-imagen-negativa_0_CodZoYjfEZ.html",
   "https://www.clarin.com/politica/nueva-encuesta-midio-afectan-milei-candidaturas-bullrich-villarruel-macri_0_YqOS4YhKSb.html",
   "https://www.clarin.com/politica/nueva-encuesta-midio-balotajes-2027-dejo-sorpresas-milei-bullrich-vs-kicillof-massa_0_rD6rtCvD6x.html",
+  "https://www.clarin.com/politica/nueva-encuesta-midio-balotajes-milei-vs-kicillof-milei-vs-massa-bullrich-vs-kicillof_0_zHJ1gAIK3M.html",
   "https://www.clarin.com/politica/nueva-encuesta-midio-gabinete-milei-mahiques-quedo-ministro-peor-imagen_0_QG02V6ZT7s.html",
   "https://www.clarin.com/politica/nueva-encuesta-pelea-gobernador-provincias-anti-k-pais_0_BnoJJYgUWf.html",
   "https://www.clarin.com/politica/nueva-encuesta-pregunto-elecciones-2027-aparecio-grieta-exacta-46-46_0_lFp9lV9HTG.html",
@@ -50,6 +51,78 @@
   "https://www.clarin.com/politica/votaria-nueva-encuesta-midio-15-posibles-candidatos-reprobaron_0_EZRECyVMY6.html"
  ],
  "encuestas": [
+  {
+   "consultora": "Synopsis",
+   "alcance": "Nacional",
+   "fecha_campo": "",
+   "casos": "1.332",
+   "metodologia": "Margen de error +/- 2,7%",
+   "preguntas": [
+    {
+     "pregunta": "Aprobación del Presidente Milei",
+     "opciones": [
+      {
+       "nombre": "Aprueba",
+       "valor": "36,1%"
+      },
+      {
+       "nombre": "Desaprueba",
+       "valor": "50,7%"
+      }
+     ]
+    },
+    {
+     "pregunta": "Intención de voto por espacio político",
+     "opciones": [
+      {
+       "nombre": "La Libertad Avanza",
+       "valor": "35,4%"
+      },
+      {
+       "nombre": "Peronismo",
+       "valor": "34%"
+      },
+      {
+       "nombre": "PRO",
+       "valor": "7,8%"
+      },
+      {
+       "nombre": "Frente de Izquierda",
+       "valor": "6,7%"
+      },
+      {
+       "nombre": "Provincias Unidas",
+       "valor": "2,5%"
+      },
+      {
+       "nombre": "Otro",
+       "valor": "8,9%"
+      }
+     ]
+    },
+    {
+     "pregunta": "Balotaje: Milei vs. Kicillof",
+     "opciones": [
+      {
+       "nombre": "Milei",
+       "valor": "43,7%"
+      },
+      {
+       "nombre": "Kicillof",
+       "valor": "43,3%"
+      },
+      {
+       "nombre": "Blanco/Nulo",
+       "valor": "10,2%"
+      }
+     ]
+    }
+   ],
+   "publicada": "2026-12-27",
+   "fuente": "Clarín (Eduardo Paladini)",
+   "url": "https://www.clarin.com/politica/nueva-encuesta-midio-balotajes-milei-vs-kicillof-milei-vs-massa-bullrich-vs-kicillof_0_zHJ1gAIK3M.html",
+   "titulo_fuente": ""
+  },
   {
    "consultora": "Isonomía",
    "alcance": "Mendoza",
