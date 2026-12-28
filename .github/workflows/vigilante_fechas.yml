@@ -2,9 +2,12 @@ name: Vigilante de fechas (datapolitica)
 # REGLA FIJA de Jorge (23/12/2026): las notas de datapolitica.com NO pueden mostrar fecha de publicacion,
 # ni al entrar ni en los buscadores. Este control corre todos los dias. Si encuentra una fecha, la corrida
 # falla y GitHub le manda un mail a Jorge. NO desactivar ni cambiar este control.
+# REGLA de Jorge (28/12/2026): nunca dos notas con la misma foto en la portada. Tambien se controla aca.
 on:
   schedule:
     - cron: "23 13 * * *"
+    - cron: "41 14 * * *"
+    - cron: "41 23 * * *"
   workflow_dispatch:
 jobs:
   revisar:
@@ -43,4 +46,34 @@ jobs:
                   print(" - " + p)
               sys.exit(1)
           print("OK: ninguna nota muestra fecha.")
+          PY
+      - name: Revisar que no haya dos notas con la misma foto en la portada
+        if: always()
+        run: |
+          python3 - <<'PY'
+          import re, sys, hashlib, urllib.request
+          H = {"User-Agent": "Mozilla/5.0 (vigilante-fotos datapolitica)"}
+          def get(u):
+              return urllib.request.urlopen(urllib.request.Request(u, headers=H), timeout=40).read()
+          home = get("https://datapolitica.com/").decode("utf-8", "ignore")
+          notas = sorted(set(re.findall(r'href="(/\d+~[^"]+)"', home)))
+          vistas = {}
+          repetidas = []
+          for n in notas:
+              h = get("https://datapolitica.com" + n).decode("utf-8", "ignore")
+              m = re.search(r'og:image" content="([^"]+)"', h)
+              if not m:
+                  continue
+              huella = hashlib.md5(get(m.group(1))).hexdigest()
+              if huella in vistas:
+                  repetidas.append(f"{vistas[huella]}  y  {n}")
+              else:
+                  vistas[huella] = n
+          print(f"Notas de la portada revisadas: {len(notas)}")
+          if repetidas:
+              print("PROBLEMA: hay notas con la MISMA foto en la portada (regla de Jorge).")
+              for r in repetidas:
+                  print(" - " + r)
+              sys.exit(1)
+          print("OK: ninguna foto repetida en la portada.")
           PY
