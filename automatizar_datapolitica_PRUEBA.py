@@ -1564,7 +1564,28 @@ def titulo_sin_nombre(client, titulo: str, copete: str) -> str:
         return ""
 
 
-def foto_de_persona(art: dict, nombre: str, actual: bytes | None = None) -> bytes | None:
+def foto_repetida_en_otra(data: bytes, hashes: set, propia: bytes | None = None) -> bool:
+    """v35: True si la foto ya se uso en OTRA nota (igual: misma huella; o casi igual en esta actualizacion).
+    La foto propia de la nota (la que ya paso los controles) no cuenta como repetida."""
+    import hashlib as _hh
+    try:
+        h = _hh.md5(data).hexdigest()
+        hp = _hh.md5(propia).hexdigest() if propia else None
+        if h != hp and h in hashes:
+            return True
+        f = _firma_foto(data)
+        fp = _firma_foto(propia) if propia else None
+        for u in _FIRMAS_FOTOS_USADAS:
+            if fp is not None and u == fp:
+                continue
+            if _parecido(f, u) >= UMBRAL_FOTO_PARECIDA:
+                return True
+    except Exception:
+        return False
+    return False
+
+
+def foto_de_persona(art: dict, nombre: str, actual: bytes | None = None, evitar=None) -> bytes | None:
     """Foto que SI muestra a la persona nombrada en el titulo (epigrafe del articulo, Wikipedia o
     Commons). Entre las verificadas prefiere una BIEN ENCUADRADA (cara entera, ni pegada al borde
     ni primer plano exagerado). None = no se encontro ninguna verificada."""
@@ -1577,6 +1598,9 @@ def foto_de_persona(art: dict, nombre: str, actual: bytes | None = None) -> byte
         except Exception:
             data = None
         if data:
+            if evitar is not None and evitar(data):
+                print(f"   Foto de {nombre} ya usada en otra nota: busco otra (nunca dos notas con la misma foto)")
+                continue
             if foto_con_marca(data):
                 continue
             if encuadre_ok(data):
@@ -2847,10 +2871,13 @@ def main():
             # 2) Despues, con el titulo final: si nombra a una persona, la foto tiene que ser de ella
             nombre_t = persona_del_titulo(client, t, c, art)
             if nombre_t:
-                img_p = foto_de_persona(art, nombre_t)
+                img_p = foto_de_persona(art, nombre_t,
+                                        evitar=lambda _d, _pr=img: foto_repetida_en_otra(_d, used_img_hashes, _pr))
                 if img_p:
                     img = img_p
                     nuevos_img_hashes[-1] = _hl.md5(img).hexdigest()
+                    used_img_hashes.add(nuevos_img_hashes[-1])
+                    registrar_foto_usada(img)
                 else:
                     # Sin foto verificada NO se nombra a la persona (evita un nombre con la cara de otro)
                     t_alt = titulo_sin_nombre(client, t, c)
@@ -2996,7 +3023,8 @@ def main():
             # Si la cinta nombra a una persona, la foto tiene que ser de ella
             nombre_c = persona_del_titulo(client, t2, c2, art_cinta)
             if nombre_c:
-                img_pc = foto_de_persona(art_cinta, nombre_c)
+                img_pc = foto_de_persona(art_cinta, nombre_c,
+                                         evitar=lambda _d, _pr=img_cinta: foto_repetida_en_otra(_d, used_img_hashes, _pr))
                 if img_pc:
                     img_cinta = img_pc
                 else:
@@ -3016,6 +3044,14 @@ def main():
             _motivo2 = candado_sensible(t2, c2, b2, art_cinta)
             if _motivo2:
                 raise RuntimeError(f"Candado: {_motivo2}. NO se publica.")
+            try:
+                import hashlib as _hc
+                if img_cinta:
+                    nuevos_img_hashes.append(_hc.md5(img_cinta).hexdigest())
+                    used_img_hashes.add(nuevos_img_hashes[-1])
+                    registrar_foto_usada(img_cinta)
+            except Exception:
+                pass
             ok2, cinta_id = publicar(session, ORDEN_CINTA, t2, c2, b2, img_data=img_cinta)
             print(f"    {'OK Publicado en cinta testigo' if ok2 else 'ERROR al publicar'}")
             if art_cinta.get("link"):
