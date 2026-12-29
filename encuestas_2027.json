@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T23:57Z",
+ "actualizado": "2026-12-29T21:34Z",
  "procesadas": [
   "https://www.clarin.com/politica/acabo-sueno-outsider-2027-ultimas-encuestas-dan-mal-famosos_0_oq8JyTt8SL.html",
   "https://www.clarin.com/politica/alejandro-catterberg-principio-ano-milei-ganaba-primera-vuelta-ahora-iria-balotaje-apretado_0_M3tXfDw8vm.html",
@@ -26,6 +26,7 @@
   "https://www.clarin.com/politica/nueva-encuesta-gente-eligio-10-grandes-aciertos-errores-milei-dejo-datos-clave-2027_0_U2eRr7NOoX.html",
   "https://www.clarin.com/politica/nueva-encuesta-incluyo-patricia-bullrich-presidencial-mal-escenario-bien_0_a7WO868fV9.html",
   "https://www.clarin.com/politica/nueva-encuesta-javier-milei-repunto-sigue-relegado-ranking-presidentes_0_i3SN3KuvO2.html",
+  "https://www.clarin.com/politica/nueva-encuesta-llego-cristina-mejoras-clave-milei-dato-importante_0_vOvzT4ahqE.html",
   "https://www.clarin.com/politica/nueva-encuesta-llego-gobierno-mejores-numeros-karina-pronostico-optimista-2027_0_jLmwGkVbzj.html",
   "https://www.clarin.com/politica/nueva-encuesta-mandaron-javier-milei-mejoras-leves_0_yh19FPO4cF.html",
   "https://www.clarin.com/politica/nueva-encuesta-metio-fondo-patricia-bullrich-votos-representa-gobierno-milei_0_wneoSybPD1.html",
@@ -52,6 +53,58 @@
   "https://www.clarin.com/politica/votaria-nueva-encuesta-midio-15-posibles-candidatos-reprobaron_0_EZRECyVMY6.html"
  ],
  "encuestas": [
+  {
+   "consultora": "Analogías",
+   "alcance": "Nacional",
+   "fecha_campo": "16 al 23 de diciembre",
+   "casos": "2.964",
+   "metodologia": "Relevamiento telefónico, margen de error +/- 2%",
+   "preguntas": [
+    {
+     "pregunta": "Preferencia de cara al 2027",
+     "opciones": [
+      {
+       "nombre": "Continuidad de Milei",
+       "valor": "33%"
+      },
+      {
+       "nombre": "Cambio de gobierno",
+       "valor": "50,2%"
+      }
+     ]
+    },
+    {
+     "pregunta": "Intención de voto por espacio político",
+     "opciones": [
+      {
+       "nombre": "La Libertad Avanza",
+       "valor": "36,9%"
+      },
+      {
+       "nombre": "Peronismo Unido",
+       "valor": "35%"
+      }
+     ]
+    },
+    {
+     "pregunta": "Balotaje: Milei vs candidato de unidad del Peronismo",
+     "opciones": [
+      {
+       "nombre": "Milei",
+       "valor": "41,2%"
+      },
+      {
+       "nombre": "Candidato de unidad del Peronismo",
+       "valor": "37,5%"
+      }
+     ]
+    }
+   ],
+   "publicada": "2026-12-29",
+   "fuente": "Clarín (Eduardo Paladini)",
+   "url": "https://www.clarin.com/politica/nueva-encuesta-llego-cristina-mejoras-clave-milei-dato-importante_0_vOvzT4ahqE.html",
+   "titulo_fuente": ""
+  },
   {
    "consultora": "Observatorio de Psicología Social Aplicada (OPSA) de la UBA",
    "alcance": "Nacional",
